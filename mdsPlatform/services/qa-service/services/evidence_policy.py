@@ -316,6 +316,11 @@ def admit(question, item, *, scoped_filters=None):
                 or any(bundle.get('locator',{}).get(key)!=value for key,value in selector.items() if key!='assetId')):
             return None,'NATIVE_SELECTOR_NOT_VERIFIED'
         return POLICY['metadata']['exactRoleUtility'],'EXACT_AUTHORIZED_NATIVE_SELECTOR'
+    if item.get('scoreType') == 'verified_inspection_followup':
+        from services.multi_scope_evidence import verify_inspection_followup_candidate
+        if not verify_inspection_followup_candidate(question, item):
+            return None, 'NATIVE_INSPECTION_FOLLOWUP_NOT_VERIFIED'
+        return POLICY['metadata']['exactRoleUtility'], 'EXACT_AUTHORIZED_INSPECTION_ROW'
     if item.get('locator',{}).get('source')=='filename':
         return None, "FILE_NAME_IS_IDENTITY_ONLY"
     flags = set(item.get("qualityFlags", []))

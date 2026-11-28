@@ -1324,19 +1324,25 @@ def _compose(question,answer,result,sources,image_parts,trace):
         link=dict(verify_user(sources[i-1],question,trace,call,image_parts),sourceIndex=i)
         evidence=link.get('attachmentLabelEvidence')
         if evidence:
-            from services.user_input_evidence import drawing_unit_statement, label_statement
+            from services.user_input_evidence import (
+                INSPECTION_RECIPE, cited_inspection_image_evidence, drawing_unit_statement, label_statement,
+            )
 
             model_index=input_to_model[i]
             lines={CITATION.sub('',line).strip() for line in answer.splitlines()
                    if CITATION.findall(line)==[str(model_index)]}
-            versioned = label_paragraph_quantities and evidence.get('drawingUnitRecipe') == 'drawing-unit-double-ocr-1'
-            selected=[item for item in evidence['observations'] if label_statement(item,drawing_units=versioned) in lines]
-            units = [item for item in evidence.get('drawingUnits',[]) if drawing_unit_statement(item) in lines] if label_paragraph_quantities else []
-            if selected or units:
-                link['attachmentLabelEvidence']={**evidence,'observations':selected,
-                                                **({'drawingUnits':units} if label_paragraph_quantities else {})}
+            link.pop('attachmentLabelEvidence')
+            if evidence.get('recipe') == INSPECTION_RECIPE:
+                selected_evidence = cited_inspection_image_evidence(evidence, lines)
+                if selected_evidence:
+                    link['attachmentLabelEvidence'] = selected_evidence
             else:
-                link.pop('attachmentLabelEvidence')
+                versioned = label_paragraph_quantities and evidence.get('drawingUnitRecipe') == 'drawing-unit-double-ocr-1'
+                selected=[item for item in evidence['observations'] if label_statement(item,drawing_units=versioned) in lines]
+                units = [item for item in evidence.get('drawingUnits',[]) if drawing_unit_statement(item) in lines] if label_paragraph_quantities else []
+                if selected or units:
+                    link['attachmentLabelEvidence']={**evidence,'observations':selected,
+                                                    **({'drawingUnits':units} if label_paragraph_quantities else {})}
         links.append(link)
     require(set(indices)=={x['sourceIndex'] for x in links},'CLAIM_PROSE_CITED_SOURCE_HAS_NO_ACTUAL_INPUT')
     mapping={old:new for new,old in enumerate(indices,1)}

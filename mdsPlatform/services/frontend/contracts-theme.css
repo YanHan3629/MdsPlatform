@@ -1,0 +1,295 @@
+/* Keep authorization forms and delivery records as full-width sections. */
+
+#contracts.show {
+  display: grid;
+  gap: 16px;
+  padding: var(--workspace-gutter);
+}
+
+#contracts.show > .grid.two {
+  grid-template-columns: minmax(0, 1fr);
+  gap: inherit;
+  margin: 0;
+}
+
+#contracts.show .card {
+  container: contract-panel / inline-size;
+  padding: clamp(16px, 2vw, 24px);
+  background: #fff;
+}
+
+#contracts.show .card-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px 14px;
+  margin-bottom: 16px;
+}
+
+#contracts.show h2 {
+  margin: 0;
+  padding-inline-start: 10px;
+  border-inline-start: 3px solid #417fac;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+#contracts.show form { margin: 16px 0 0; }
+
+#contracts.show p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+#contracts.show .form-grid { gap: 14px 16px; }
+
+#contracts.show .form-grid label {
+  min-width: 0;
+  gap: 6px;
+  color: #344e63;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+#contracts.show :is(input:not([type="checkbox"]), select, textarea) {
+  min-width: 0;
+  max-width: 100%;
+  min-height: 38px;
+  padding: 7px 10px;
+  border-color: #bccdde;
+  border-radius: 6px;
+  font-weight: 400;
+}
+
+#contracts.show :is(input, textarea)::placeholder { color: #5e7184; opacity: 1; }
+
+#contracts.show :is(input, select, textarea):disabled,
+#contracts.show form[inert] :is(input, select, textarea) { background: #f5f7fa; }
+
+#contracts.show .btn { max-width: 100%; overflow-wrap: anywhere; }
+
+#contracts.show form > .btn { min-height: 38px; }
+
+#contracts.show #receiverForm {
+  display: flex;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 10px 12px;
+}
+
+#contracts.show #receiverForm > input { flex: 1 1 min(220px, 100%); width: auto; max-width: min(460px, 100%); }
+
+#contracts.show #receiverForm > .btn { width: auto; }
+
+#contracts.show #receiverConfigurations {
+  display: grid;
+  gap: 6px;
+}
+
+#contracts.show #receiverConfigurations p,
+#contracts.show #contractScope {
+  margin: 0;
+  padding: 8px 11px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--workspace-hover);
+}
+
+#contracts.show #contractForm { margin: 0; }
+
+#contracts.show #contractForm + p { margin: 16px 0 0; padding-top: 12px; border-top: 1px solid var(--line); }
+
+#contracts.show #contractScope:empty,
+#contracts.show #contractViewWindow:empty,
+#contracts.show .compact p:empty,
+#contracts.show td p:empty { display: none; }
+
+#contracts.show #contractControlled {
+  min-width: 0;
+  margin: 0;
+  padding: 11px 14px 15px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--workspace-hover);
+}
+
+#contracts.show #contractControlled legend {
+  padding: 0 6px;
+  color: #315b7a;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+#contracts.show #contractControlled p { margin: 8px 0; }
+
+#contracts.show #contractControlled > label { margin-top: 12px; }
+
+#contracts.show :is(#contractActions, #contractPurposes) {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 130px), 1fr));
+  gap: 7px;
+}
+
+#contracts.show :is(#contractActions, #contractPurposes) label {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  padding: 7px 9px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: #fff;
+  overflow-wrap: anywhere;
+}
+
+#contracts.show #contractControlled input[type="checkbox"] {
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  margin: 2px 0 0;
+  accent-color: var(--brand);
+}
+
+#contracts.show .compact-list { gap: 12px; }
+
+#contracts.show .compact {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px 18px;
+  padding: 13px 15px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+#contracts.show .compact b { color: #233f55; }
+
+#contracts.show .compact p { margin-top: 5px; }
+
+#contracts.show .compact .btn { margin: 6px 4px 0 0; }
+
+#contracts.show #applications textarea {
+  display: block;
+  width: min(100%, 600px);
+  min-height: 62px;
+  margin: 10px 0 3px;
+}
+
+#contracts.show :is(.badge, .status) { padding: 4px 8px; border-radius: 5px; font-weight: 650; }
+
+#contracts.show .badge { background: #edf4fa; }
+
+#contracts.show .status.DELIVERED { background: #e5f7eb; color: #166534; }
+
+#contracts.show .status:is(.PENDING, .SCHEDULED, .RETRY, .WAITING) { background: #fff4d9; color: #805112; }
+
+#contracts.show .status:is(.FAILED, .BLOCKED, .CANCELLED, .REVOKED) { background: #fee9e9; color: #9b2727; }
+
+#contracts.show .empty {
+  padding: 12px 15px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--workspace-hover);
+  text-align: start;
+}
+
+#contracts.show .table-wrap { border-radius: 8px; }
+
+#contracts.show .table-wrap:focus-within { border-color: #91b5d1; }
+
+#contracts.show .table-wrap table { min-width: 955px; }
+
+#contracts.show th,
+#contracts.show td {
+  padding: 11px 10px;
+  overflow-wrap: anywhere;
+}
+
+#contracts.show th { background: #edf4fa; color: #34536a; letter-spacing: 0; }
+
+#contracts.show th:nth-child(1) { width: 19%; }
+
+#contracts.show th:nth-child(2) { width: 17%; }
+
+#contracts.show th:nth-child(3) { width: 15%; }
+
+#contracts.show th:nth-child(4) { width: 19%; }
+
+#contracts.show th:nth-child(5) { width: 12%; }
+
+#contracts.show th:nth-child(6) { width: 9%; }
+
+#contracts.show th:nth-child(7) { width: 9%; }
+
+#contracts.show table:has(#contractTable button ~ button) th:nth-child(1) { width: 17%; }
+
+#contracts.show table:has(#contractTable button ~ button) th:nth-child(2),
+#contracts.show table:has(#contractTable button ~ button) th:nth-child(3) { width: 14%; }
+
+#contracts.show table:has(#contractTable button ~ button) th:nth-child(5) { width: 10%; }
+
+#contracts.show table:has(#contractTable button ~ button) th:nth-child(6) { width: 8%; }
+
+#contracts.show table:has(#contractTable button ~ button) th:nth-child(7) { width: 18%; }
+
+#contracts.show tbody tr:nth-child(even) { background: #f8fbfd; }
+
+#contracts.show tbody tr:hover { background: var(--workspace-hover); }
+
+#contracts.show td p { margin-top: 5px; font-size: 12px; }
+
+#contracts.show td:nth-child(3) { font-size: 13px; word-break: keep-all; }
+
+#contracts.show td:nth-child(4) { font-size: 12px; font-variant-numeric: tabular-nums; }
+
+#contracts.show td .status { white-space: normal; }
+
+#contracts.show .contract-token { display: inline-block; max-width: 100%; }
+
+#contracts.show .contract-revision { color: #426580; font-size: 12px; font-weight: 650; }
+
+#contracts.show .contract-quality { font-size: 12px; }
+
+#contracts.show #contractTable .btn {
+  min-height: 28px;
+  margin: 0 0 4px;
+  padding: 4px 6px;
+  font-size: 12px;
+  text-align: start;
+}
+
+#contracts.show td textarea {
+  display: block;
+  width: 100%;
+  min-height: 56px;
+  margin: 0 0 5px;
+}
+
+#contracts.show #deliveryDetails {
+  max-height: min(560px, 65vh);
+  overflow: auto;
+  margin: 14px 0 0;
+  padding: 13px 15px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--workspace-hover);
+  color: #34536a;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+@container contract-panel (min-width: 480px) {
+  #contracts.show #deliveries .compact {
+    grid-template-columns: minmax(0, 1fr) fit-content(32%);
+    align-items: start;
+  }
+  #contracts.show #deliveries .compact > div:last-child { text-align: end; }
+}
+
+@container contract-panel (max-width: 540px) {
+  #contracts.show #contractForm { grid-template-columns: minmax(0, 1fr); }
+}
+
+@container contract-panel (min-width: 780px) {
+  #contracts.show #contractForm { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #contracts.show #contractScope { grid-column: span 2; align-self: end; }
+  #contracts.show #contractForm > label:has(> #contractEndpointSelect) { grid-column: span 2; }
+}

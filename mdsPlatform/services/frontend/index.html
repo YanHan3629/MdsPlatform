@@ -4,11 +4,18 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>产业链数据空间平台</title>
-  <link rel="stylesheet" href="./styles.css?v=f04-r59" />
-  <link rel="stylesheet" href="./qa.css" />
-  <link rel="stylesheet" href="./controlled-views.css?v=f04-r76" />
-  <link rel="stylesheet" href="./sign-in.css?v=1" />
-  <link rel="stylesheet" href="./dashboard.css?v=6" />
+  <link rel="stylesheet" href="./styles.css?v=f07-r4" />
+  <link rel="stylesheet" href="./qa.css?v=f07-r4" />
+  <link rel="stylesheet" href="./controlled-views.css?v=f07-r4" />
+  <link rel="stylesheet" href="./sign-in.css?v=f07-r4" />
+  <link rel="stylesheet" href="./dashboard.css?v=f07-r4" />
+  <link rel="stylesheet" href="./workspace-theme.css?v=f07-r4" />
+  <link rel="stylesheet" href="./dashboard-theme.css?v=f07-r4" />
+  <link rel="stylesheet" href="./provider-theme.css?v=f07-r4" />
+  <link rel="stylesheet" href="./market-theme.css?v=f07-r4" />
+  <link rel="stylesheet" href="./multimodal-theme.css?v=f07-r4" />
+  <link rel="stylesheet" href="./contracts-theme.css?v=f07-r4" />
+  <link rel="stylesheet" href="./identity-theme.css?v=f07-r4" />
 </head>
 <body>
   <noscript><main class="sign-in"><section class="card sign-in-card">请启用 JavaScript 后登录数据空间。</section></main></noscript>
@@ -52,7 +59,7 @@
       <header class="topbar">
         <div>
           <p class="eyebrow">家电产业链 · 真实数据空间</p>
-          <h1>产业链数据空间平台</h1>
+          <h1 id="businessPageTitle">产业链数据空间平台</h1>
         </div>
         <div class="top-actions">
           <span id="businessSessionSummary"></span>
@@ -64,6 +71,7 @@
 
       <p id="noBusinessPermission" class="card" hidden>暂无业务权限。可在“我的账号”查看当前账号和权限。</p>
       <section id="dashboard" class="page">
+        <div id="kpis" class="kpi-grid"></div>
         <details id="controlledViewExports" class="card mini-gap" hidden>
           <summary>授权视图导出</summary>
           <p>导出当前获准的独立视图，保留其行列和文件范围，并附范围与文件校验清单。</p>
@@ -120,7 +128,6 @@
             <button type="button" id="dashboardNext" class="btn">下一页</button>
           </div>
         </section>
-        <div id="kpis" class="kpi-grid"></div>
         <div class="grid two">
           <section class="card">
             <div class="card-head">
@@ -333,7 +340,7 @@
         </div>
         <section class="card">
           <div class="card-head"><div><h2>合约列表</h2></div></div>
-          <div class="table-wrap">
+          <div class="table-wrap" tabindex="0" role="region" aria-label="合同表格，可横向滚动">
             <table>
               <thead><tr><th>合约</th><th>产品</th><th>提供方 / 消费方</th><th>发送时间</th><th>质量线</th><th>推送状态</th><th>操作</th></tr></thead>
               <tbody id="contractTable"></tbody>
@@ -458,8 +465,8 @@
   </div>
 
 
-  <dialog id="enterpriseMappingDialog" class="enterprise-mapping-dialog">
-    <div class="card-head"><div><h2>企业与身份映射</h2></div><button id="enterpriseMappingClose" class="btn" type="button">关闭</button></div>
+  <dialog id="enterpriseMappingDialog" class="enterprise-mapping-dialog" aria-labelledby="enterpriseMappingTitle">
+    <div class="card-head"><div><h2 id="enterpriseMappingTitle">企业与身份映射</h2></div><button id="enterpriseMappingClose" class="btn" type="button">关闭</button></div>
     <p>业务实体与登录组织分别管理。确认映射不会转移数据、合同或授权，也不代表法人认证。</p>
     <p id="enterpriseMappingStatus" role="status"></p>
     <div class="grid two">
@@ -503,8 +510,8 @@
   </dialog>
 
 
-  <dialog id="resourceGrantDialog" class="resource-grants-dialog">
-    <div class="card-head"><div><h2>资源授权与分享</h2></div><button id="resourceGrantClose" class="btn" type="button">关闭</button></div>
+  <dialog id="resourceGrantDialog" class="resource-grants-dialog" aria-labelledby="resourceGrantTitle">
+    <div class="card-head"><div><h2 id="resourceGrantTitle">资源授权与分享</h2></div><button id="resourceGrantClose" class="btn" type="button">关闭</button></div>
     <p>账号业务操作与具体资源授权分别校验。管理资格不会自动开放内容；每次使用还须满足当前版本、用途、有效期及合同约束。</p>
     <p id="resourceGrantStatus" role="status"></p>
     <div class="grid two">
@@ -551,8 +558,8 @@
   </dialog>
 
 
-  <dialog id="controlledViewDialog" class="resource-grants-dialog controlled-view-dialog">
-    <div class="card-head"><div><h2>企业受控视图</h2></div><button id="cvClose" class="btn" type="button">关闭</button></div>
+  <dialog id="controlledViewDialog" class="resource-grants-dialog controlled-view-dialog" aria-labelledby="controlledViewTitle">
+    <div class="card-head"><div><h2 id="controlledViewTitle">企业受控视图</h2></div><button id="cvClose" class="btn" type="button">关闭</button></div>
     <p>先选择明确的文件与行列范围，生成并核对私有预览，再决定接收企业可执行的动作和有效期。原始综合数据保持不变。</p>
     <p id="cvStatus" role="status" aria-live="polite"></p>
     <ol class="cv-steps"><li>选择范围</li><li>生成私有预览</li><li>核对并批准</li><li>索引、授权与撤销</li></ol>
@@ -614,9 +621,9 @@
       <button class="btn" type="button" id="dashboardImageClose">关闭</button></div>
     <img id="dashboardImage" alt="" />
   </dialog>
-  <dialog id="dashboardMetadata" class="card">
+  <dialog id="dashboardMetadata" class="card" aria-labelledby="dashboardMetadataTitle">
     <form class="stack-form">
-      <h2>维护数据集业务资料</h2>
+      <h2 id="dashboardMetadataTitle">维护数据集业务资料</h2>
       <label>中文显示名称<input name="displayName" required maxlength="160" /></label>
       <fieldset><legend>适用业务</legend><div id="dashboardMetadataCodes" class="dashboard-metadata-codes"></div></fieldset>
       <label>分类依据<textarea name="evidenceReference" required maxlength="300" placeholder="填写资料、记录或受控视图范围依据"></textarea></label>
@@ -627,18 +634,18 @@
   </dialog>
   <div id="toast" class="toast"></div>
   </div>
-  <script src="./labels.js?v=7"></script>
-  <script src="./identity-session.js?v=f06-r39"></script>
-  <script src="./sign-in.js?v=f06"></script>
-  <script src="./app.js?v=f06"></script>
-  <script src="./scope-picker.js?v=6"></script>
-  <script src="./qa.js?v=f06-r41"></script>
-  <script src="./dashboard.js?v=7"></script>
-  <script src="./retrieval.js?v=f05-r2"></script>
-  <script src="./view-exports.js?v=f05-r2"></script>
-  <script src="./identity.js?v=f06"></script>
-  <script src="./enterprise-mapping.js?v=f06-r39"></script>
-  <script src="./resource-grants.js?v=f06-r39"></script>
-  <script src="./controlled-views.js?v=f06-r39"></script>
+  <script src="./labels.js?v=f07-r4"></script>
+  <script src="./identity-session.js?v=f07-r4"></script>
+  <script src="./sign-in.js?v=f07-r4"></script>
+  <script src="./app.js?v=f07-r4"></script>
+  <script src="./scope-picker.js?v=f07-r4"></script>
+  <script src="./qa.js?v=f07-r4"></script>
+  <script src="./dashboard.js?v=f07-r4"></script>
+  <script src="./retrieval.js?v=f07-r4"></script>
+  <script src="./view-exports.js?v=f07-r4"></script>
+  <script src="./identity.js?v=f07-r4"></script>
+  <script src="./enterprise-mapping.js?v=f07-r4"></script>
+  <script src="./resource-grants.js?v=f07-r4"></script>
+  <script src="./controlled-views.js?v=f07-r4"></script>
 </body>
 </html>

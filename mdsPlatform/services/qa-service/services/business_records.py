@@ -6,7 +6,7 @@ from fractions import Fraction
 import json
 import re
 
-from services.native_evidence_read import source_from_bundle
+from services.native_evidence_read import RELEASE_QUANTITY_FIELDS, asks_actual_release_quantity, source_from_bundle
 from services.record_evidence_plan import (
     Reader, canonical, field_requested, identifier, key_candidates, literal, same_key, scan_table,
 )
@@ -367,6 +367,8 @@ def _fields(question, table):
             reconciliation_fields.update(PRODUCTION_INSPECTION_MEASUREMENT | (names & {'aggregation_method'}))
     if PRODUCTION_RELEASE <= names and _production_release_question(question):
         reconciliation_fields.update(PRODUCTION_RELEASE)
+    if RELEASE_QUANTITY_FIELDS <= names and asks_actual_release_quantity(question):
+        reconciliation_fields.update(RELEASE_QUANTITY_FIELDS | (names & {'manufacturing_batch_id'}))
     if CONTRACT_SETTLEMENT <= names and _contract_settlement_question(question):
         reconciliation_fields.update(CONTRACT_SETTLEMENT | (names & CONTRACT_SETTLEMENT_CONTEXT))
     if SERVICE_OBSERVATION <= names and (_service_observation_question(question) or _service_replacement_question(question)):

@@ -1,10 +1,11 @@
 [hidden] { display: none !important; }
 
 .sign-in {
+  min-height: 100vh;
   min-height: 100dvh;
   display: grid;
   place-items: center;
-  padding: 24px;
+  padding: clamp(14px, 4vw, 32px);
 }
 
 .sign-in-card {
@@ -12,12 +13,48 @@
   padding: clamp(24px, 6vw, 42px);
 }
 
-.sign-in-card h1 { margin: 18px 0 8px; font-size: clamp(23px, 5vw, 30px); }
-.sign-in-description { margin: 0 0 24px; color: var(--muted); }
+.sign-in-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  width: min(100%, 760px);
+  padding: 0;
+  overflow: hidden;
+}
+
+.sign-in-brand, .sign-in-content { padding: clamp(22px, 5vw, 42px); }
+.sign-in-brand { background: var(--workspace-sidebar); color: #eff6fa; }
+.sign-in-brand .logo { width: 42px; height: 42px; }
+.sign-in-brand h1 { margin: 16px 0 0; font-size: clamp(23px, 4vw, 30px); line-height: 1.35; }
+.sign-in-description { margin: 0 0 20px; color: var(--muted); }
+
+.sign-in [role="status"]:not(:empty) {
+  margin: 0 0 12px;
+  padding: 8px 10px;
+  border-inline-start: 3px solid var(--brand);
+  border-radius: 4px;
+  background: var(--workspace-hover);
+  color: var(--ink);
+}
+
+.sign-in [role="status"][data-tone="error"]:not(:empty) {
+  border-color: var(--bad);
+  background: #fff0ef;
+  color: var(--bad);
+}
+
 .sign-in-card [role=status]:empty, #identityActivationStatus:empty { display: none; }
 .sign-in-card label { display: grid; gap: 6px; font-weight: 700; }
 .sign-in-card form { gap: 16px; }
 .sign-in-card input { width: 100%; }
 .sign-in-card button:disabled { opacity: .6; cursor: wait; }
+#signInRetry { margin-bottom: 12px; }
+#identityActivationDialog h2 { margin: 0; font-size: 19px; }
+#identityActivationDialog p { margin: 0; }
+#identityActivationDialog input { width: 100%; }
 #businessSessionSummary { overflow-wrap: anywhere; }
 .top-actions { flex-wrap: wrap; }
+
+@media (max-width: 600px) {
+  .sign-in-cover { grid-template-columns: minmax(0, 1fr); }
+  .sign-in-brand h1 { margin-top: 10px; }
+}

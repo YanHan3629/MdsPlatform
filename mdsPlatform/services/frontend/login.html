@@ -4,23 +4,28 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>登录 · 产业链数据空间平台</title>
-  <link rel="stylesheet" href="./styles.css?v=f04-r59" />
-  <link rel="stylesheet" href="./sign-in.css?v=1" />
+  <link rel="stylesheet" href="./styles.css?v=f07-r4" />
+  <link rel="stylesheet" href="./workspace-theme.css?v=f07-r4" />
+  <link rel="stylesheet" href="./sign-in.css?v=f07-r4" />
 </head>
 <body>
   <main class="sign-in" id="signIn">
-    <section class="card sign-in-card" aria-labelledby="signInTitle">
-      <div class="logo" aria-hidden="true" >数</div>
-      <h1 id="signInTitle">产业链数据空间平台</h1>
-      <p class="sign-in-description">使用你的数据空间账号登录。</p>
-      <p id="signInStatus" role="status" tabindex="-1">正在检查会话…</p>
-      <button id="signInRetry" type="button" class="btn" hidden>重新验证会话</button>
-      <form id="signInForm" class="stack-form" method="post" hidden inert>
-        <label>账号<input name="userName" autocomplete="username" required /></label>
-        <label>密码<input name="password" type="password" autocomplete="current-password" required /></label>
-        <button class="btn primary" type="submit">登录</button>
-      </form>
-      <noscript>请启用 JavaScript 后重新打开登录页。</noscript>
+    <section class="card sign-in-card sign-in-cover" aria-labelledby="signInTitle">
+      <header class="sign-in-brand">
+        <div class="logo" aria-hidden="true">数</div>
+        <h1 id="signInTitle">产业链数据空间平台</h1>
+      </header>
+      <div class="sign-in-content">
+        <p class="sign-in-description">使用你的数据空间账号登录。</p>
+        <p id="signInStatus" role="status" tabindex="-1">正在检查会话…</p>
+        <button id="signInRetry" type="button" class="btn" hidden>重新验证会话</button>
+        <form id="signInForm" class="stack-form" method="post" hidden inert>
+          <label>账号<input name="userName" autocomplete="username" required /></label>
+          <label>密码<input name="password" type="password" autocomplete="current-password" required /></label>
+          <button class="btn primary" type="submit">登录</button>
+        </form>
+        <noscript>请启用 JavaScript 后重新打开登录页。</noscript>
+      </div>
     </section>
     <dialog id="identityActivationDialog" class="identity-dialog" aria-labelledby="activationTitle">
       <form id="identityActivationForm" class="form-grid" method="post">
@@ -35,8 +40,8 @@
       </form>
     </dialog>
   </main>
-  <script src="./labels.js?v=7" defer></script>
-  <script src="./identity-session.js?v=f06-r39" defer></script>
-  <script src="./sign-in.js?v=f06" defer></script>
+  <script src="./labels.js?v=f07-r4" defer></script>
+  <script src="./identity-session.js?v=f07-r4" defer></script>
+  <script src="./sign-in.js?v=f07-r4" defer></script>
 </body>
 </html>

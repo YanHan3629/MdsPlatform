@@ -336,7 +336,7 @@ def _messages(question, task_type, sources, image_parts, status, *, visual_only=
     order_review = order_line_review_basis(question, sources, image_parts, status, prior_questions)
     if order_review:
         section_parts = ()
-    from services.user_input_evidence import image_label_selection, image_prompt_caption, is_user
+    from services.user_input_evidence import has_inspection_image_receipt, image_label_selection, image_prompt_caption, is_user
 
     content = []
     source_indices = {source.source_id: index for index, source in enumerate(sources, 1)}
@@ -431,6 +431,11 @@ def _messages(question, task_type, sources, image_parts, status, *, visual_only=
                 system += IMAGE_USE_ASSESSMENT_INSTRUCTION
         if image_label_selection(sources):
             system += '\n' + IMAGE_LABEL_SELECTION_INSTRUCTION
+        if any(map(has_inspection_image_receipt, sources)):
+            system += ('\n核对检验扫描件的报告标题、逐件实测值和判定。像素位置对应本次原图。'
+                       '所问报告号及每件样品各写一个独立段落，每段 text 只写已核对的“标注 A”这种编号。'
+                       'sample 行的样品编号、数值、单位和判定属于同一行，不能拆开、换行归给其他样品或引用汇总和复检数字。'
+                       '原图与标注不一致或缺少该行时，明确提示待核对，不能补写数值和判定。')
         return [{"role": "system", "content": system}, {"role": "user", "content": content}]
     if section_parts:
         citation_guidance = (
@@ -1437,15 +1442,32 @@ def _answer_curated(service, *, question, input_mode="hybrid", task_type="genera
         originals.append(image_original(name,data))
         image_parts.append(encode_image(f'user_image_{i}',name,data))
     labels={}
+    inspection_sample_scope = None
     if image_parts and not sources and status in {'USER_DATA_ONLY','USER_DISABLED'} and permits_cited_blocks(question):
-        from services.attachment_label_client import collect
+        from services.attachment_label_client import asks_inspection_samples, collect, scope_inspection_samples
 
         electrical_requested = re.search(
             r'电压|频率|伏特|赫兹|电源|供电|电气|功率|voltage|frequency|electrical|\b(?:V|Hz)\b', question, re.I)
-        labels = collect(image_parts, budget, include_electrical=bool(electrical_requested) or not asks_individual_image_use(question))
+        inspection = len(image_parts) == 1 and asks_inspection_samples(question)
+        labels = collect(image_parts, budget,
+                         include_electrical=bool(electrical_requested) or not asks_individual_image_use(question),
+                         inspection=inspection)
+        if inspection:
+            source_id = image_parts[0]['sourceId']
+            labels[source_id], inspection_sample_scope = scope_inspection_samples(question, labels.get(source_id))
     for original,part in zip(originals,image_parts):
         source_id=part['sourceId']
         sources.append(image_source(source_id,original,part,question,current(),labels.get(source_id)))
+    if inspection_sample_scope:
+        if current():
+            current().event('inspectionSampleScope', inspection_sample_scope)
+        if not inspection_sample_scope['matchedCount']:
+            return QAResponse(answer='当前图片中未能核验所问样品的原始行，无法确认该样品的实测值和合格判定。',
+                              sources=[], confidence=0.0, processing_time_ms=int((time.perf_counter()-started)*1000),
+                              model=settings.model_name, task_type=task_type, retrieval_mode='none', backend='vllm',
+                              meta=QAMeta(model_name=settings.model_name, retrieval_status=status,
+                                          generation_status='not_requested',
+                                          evidence_selection={'inspectionSampleScope': inspection_sample_scope}))
     analytical = bool(prior_questions) or needs_analysis(question, task_type)
     planning_ms = 0.0
     plan = None
@@ -1461,7 +1483,24 @@ def _answer_curated(service, *, question, input_mode="hybrid", task_type="genera
 
     scope_filters, scope_caches = {}, {}
     logistics_review = False
-    if scope_set is not None and status not in {"USER_DATA_ONLY","USER_DISABLED"}:
+    followup_anchor = None
+    if scope and prior_questions and not (had_user_inputs or query_plan) and status not in {"USER_DATA_ONLY","USER_DISABLED"}:
+        from services.multi_scope_evidence import discover_inspection_followup, inspection_followup_anchor
+        followup_anchor = inspection_followup_anchor(question, prior_questions)
+    if followup_anchor is not None:
+        scopes = list(scope_set.children) if scope_set is not None else [(dataset_id, version_id, index_version_id)]
+        selected, diagnostics, scope_filters, scope_caches, followup_reads, status = discover_inspection_followup(
+            service._get_search_client(), scopes, scope_set, question, intent, followup_anchor,
+        )
+        pack = {'nativeReads': followup_reads}
+        if status == 'NEEDS_CLARIFICATION':
+            check_all_sources()
+            return QAResponse(answer='有多种可能的终检记录或检验项目。请明确这次要核对的批次和温度项目。', sources=[],
+                confidence=0.0, processing_time_ms=int((time.perf_counter()-started)*1000), model=settings.model_name,
+                task_type=task_type, retrieval_mode='search_service', backend='vllm',
+                meta=QAMeta(model_name=settings.model_name, retrieval_status=status, generation_status='not_requested',
+                            evidence_selection=diagnostics))
+    elif scope_set is not None and status not in {"USER_DATA_ONLY","USER_DISABLED"}:
         from services.multi_scope_evidence import discover as discover_multiple
         selected, diagnostics, scope_filters, scope_caches, multi_reads = discover_multiple(
             scope_set, service._get_search_client(), question, intent, query_plan)

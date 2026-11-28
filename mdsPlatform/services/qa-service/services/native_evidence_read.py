@@ -4,6 +4,22 @@ import hashlib,json,re,uuid
 from services.native_record_context import context_record
 from services.document_contract import READ_VERSION as DOCUMENT_READ_VERSION
 CSV_READ_VERSION='native-csv-selected-fields-2026-10-27.1'
+RELEASE_QUANTITY_FIELDS = {'finished_batch_id', 'released_at', 'final_good', 'unit'}
+_RELEASE_QUANTITY = re.compile(
+    r'放行\s*(?:了\s*)?(?:数量|量|[台套件个]数|(?:多少|几)\s*[台套件个])'
+    r'|(?:多少|几)\s*[台套件个]\s*(?:已|实际)?放行'
+)
+
+
+def asks_actual_release_quantity(question):
+    for clause in re.split(r'[，。；;！？?、,\n]', question):
+        match = _RELEASE_QUANTITY.search(clause)
+        if match and not re.search(
+            r'计划|预计|预定|应当|待|拟|目标|尚未|未|允许|最多|不要|不用|不查|不看|不统计|不核对',
+            clause[max(0, match.start() - 8):match.end()],
+        ):
+            return True
+    return False
 
 def csv_empty_source(fact,bundle):
     """CSV has no native NULL token/type; retain the actual empty field."""
@@ -27,6 +43,8 @@ def _review_fields(question, registered):
         if {'object_id','qc_id','measured_at'} <= registered:
             return {'object_id','qc_id','measured_at','item','actual_value','lower_limit','upper_limit','unit',
                     'quantity_checked','quantity_checked_unit','result','aggregation_method'}
+    if RELEASE_QUANTITY_FIELDS <= registered and asks_actual_release_quantity(question):
+        return RELEASE_QUANTITY_FIELDS | (registered & {'manufacturing_batch_id'})
     if (re.search(r'(?<![A-Za-z0-9_-])SVC-[A-Za-z0-9]+(?![A-Za-z0-9_-])',question,re.I)
             and re.search(r'现场|客户',question) and re.search(r'买方|服务方|退款',question)
             and {'service_id','serial_id','customer_id','inspection'} <= registered):

@@ -3,6 +3,7 @@ import re
 import json
 import time
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import nullcontext
 from contextvars import copy_context
 from datetime import datetime
 from decimal import Decimal, InvalidOperation
@@ -21,6 +22,7 @@ DIMENSION_FIELDS = {'width_mm':'宽度','depth_mm':'深度','height_mm':'高度'
 PACKAGE_BOX_FIELDS = ('package_id','paired_package_id','delivery_line_id','finished_batch_id','sku_id','component_type','box_count')
 SHIPMENT_EVENT_STAGES = {'装车清点完成':'count', '发车':'depart', '到达':'arrive', '客户签收':'sign', '签收':'sign'}
 NAMED_RECORD_SOURCE = re.compile(r'\.(?:csv|xlsx|jsonl?|pdf|txt|png|jpe?g|webp|svg|obj|stp|step)\b', re.I)
+INSPECTION_FOLLOWUP_VERSION = 'native-inspection-followup-2'
 
 SINGLE_REVIEW_ROWS = {
     '放行终检': ('FG', (
@@ -604,7 +606,8 @@ def _native_cells(item):
     return records[0].get('values', {}) if len(records) == 1 else content.get('value') or {}
 
 
-def _exact_native_rows(client, scope, question, filters, intent, key, targets, required_fields, *, qualifiers=None):
+def _exact_native_rows(client, scope, question, filters, intent, key, targets, required_fields, *, qualifiers=None,
+                       require_complete=False):
     """Find exact rows in registered tables, then verify the requested cells by native read."""
     scope = tuple(map(str, scope))
     native_assets = {asset['assetId'] for asset in filters.get('assets', [])
@@ -613,9 +616,11 @@ def _exact_native_rows(client, scope, question, filters, intent, key, targets, r
     qualifiers = qualifiers or {}
     fields = {key, *required_fields, *qualifiers}
     tables = [table for table in filters.get('tables', []) if table.get('scope') == 'corpus'
-              and table['assetId'] in native_assets and fields <= {field['name'] for field in table['fields']}][:8]
+              and table['assetId'] in native_assets and fields <= {field['name'] for field in table['fields']}]
+    if require_complete and len(tables) > 8:
+        return None, []
     known, cache, rows, reads = set(), {}, {}, []
-    for table in tables:
+    for table in tables[:8]:
         for target in targets:
             # Each exact key has its own recall limit, so repeated rows for
             # one key cannot hide the other side of a comparison.
@@ -624,7 +629,10 @@ def _exact_native_rows(client, scope, question, filters, intent, key, targets, r
                     'operation': 'search', 'tableId': table['tableId'], 'topK': 4, 'corpusScope': 'corpus',
                     'hardConditions': [{'field': field, 'op': 'eq', 'value': value} for field, value in selectors.items()]}
             raw = client.professional_search(*scope, plan)
-            for candidate in _bound_candidates(raw, scope, known, plan['topK']):
+            candidates = _bound_candidates(raw, scope, known, plan['topK'])
+            if require_complete and len(raw.get('evidence', [])) >= plan['topK']:
+                return None, reads
+            for candidate in candidates:
                 if any(str(candidate['facts'].get(field, '')).casefold() != value.casefold()
                        for field, value in selectors.items()):
                     raise ValueError('检索返回了不匹配的业务编号，请重试。')
@@ -641,6 +649,123 @@ def _exact_native_rows(client, scope, question, filters, intent, key, targets, r
                 rows.setdefault(target, []).append(source)
                 reads.append(receipt)
     return rows, reads
+
+
+def inspection_followup_anchor(question, prior_questions):
+    if (not prior_questions or IDENTIFIER.search(question) or NAMED_RECORD_SOURCE.search(question)
+            or re.search(r'换成|切换|另一|其他批|改用|只看|仅看|排除', question)
+            or not re.search(r'同一(?:份|条)?(?:[终质]检)?(?:记录|报告|检验)|该(?:[终质]检)?(?:记录|报告)|上轮(?:的)?[终质]检', question)
+            or not all(re.search(term, question) for term in (r'终检', r'温度', r'限值|上下限|下限|上限'))):
+        return None
+    previous = prior_questions[-1]
+    if not re.search(r'终检|出厂检验', previous):
+        return None
+    anchors = {match.group().upper() for match in IDENTIFIER.finditer(previous)}
+    if len(anchors) != 1:
+        return ('', '')
+    anchor, = anchors
+    field = {'FG': 'object_id', 'QC': 'qc_id'}.get(anchor.split('-', 1)[0])
+    return (field, anchor) if field else None
+
+
+def _temperature_inspection(cells):
+    if (not cells or not re.fullmatch(r'终检|出厂检验|final inspection', str(cells.get('qc_type')), re.I)
+            or not re.search(r'温度|temperature', str(cells.get('item')), re.I)
+            or str(cells.get('unit')).strip() not in {'°C', '℃', '摄氏度', '°F', '℉', '华氏度', 'K'}):
+        return False
+    try:
+        lower, upper = (Decimal(str(cells.get(field))) for field in ('lower_limit', 'upper_limit'))
+        return lower.is_finite() and upper.is_finite() and lower <= upper
+    except InvalidOperation:
+        return False
+
+
+def verify_inspection_followup_candidate(question, item):
+    """A bounded read must cover the entire requested row, not the entire table."""
+    provenance = item.get('provenance', {})
+    lookup = provenance.get('verifiedInspectionFollowup', {})
+    bundle = item.get('nativeBundle', {})
+    scope = item.get('frozenScope', {})
+    identity = bundle.get('identity', {})
+    operation = provenance.get('nativeReadOperation', {})
+    coverage = bundle.get('coverage', {})
+    cells = _native_cells(item)
+    field, target = lookup.get('anchorField'), lookup.get('anchorValue')
+    if (lookup.get('version') != INSPECTION_FOLLOWUP_VERSION or lookup.get('question') != question
+            or field not in {'object_id', 'qc_id'} or not isinstance(target, str) or not IDENTIFIER.fullmatch(target)
+            or not scope or any(identity.get(key) != scope.get(key) for key in ('datasetId', 'versionId', 'indexVersionId'))
+            or identity.get('assetId') != item.get('assetId') or identity.get('versionId') != item.get('dataVersion')
+            or identity.get('indexVersionId') != item.get('indexVersion') or not identity.get('sourceSha256')
+            or identity['sourceSha256'] != provenance.get('sourceSha256')
+            or not bundle.get('readId') or not bundle.get('readOutputSha256') or not bundle.get('facts')
+            or operation.get('operation') != 'read_table' or not operation.get('tableId')
+            or coverage.get('returnedRowCount') != 1 or coverage.get('requestedRangeComplete') is not True
+            or coverage.get('truncated') or coverage.get('hasMore')
+            or not 0 < operation.get('rowStart', 0) == operation.get('rowEnd') == coverage.get('rowStart') == coverage.get('rowEnd')
+            or not _temperature_inspection(cells)):
+        return False
+    return str(cells.get(field, '')).casefold() == target.casefold()
+
+
+def discover_inspection_followup(client, scopes, scope_set, question, intent, anchor):
+    """Resolve an exact inspection in the current frozen scopes."""
+    field, target = anchor
+    diagnostics = {'candidateCount': 0, 'rejections': [],
+                   'inspectionFollowup': {'version': INSPECTION_FOLLOWUP_VERSION, 'anchorField': field}}
+    resolution = diagnostics['inspectionFollowup']
+    if not target:
+        resolution['status'] = 'AMBIGUOUS_PRIOR_OBJECT'
+        return [], diagnostics, {}, {}, [], 'NEEDS_CLARIFICATION'
+    required = {'object_id', 'qc_id', 'qc_type', 'item', 'lower_limit', 'upper_limit', 'unit'}
+
+    def read_scope(scope):
+        with scope_set.for_scope(scope) if scope_set else nullcontext():
+            current_budget().remaining()
+            filters = client.capabilities(*scope, discovery=scope_set is not None)['filters']
+            rows, reads = _exact_native_rows(
+                client, scope, question, filters, intent, field, [target], required,
+                require_complete=True,
+            )
+            return filters, rows, reads
+
+    filters_by_scope, candidates, reads = {}, [], []
+    complete = True
+    with ThreadPoolExecutor(max_workers=min(3, len(scopes))) as executor:
+        tasks = [executor.submit(copy_context().run, read_scope, scope) for scope in scopes]
+        for scope, task in zip(scopes, tasks):
+            filters, rows, receipts = task.result()
+            filters_by_scope[scope] = filters
+            reads.extend(receipts)
+            complete &= rows is not None
+            candidates.extend((rows or {}).get(target, []))
+
+    matches = []
+    for item in candidates:
+        if not _temperature_inspection(_native_cells(item)):
+            diagnostics['rejections'].append({'evidenceId': item['evidenceId'], 'reason': 'INSPECTION_ASPECT_MISMATCH'})
+            continue
+        matches.append(item)
+    diagnostics['candidateCount'] = len(candidates)
+    selected = []
+    status = 'NO_RELEVANT_EVIDENCE'
+    resolution['status'] = 'NO_MATCHING_AUTHORIZED_INSPECTION'
+    if not complete or len(matches) > 1:
+        status, resolution['status'] = 'NEEDS_CLARIFICATION', 'AMBIGUOUS_NATIVE_INSPECTION'
+    elif matches:
+        item, = matches
+        key = tuple(item['frozenScope'][name] for name in ('datasetId', 'versionId', 'indexVersionId'))
+        item['scoreType'] = 'verified_inspection_followup'
+        item['provenance']['verifiedInspectionFollowup'] = {
+            'version': INSPECTION_FOLLOWUP_VERSION, 'question': question, 'anchorField': field, 'anchorValue': target,
+        }
+        selected, admission = select_evidence(question, [item], intent, scoped_filters=filters_by_scope[key])
+        diagnostics['rejections'].extend(admission['rejections'])
+        if selected:
+            status, resolution['status'] = 'OK', 'EXACT_NATIVE_INSPECTION_ADMITTED'
+    if current():
+        current().candidate_admission(candidates, selected, diagnostics['rejections'])
+        current().event('inspectionFollowup', resolution)
+    return selected, diagnostics, filters_by_scope, {scope: {} for scope in scopes}, reads, status
 
 
 def partial_business_review(client, scope, question, filters, intent):

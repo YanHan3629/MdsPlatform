@@ -58,7 +58,11 @@
       location.replace(entry + (route ? '#' + route : ''));
     };
     const showForm = () => { form.hidden = false; form.inert = false; };
-    const showStatus = message => { status.textContent = message; };
+    function setStatus(element, message, error = false) {
+      element.textContent = message;
+      element.dataset.tone = error ? 'error' : 'info';
+    }
+    const showStatus = (message, error) => setStatus(status, message, error);
     window.addEventListener('dataspace-identity', ({detail}) => {
       if (detail.reason === 'page-hidden') {
         form.elements.password.value = '';
@@ -77,11 +81,11 @@
       retry.hidden = detail.reason !== 'authority-unavailable';
       if (!detail.authenticated) {
         showForm();
-        if (detail.reason === 'authority-unavailable') showStatus(notices.unavailable);
-        else if (detail.reason === 'session-invalid') showStatus(notices.expired);
+        if (detail.reason === 'authority-unavailable') showStatus(notices.unavailable, true);
+        else if (detail.reason === 'session-invalid') showStatus(notices.expired, true);
         else if (detail.reason === 'another-tab-changed-identity') showStatus(notices.switched);
         else if (detail.reason === 'signed-out' || detail.reason === 'backend-changed') {
-          showStatus(Object.hasOwn(notices, note) ? notices[note] : '');
+          showStatus(Object.hasOwn(notices, note) ? notices[note] : '', note === 'unavailable' || note === 'expired');
           retry.hidden = note !== 'unavailable';
         }
       }
@@ -106,7 +110,7 @@
         else proceed();
       } catch (error) {
         if (error.name !== 'AbortError') {
-          showStatus(error.name === 'TimeoutError' || error instanceof TypeError ? notices.unavailable : error.message);
+          showStatus(error.name === 'TimeoutError' || error instanceof TypeError ? notices.unavailable : error.message, true);
         }
       } finally {
         form.elements.password.value = '';
@@ -119,18 +123,18 @@
       if (busy) return;
       const {newPassword, confirmPassword} = activationForm.elements;
       if (newPassword.value !== confirmPassword.value) {
-        activationStatus.textContent = '两次输入的新密码不一致。';
+        setStatus(activationStatus, '两次输入的新密码不一致。', true);
         return;
       }
       busy = true;
       activationButton.disabled = true;
-      activationStatus.textContent = '正在激活…';
+      setStatus(activationStatus, '正在激活…');
       try {
         form.elements.userName.value = await auth.activate(newPassword.value);
         showStatus('激活完成，请使用新密码登录。');
         form.elements.password.focus();
       } catch (error) {
-        if (error.name !== 'AbortError') activationStatus.textContent = error.message;
+        if (error.name !== 'AbortError') setStatus(activationStatus, error.message, true);
       } finally {
         busy = false;
         activationButton.disabled = false;
@@ -149,6 +153,7 @@
 
   function protectBusiness() {
     const shell = byId('businessShell');
+    const pageTitle = byId('businessPageTitle');
     const waiting = byId('sessionWaiting');
     const waitingText = byId('sessionWaitingText');
     let started = false, leaving = false;
@@ -174,8 +179,10 @@
         const route = link.hash.slice(1);
         link.hidden = !allowed.has(route);
         link.classList.toggle('active', route === page);
-        if (route === page) link.setAttribute('aria-current', 'page');
-        else link.removeAttribute('aria-current');
+        if (route === page) {
+          link.setAttribute('aria-current', 'page');
+          if (pageTitle) pageTitle.textContent = link.textContent;
+        } else link.removeAttribute('aria-current');
       }
       byId('noBusinessPermission').hidden = businessPages.length > 0;
       byId('businessTools').hidden = !businessPages.length;

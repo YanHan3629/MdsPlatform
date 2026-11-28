@@ -716,7 +716,7 @@ def merge_image_quantity_revision(initial_result, replacement_raw, keys, *, edit
 
 def render_cited_blocks(raw, source_count, *, qualitative_images=False, sources=None, part_count=0,
                         image_use_completion=False, legacy_digit_pattern=False, label_paragraph_quantities=False):
-    from services.user_input_evidence import image_label_selection, image_label_statements
+    from services.user_input_evidence import has_inspection_image_receipt, image_label_selection, image_label_statements
 
     select_labels = image_label_selection(sources)
     if label_paragraph_quantities and (not select_labels or part_count or image_use_completion or legacy_digit_pattern):
@@ -741,6 +741,10 @@ def render_cited_blocks(raw, source_count, *, qualitative_images=False, sources=
         if not isinstance(paragraph, dict) or paragraph.keys() != {'text', 'source_indices'}:
             raise ValueError('BUSINESS_CITED_BLOCKS_INVALID_SHAPE')
         text, indices = paragraph['text'], paragraph['source_indices']
+        if (isinstance(text, str) and decision is None and sources and isinstance(indices, list)
+                and len(indices) == 1 and type(indices[0]) is int and 1 <= indices[0] <= len(sources)
+                and has_inspection_image_receipt(sources[indices[0] - 1])):
+            text = ' '.join(line.strip() for line in text.strip().splitlines())
         if not isinstance(text, str) or len(text.strip().splitlines()) != 1:
             raise ValueError('BUSINESS_CITED_BLOCKS_INVALID_TEXT')
         if image_use_completion:
@@ -1741,7 +1745,7 @@ def _pdf_power_absence_claim(text,sources):
 
 def validate(answer, sources, *, legacy_image_quantities=False):
     from services.text_temporal_literals import tokens as temporal_tokens
-    from services.user_input_evidence import image_label_statements
+    from services.user_input_evidence import has_inspection_image_receipt, image_label_statements
 
     cites = {int(match) for match in CITATION.findall(answer)}
     if not cites or any(index < 1 or index > len(sources) for index in cites):
@@ -1803,6 +1807,11 @@ def validate(answer, sources, *, legacy_image_quantities=False):
                 assessed_images.update(references)
             if len(references) == 1 and clean.strip() in label_statements[next(iter(references))]:
                 continue
+            if (any(has_inspection_image_receipt(sources[i - 1]) for i in references)
+                    and re.search(r'报告号|报告编号|检验编号|判定|合格|\b[A-Za-z]{2,12}-[A-Za-z0-9-]+\b', clean)
+                    and not re.fullmatch(r'\s*(?:无法|未能|难以)(?:确认|辨认|核验)(?:全部|其余)?'
+                                         r'(?:的)?(?:报告号|样品行|实测值|合格判定)[。.]?\s*', clean)):
+                return {'accepted': False, 'reason': 'IMAGE_INSPECTION_ROW_NOT_VERIFIED', 'answerLine': line_number}
             if has_located_labels and _has_verbal_image_quantity(unicodedata.normalize('NFKC', clean)):
                 return {'accepted': False, 'reason': 'NUMERIC_VALUE_NOT_FOUND_IN_CITED_INPUT', 'answerLine': line_number}
             # An original attachment position identifies the cited input.

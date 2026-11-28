@@ -86,7 +86,10 @@ def _child(connection,raw,format,parameters):
     resource.setrlimit(resource.RLIMIT_NOFILE,(64,64))
     try:
         if format=='attachment_labels':
-            from professional.image_label_observations import observe
+            if parameters.get('inspection'):
+                from attachment_inspection import observe
+            else:
+                from professional.image_label_observations import observe
             connection.send(observe(raw,parameters['seconds']));return
         if parameters.get('dashboard'):
             from dashboard_thumbnail import render
@@ -243,14 +246,18 @@ class Handler(BaseHTTPRequestHandler):
             return self.reply(401,{'error':'ATTACHMENT_LABEL_IDENTITY_REQUIRED'})
         try:
             body=self.read_json_body(4*((MAX_ATTACHMENT_LABEL_BYTES+2)//3)+4096,'ATTACHMENT_LABEL_BYTE_LIMIT')
-            if not isinstance(body,dict) or set(body)!={'imageBase64','imageSha256'}:
+            if (not isinstance(body,dict) or set(body) - {'imageBase64','imageSha256','inspectionRows'}
+                    or not {'imageBase64','imageSha256'} <= body.keys()
+                    or type(body.get('inspectionRows', False)) is not bool):
                 raise Invalid('ATTACHMENT_LABEL_REQUEST_INVALID')
             image=base64.b64decode(body['imageBase64'],validate=True)
             if len(image)>MAX_ATTACHMENT_LABEL_BYTES:raise Invalid('ATTACHMENT_LABEL_BYTE_LIMIT',413)
             identity=digest(image)
             if body['imageSha256']!=identity:raise Invalid('ATTACHMENT_LABEL_IMAGE_CHANGED',409)
+            inspection=body.get('inspectionRows',False)
             with queue_module.cpu_evidence_slot(timeout=1):
-                result=execute(image,'attachment_labels',{'seconds':4.5},deadline_seconds=6)
+                result=execute(image,'attachment_labels',{'seconds':7 if inspection else 4.5,'inspection':inspection},
+                               deadline_seconds=8.5 if inspection else 6)
             return self.reply(200,dict(result,imageSha256=identity))
         except Invalid as error:self.reply(error.status,{'error':error.code})
         except (ValueError,TypeError):self.reply(400,{'error':'ATTACHMENT_LABEL_REQUEST_INVALID'})

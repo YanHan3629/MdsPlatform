@@ -1,0 +1,372 @@
+/* Account information and management forms share the workspace layout. */
+
+:is(#identity, #identityManagement).show {
+  container: identity-workspace / inline-size;
+  display: grid;
+  gap: 16px;
+  padding: var(--workspace-gutter);
+}
+
+:is(#identity, #identityManagement).show .card {
+  padding: clamp(16px, 2vw, 24px);
+  background: #fff;
+}
+
+:is(#identity, #identityManagement).show .card-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin-bottom: 15px;
+}
+
+:is(#identity, #identityManagement).show h2 {
+  margin: 0;
+  padding-inline-start: 10px;
+  border-inline-start: 3px solid #417fac;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+:is(#identity, #identityManagement).show p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+:is(#identity, #identityManagement).show :is(h2, .card-head) + p { margin-top: 12px; }
+
+:is(#identity, #identityManagement).show .form-grid {
+  gap: 12px 16px;
+  margin-top: 14px;
+}
+
+:is(#identity, #identityManagement).show label:has(> :is(input:not([type="checkbox"]), select, textarea)) {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+  color: #344e63;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+:is(#identity, #identityManagement).show :is(input:not([type="checkbox"]), select, textarea) {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 38px;
+  padding: 7px 10px;
+  border-color: #bccdde;
+  border-radius: 6px;
+  font-weight: 400;
+}
+
+:is(#identity, #identityManagement).show :is(input, textarea)::placeholder { color: #5e7184; opacity: 1; }
+
+:is(#identity, #identityManagement).show :is(input, select, textarea):disabled,
+:is(#identity, #identityManagement).show form[inert] :is(input, select, textarea) { background: #f5f7fa; }
+
+:is(#identity, #identityManagement).show .btn { max-width: 100%; overflow-wrap: anywhere; }
+
+:is(#identity, #identityManagement).show button[type="submit"] { min-height: 38px; }
+
+:is(#identity, #identityManagement).show :is(#identityCloseForm, #identityDeleteForm, #identityDeleteTypeForm) .btn,
+:is(#identity, #identityManagement).show #identityBulkLogout.btn {
+  border-color: #e7c6c6;
+  background: #fff8f7;
+  color: #8c3232;
+}
+
+:is(#identity, #identityManagement).show :is(#identityCloseForm, #identityDeleteForm, #identityDeleteTypeForm) .btn:hover:not(:disabled),
+:is(#identity, #identityManagement).show #identityBulkLogout.btn:hover:not(:disabled) {
+  border-color: #d5a3a3;
+  background: #fbe9e7;
+}
+
+@container identity-workspace (max-width: 540px) {
+  :is(#identity, #identityManagement).show .form-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@container identity-workspace (min-width: 700px) {
+  :is(#identity, #identityManagement).show :is(#identityCloseForm, #identityResetForm, #identityDeleteForm) {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+  }
+  :is(#identity, #identityManagement).show :is(#identityCloseForm, #identityResetForm, #identityDeleteForm) > label { grid-column: auto; }
+}
+
+#identity.show #identitySummary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+}
+
+#identity.show #identitySummary p {
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--workspace-hover);
+  text-wrap: pretty;
+}
+
+#identity.show #identitySummary p:first-child {
+  grid-column: 1 / -1;
+  padding: 12px 14px;
+  border-inline-start: 3px solid #417fac;
+  background: #edf4fa;
+}
+
+#identity.show #identitySummary b { color: var(--ink); font-size: 20px; font-weight: 700; }
+
+#identity.show .identity-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+#identity.show .identity-actions:not(:has(button:not([hidden]))),
+#identity.show #identityEffectiveOperations:empty { display: none; }
+
+#identity.show #identityEffectiveOperations {
+  gap: 6px 8px;
+  margin-top: 16px;
+  padding-top: 13px;
+  border-top: 1px solid var(--line);
+}
+
+#identity.show #identityEffectiveOperations span {
+  max-width: 100%;
+  padding: 4px 8px;
+  border-radius: 5px;
+  background: #edf4fa;
+  color: #34536a;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+#identity.show #identitySelfForms { grid-template-columns: minmax(0, 1fr); margin: 0; }
+
+#identity.show #identityLogout { margin-top: 12px; }
+
+#identity.show #identityCloseForm { padding-top: 14px; border-top: 1px solid var(--line); }
+
+@container identity-workspace (min-width: 700px) {
+  #identity.show #identitySummary { grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr)); }
+  #identity.show #identityPasswordForm { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #identity.show #identityPasswordForm > label { grid-column: auto; }
+}
+
+#identityManagement.show #identityManagementNotice { margin-bottom: 12px; }
+
+#identityManagement.show > .card > button { margin: 0 8px 4px 0; }
+
+#identityManagement.show #identityManagementContent,
+#identityManagement.show #identityManagementContent > .grid.two {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  margin: 0;
+}
+
+#identityManagement.show label:has(> :is(#identityUserSelect, #identityTypeSelect)) { max-width: 540px; }
+
+#identityManagement.show :is(#identityUserState, #identityTypeMembers, #identityAuditStatus):not(:empty) {
+  margin: 9px 0 0;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--workspace-hover);
+}
+
+#identityManagement.show #identityUserForm + .filters {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+#identityManagement.show #identityUserForm + .filters > .btn { width: auto; }
+
+#identityManagement.show :is(#identityResetForm, #identityDeleteForm, #identityDeleteTypeForm) {
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+#identityManagement.show #identityQualificationsPanel .form-grid {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--workspace-hover);
+}
+
+#identityManagement.show .identity-operation-picker {
+  min-width: 0;
+  margin: 0;
+  padding: 12px;
+  border-color: var(--line);
+  border-radius: 8px;
+  background: var(--workspace-hover);
+}
+
+#identityManagement.show .identity-operation-picker legend {
+  padding: 0 6px;
+  color: #315b7a;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+#identityManagement.show #identityOperationPicker {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+  align-items: start;
+  gap: 10px;
+}
+
+#identityManagement.show #identityOperationPicker .identity-operation-group {
+  min-width: 0;
+  margin: 0;
+  padding: 9px 10px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+}
+
+#identityManagement.show .identity-operation-group b {
+  display: block;
+  margin-bottom: 4px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+  color: #233f55;
+  font-size: 13px;
+}
+
+#identityManagement.show .identity-operation-group label {
+  padding: 5px 3px;
+  border-radius: 4px;
+  overflow-wrap: anywhere;
+}
+
+#identityManagement.show .identity-operation-group label:hover:has(input:enabled) { background: var(--workspace-hover); }
+
+#identityManagement.show .identity-operation-group label:has(input:disabled) { color: var(--muted); }
+
+#identityManagement.show .identity-operation-group input[type="checkbox"] {
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--brand);
+}
+
+#identityManagement.show #identityAuditForm { align-items: end; gap: 10px; margin-top: 14px; }
+
+#identityManagement.show #identityAuditForm > label { flex: 1 1 240px; max-width: 460px; }
+
+#identityManagement.show #identityAuditForm > .btn { width: auto; min-height: 38px; }
+
+#identityManagement.show #identityAuditRows:not(:empty) { gap: 9px; margin-top: 12px; }
+
+#identityManagement.show #identityAuditRows article {
+  min-width: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  overflow-wrap: anywhere;
+}
+
+#identityManagement.show #identityAuditRows article p { margin-top: 4px; }
+
+#identityManagement.show #identityAuditRows summary { margin-top: 8px; font-size: 13px; font-weight: 650; }
+
+#identityManagement.show #identityAuditRows pre {
+  max-height: 45vh;
+  overflow: auto;
+  margin: 8px 0 0;
+  padding: 10px;
+  border-radius: 5px;
+  background: var(--workspace-hover);
+  white-space: pre-wrap;
+}
+
+@container identity-workspace (min-width: 700px) {
+  #identityManagement.show #identityUserForm > label:has(> :is(#identityPrimaryType, #identityAdditionalTypes)) {
+    grid-column: auto;
+    align-self: start;
+  }
+  #identityManagement.show #identityQualificationsPanel {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 14px;
+    align-items: start;
+  }
+  #identityManagement.show #identityQualificationsPanel > :is(h2, p) { grid-column: 1 / -1; }
+  #identityManagement.show #identityQualificationsPanel > :is(p, form) { margin-top: 0; }
+}
+
+@container identity-workspace (min-width: 780px) {
+  #identityManagement.show #identityTypeForm { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  #identityManagement.show #identityTypeForm > label:not(.full) { grid-column: span 2; }
+  #identityManagement.show #identityTypeForm > label:has(select[multiple]) { grid-column: span 3; }
+  #identityManagement.show #identityTypeForm > .btn { grid-column: 1 / -1; }
+  #identityManagement.show #identityDeleteTypeForm { grid-template-columns: repeat(2, minmax(0, 1fr)) auto; align-items: end; }
+  #identityManagement.show #identityOperationPicker { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.identity-impact-dialog {
+  padding: clamp(14px, 3vw, 24px);
+  border: 1px solid #d7e2ec;
+  border-radius: 10px;
+  background: #fff;
+  color: #1a2f42;
+  box-shadow: 0 12px 38px rgb(24 48 68 / 18%);
+  overflow-wrap: anywhere;
+}
+
+.identity-impact-dialog::backdrop { background: rgb(24 48 68 / 48%); }
+
+.identity-impact-dialog > h3 { margin: 0; font-size: 18px; }
+
+.identity-impact-dialog p { margin: 9px 0; color: #506477; }
+
+.identity-impact-dialog > section {
+  margin: 12px 0;
+  padding: 10px 14px;
+  border: 1px solid #d7e2ec;
+  border-radius: 8px;
+  background: #f3f7fb;
+}
+
+.identity-impact-dialog h4 { margin: 0; }
+
+.identity-impact-dialog > div:last-child {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: end;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid #d7e2ec;
+}
+
+.identity-impact-dialog button {
+  min-height: 36px;
+  padding: 6px 12px;
+  border: 1px solid #c7d5e2;
+  border-radius: 6px;
+  background: #fff;
+  color: #294357;
+  font: inherit;
+  font-weight: 650;
+}
+
+.identity-impact-dialog button:last-child { border-color: #155e9b; background: #155e9b; color: #fff; }
+
+.identity-impact-dialog button:enabled { cursor: pointer; }
+
+.identity-impact-dialog button:disabled { opacity: .55; }
+
+.identity-impact-dialog button:focus-visible { outline: 2px solid #2680bd; outline-offset: 2px; }

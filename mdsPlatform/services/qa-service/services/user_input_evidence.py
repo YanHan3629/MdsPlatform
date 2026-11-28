@@ -4,6 +4,7 @@ from io import BytesIO
 from PIL import Image
 from core.request_budget import CAPABILITIES, max_image_pixels
 from schemas.qa_resp import SourceItem
+from services.attachment_label_client import INSPECTION_RECIPE
 
 VERSION='user-input-receipt-2026-10-27.1'
 IMAGE_CONTEXT='用户所附图片，文件名不构成图片内容依据。'
@@ -56,7 +57,8 @@ def _register(kind,input_id,context,original,locator,question,trace,part=None,la
         if labels:
             require(labels['imageSha256']==part['sha256'],'USER_IMAGE_LABEL_INPUT_CHANGED')
             receipt['imageLabels']=labels
-            receipt['imageLabelSelection']=IMAGE_LABEL_SELECTION
+            if _label_entries(labels):
+                receipt['imageLabelSelection']=IMAGE_LABEL_SELECTION
     trace.event('userInputReceipt',receipt)
     return SourceItem(source_id=input_id,source_type=kind,evidence_id=evidence,representation_id=representation,
         original_format=original['originalFormat'],locator=locator,model_context=context,
@@ -118,15 +120,47 @@ def drawing_unit_statement(item):
     return f"原图识别到图纸单位声明“{item['unitText']}”，仅表示图纸声明，不是实物测量。"
 
 
+def _inspection_report_statement(report):
+    return f"检验报告号 {report['reportId']}。"
+
+
+def _inspection_sample_statement(row):
+    return f"样品 {row['sampleId']} 实测 {row['valueText']} {row['unitText']}，判定{row['verdict']}。"
+
+
+def cited_inspection_image_evidence(labels, lines):
+    report = labels['inspectionReport']
+    selected_report = report if report and _inspection_report_statement(report) in lines else None
+    rows = [row for row in labels['inspectionRows'] if _inspection_sample_statement(row) in lines]
+    return {**labels, 'inspectionReport': selected_report, 'inspectionRows': rows} if selected_report or rows else None
+
+
+def _label_entries(labels):
+    if not labels:
+        return []
+    if labels.get('recipe') == INSPECTION_RECIPE:
+        report = labels['inspectionReport']
+        if not report:
+            return []
+        return [(_inspection_report_statement(report), report['bbox'])] + [
+            (_inspection_sample_statement(row), row['bbox']) for row in labels['inspectionRows']
+        ]
+    versioned = labels.get('drawingUnitRecipe') == 'drawing-unit-double-ocr-1'
+    return [(label_statement(item,drawing_units=versioned,declared_length_unit=_declared_length_unit(item,labels)),
+             item['bbox']) for item in labels['observations']] + [
+        (drawing_unit_statement(item), item['bbox']) for item in labels.get('drawingUnits',[])
+    ]
+
+
 def image_label_statements(source):
     receipt = source.provenance.get('userInputReceipt', {})
     labels = receipt.get('imageLabels') if source.source_type == 'user_image' else None
-    if not labels:
-        return []
-    versioned = labels.get('drawingUnitRecipe') == 'drawing-unit-double-ocr-1'
-    return ([label_statement(item,drawing_units=versioned,declared_length_unit=_declared_length_unit(item,labels))
-             for item in labels['observations']]
-            + [drawing_unit_statement(item) for item in labels.get('drawingUnits',[])])
+    return [statement for statement, _ in _label_entries(labels)]
+
+
+def has_inspection_image_receipt(source):
+    return (source.source_type == 'user_image' and is_user(source)
+            and source.provenance.get('userInputReceipt', {}).get('imageLabels', {}).get('recipe') == INSPECTION_RECIPE)
 
 
 def image_declared_quantities(source):
@@ -155,11 +189,8 @@ def image_label_selection(sources):
 
 def image_source(input_id,original,part,question,trace,labels=None):
     context = IMAGE_CONTEXT
-    if labels:
-        versioned = labels.get('drawingUnitRecipe') == 'drawing-unit-double-ocr-1'
-        statements = [(label_statement(item,drawing_units=versioned,declared_length_unit=_declared_length_unit(item,labels)),item['bbox'])
-                      for item in labels['observations']]
-        statements += [(drawing_unit_statement(item),item['bbox']) for item in labels.get('drawingUnits',[])]
+    statements = _label_entries(labels)
+    if statements:
         observations = [{'labelId':chr(ord('A') + index),'statement':text,'bbox':box}
                         for index,(text,box) in enumerate(statements)]
         context += ' 下列文字是同一入模图像上的局部识别标注及像素位置：' + json.dumps(observations,ensure_ascii=False)

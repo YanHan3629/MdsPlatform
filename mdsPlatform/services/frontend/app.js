@@ -79,9 +79,9 @@ function chainOwner() { return state.snapshot?.chainOwner || { name: '未登录'
 
 function renderKpis() {
   const k = state.snapshot?.kpis || {};
-  const owner = chainOwner();
+  const organizationName = mdsOrganizationName(window.mdsIdentity.identity);
   const cards = [
-    ['当前组织', owner.name || '待绑定', '身份来自登录账号'],
+    ['当前组织', organizationName, '身份来自登录账号'],
     ['数据集', k.datasets ?? 0, '默认有效版本，不累计历史副本'],
     ['原始文件', fmt.format(k.fileCount ?? 0), '业务记录数：未统计'],
     ['索引已就绪', k.readyDatasets ?? 0, '以真实发布任务为准'],
@@ -163,7 +163,10 @@ async function showQuality(id) {
   const report=await api(`/quality/${encodeURIComponent(id)}`);
   if(revision!==session.revision)return;
   const coverage=report.coverage||{};
-  $('#qualityReport').innerHTML=`<p><b>${esc(mdsLabel(report.status))} · ${esc(mdsLabel(report.jobStatus))}</b> · 任务 ${esc(report.reportId)}</p><p>版本 ${esc(report.versionId)} · 规则 ${esc(report.rulesVersion)}</p><p>已测断言 ${esc(report.measuredCount)}，通过 ${esc(report.passedCount)}，关键阻断 ${esc(report.blockingCount)}，未评估规则范围 ${esc(coverage.unassessedRuleScopes??'尚未完成')}。</p><p>${esc(coverage.formula||'后台正在读取真实快照')}</p>${report.error?`<p>${esc(mdsSystemMessage(report.error,'质量检查未完成，请查看报告。'))}</p>`:''}<button class="btn" id="qualityRefresh">刷新报告</button> <button class="btn" id="qualityDownload">下载完整 JSON 报告</button><details><summary>问题定位（前 100 项）</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">${esc(JSON.stringify((report.checks||[]).filter(c=>c.status!=='PASS'&&c.status!=='NOT_APPLICABLE').slice(0,100),null,2))}</pre></details>`;
+  const formula=coverage.formula==='100 * passedAssertions / measuredAssertions; NOT_ASSESSED is never PASS; publish also requires zero critical blockers'
+    ? '得分为通过断言数除以已测断言数，再乘以 100。未评估项不计为通过。发布要求关键阻断为零。'
+    : mdsSystemMessage(coverage.formula,'计算说明见完整 JSON 报告。')||'后台正在读取真实快照';
+  $('#qualityReport').innerHTML=`<p><b>${esc(mdsLabel(report.status))} · ${esc(mdsLabel(report.jobStatus))}</b> · 任务 ${esc(report.reportId)}</p><p>版本 ${esc(report.versionId)} · 规则 ${esc(report.rulesVersion)}</p><p>已测断言 ${esc(report.measuredCount)}，通过 ${esc(report.passedCount)}，关键阻断 ${esc(report.blockingCount)}，未评估规则范围 ${esc(coverage.unassessedRuleScopes??'尚未完成')}。</p><p>${esc(formula)}</p>${report.error?`<p>${esc(mdsSystemMessage(report.error,'质量检查未完成，请查看报告。'))}</p>`:''}<button class="btn" id="qualityRefresh">刷新报告</button> <button class="btn" id="qualityDownload">下载完整 JSON 报告</button><details><summary>问题定位（前 100 项）</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere">${esc(JSON.stringify((report.checks||[]).filter(c=>c.status!=='PASS'&&c.status!=='NOT_APPLICABLE').slice(0,100),null,2))}</pre></details>`;
   $('#qualityRefresh').onclick=()=>showQuality(id).catch(e=>{if(e.name!=='AbortError')toast(e.message);});
   $('#qualityDownload').onclick=event=>{
     if(revision!==session.revision||!event.currentTarget.isConnected)return;
@@ -219,12 +222,23 @@ function renderContracts() {
   $('#contractTable').innerHTML = rows.map(c => {
     const provider=c.providerOrgId===chainOwner().orgId,consumer=c.consumerOrgId===chainOwner().orgId;
     const pending=c.status==='PENDING_CONFIRMATION',confirmed=c.status==='CONFIRMED';
+    const qualityDetails = [
+      c.measuredQuality == null || c.measuredQuality === '' ? '' : `实测 ${esc(c.measuredQuality)}%`,
+      esc(c.qualityRulesVersion)
+    ].filter(Boolean).join(' · ');
     return `
     <tr>
-      <td><b>${esc(c.contractName)} · 修订 ${esc(c.revision)}</b><p>${esc(c.contractId)}</p><p>${esc(mdsLabel(c.status))} · 授权状态 ${esc(mdsLabel(c.authorizationStatus))}</p></td>
-      <td>${esc(c.businessName || '-')}<p>${esc(c.productName)} / ${esc(c.versionName)} / 产品修订 ${esc(c.productRevision)}</p><p>${esc(mdsLabel(c.scopeType,'范围待核对'))} · ${esc(c.fileCount)} 文件</p></td>
+      <td><b>${esc(c.contractName)} <span class="contract-token contract-revision">· 修订 ${esc(c.revision)}</span></b>
+        <p>${esc(c.contractId)}</p><p>${esc(mdsLabel(c.status))} · <span class="contract-token">授权状态 ${esc(mdsLabel(c.authorizationStatus))}</span></p></td>
+      <td>${esc(c.businessName || '-')}
+        <p>${esc(c.productName)} / <span class="contract-token">${esc(c.versionName)}</span> / <span class="contract-token">产品修订 ${esc(c.productRevision)}</span></p>
+        <p>${esc(mdsLabel(c.scopeType,'范围待核对'))} · <span class="contract-token">${esc(c.fileCount)} 文件</span></p></td>
       <td>${esc(c.providerName)}<p>→ ${esc(c.consumerName)}</p></td>
-      <td>${esc(c.sendTime)}<p>有效期 ${esc(c.validFrom)} 至 ${esc(c.validTo)}</p><p>${esc(c.receiverEndpoint)}</p></td><td>${c.qualityThreshold==null?'不另设数值门槛':'≥ '+esc(c.qualityThreshold)+'%'}<p>实测 ${esc(c.measuredQuality)}% · ${esc(c.qualityRulesVersion)}</p></td><td>${c.pushStatus?status(c.pushStatus):'—'}<p>${esc(c.error?mdsSystemMessage(c.error,'交付任务未完成，请查看任务记录。'):c.revokeReason||'')}</p></td>
+      <td><span class="contract-token">${esc(c.sendTime)}</span>
+        <p>有效期 <span class="contract-token">${esc(c.validFrom)}</span> <span class="contract-token">至 ${esc(c.validTo)}</span></p>
+        <p>${esc(c.receiverEndpoint)}</p></td>
+      <td class="contract-quality">${c.qualityThreshold==null?'不另设数值门槛':'≥ '+esc(c.qualityThreshold)+'%'}<p>${qualityDetails}</p></td>
+      <td>${c.pushStatus?status(c.pushStatus):'—'}<p>${esc(c.error?mdsSystemMessage(c.error,'交付任务未完成，请查看任务记录。'):c.revokeReason||'')}</p></td>
       <td><button class="btn link" data-contract-history="${esc(c.contractId)}">条款记录</button>
         ${c.hasAccess&&canSearch?`<button class="btn link" data-open-product="${esc(c.productId)}" data-version="${esc(c.productVersionId)}" data-target="#retrieval">进入冻结版本检索</button>`:''}
         ${pending&&consumer&&canConfirm?`<button class="btn" data-confirm-contract="${esc(c.contractId)}" data-revision="${esc(c.revision)}">确认修订 ${esc(c.revision)}</button>`:''}
