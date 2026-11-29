@@ -1,0 +1,10 @@
+part_id,name,part_class,revision,spec,unit,supplier_id,unit_price_cny_tax_included,source_id,technical_applicability
+PART-63E54BE26C,大流量排水泵水路接头,水路连接件,A,直角带法兰接头，出口32mm,个,ENT-5A12ACD3A2,72,FIVE-H02,仅SKU-W12F的标准接口
+PART-3410E759D9,洗碗循环泵,洗碗循环泵,A,6套餐具/专用喷淋流量,个,ENT-5A12ACD3A2,417,FIVE-H02,仅SKU-Q6T的标准接口
+PART-88373B7AC5,洗碗循环泵,洗碗循环泵,A,8套餐具/专用喷淋流量,个,ENT-5A12ACD3A2,405,FIVE-H02,仅SKU-Q8T的标准接口
+PART-6129E06964,洗碗循环水路连接阀体,水路连接件,A,进出口25mm双密封接口,个,ENT-5A12ACD3A2,79,FIVE-H02,仅SKU-Q12F的标准接口
+PART-E50726DFFF,洗碗循环泵,洗碗循环泵,A,12套餐具/专用喷淋流量,个,ENT-5A12ACD3A2,417,FIVE-H02,仅SKU-Q12F的标准接口
+PART-D649732F3A,洗碗循环泵,洗碗循环泵,A,14套餐具/专用喷淋流量,个,ENT-5A12ACD3A2,414,FIVE-H02,仅SKU-Q14F的标准接口
+PART-EC0A10D40F,洗碗循环泵,洗碗循环泵,A,14套餐具/专用喷淋流量,个,ENT-5A12ACD3A2,414,FIVE-H02,仅SKU-Q14B的标准接口
+PART-55019FF0A5,洗碗循环泵,洗碗循环泵,A,16套餐具/专用喷淋流量,个,ENT-5A12ACD3A2,414,FIVE-H02,仅SKU-Q16B的标准接口
+PART-6D1A5D54AA,共用进水电磁阀,进水阀,A,220V/50Hz/3/4英寸/统一水路入口，不改变滚筒和波轮驱动,个,ENT-5A12ACD3A2,48,FIVE-H03,统一明确接口适配：SKU-W9F;SKU-W12F;SKU-W10T;SKU-W12T

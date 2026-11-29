@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-2CC48BE6D4,沐川制冷模拟有限公司,零件供应,True,,,,制冷压缩机
+节点,ENT-2CC48BE6D4,镇江工厂_COMP,,,NODE-D1C6758FD7,供应工厂,镇江,制冷压缩机

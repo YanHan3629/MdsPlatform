@@ -1,0 +1,4 @@
+{"event_id":"EV-A81C37B95A","entity_id":"SB-723C2620E2","event_type":"到货待检","timestamp":"2026-09-26T08:00:00+08:00","quantity":7,"from_state":"在途","to_state":"待检","reference_id":"PL-E2C5056CFF","note":"来料事件，数量单位个","sku_ids":["SKU-R360"]}
+{"event_id":"EV-C17BAEFB53","entity_id":"SB-723C2620E2","event_type":"来料放行","timestamp":"2026-09-26T08:55:00+08:00","quantity":7,"from_state":"待检","to_state":"可用","reference_id":"QC-24AA02A6B8","note":"来料事件，数量单位个","sku_ids":["SKU-R360"]}
+{"event_id":"EV-7DA5A74EAE","entity_id":"SB-D2061CB929","event_type":"到货待检","timestamp":"2026-09-26T09:49:00+08:00","quantity":5,"from_state":"在途","to_state":"待检","reference_id":"PL-9601771CA2","note":"来料事件，数量单位个","sku_ids":["SKU-D9H"]}
+{"event_id":"EV-8319258346","entity_id":"SB-D2061CB929","event_type":"来料放行","timestamp":"2026-09-26T10:44:00+08:00","quantity":5,"from_state":"待检","to_state":"可用","reference_id":"QC-9AF07F1B23","note":"来料事件，数量单位个","sku_ids":["SKU-D9H"]}

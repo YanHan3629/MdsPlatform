@@ -11,7 +11,7 @@ import java.nio.charset.StandardCharsets;
 import java.text.Normalizer;
 import java.util.*;
 
-/** SSH-only maintenance entry; stdin JSON is never echoed, logged or accepted by HTTP. */
+/** Operator maintenance entry; private stdin JSON is never accepted by HTTP. */
 public final class AdministratorMaintenanceMain {
     private final JdbcTemplate jdbc;private final TransactionTemplate tx;private final ObjectMapper json;
     private final SeedCredentialPolicy seeds=new SeedCredentialPolicy();private final PasswordHashService hashes=new PasswordHashService();
@@ -20,8 +20,16 @@ public final class AdministratorMaintenanceMain {
     private static final Set<String> FIELDS=Set.of("action","instanceId","targetDatabase","username","password","currentPassword",
         "targetUserId","reasonCode","maintenance","reactivateOrganization","confirm");
     private AdministratorMaintenanceMain(Map<String,Object> input,ObjectMapper mapper) {
-        this.request=input;this.json=mapper;this.action=text("action");this.job=requiredEnv("SLURM_JOB_ID");
-        if(!job.matches("[0-9]+")||!ACTIONS.contains(action))reject("MAINTENANCE_COMPUTE_JOB_REQUIRED");
+        this.request=input;this.json=mapper;this.action=text("action");
+        String allocation=System.getenv("SLURM_JOB_ID");
+        boolean local="local-container".equals(System.getenv("MDS_MAINTENANCE_CONTEXT"))
+            && java.nio.file.Files.isRegularFile(java.nio.file.Path.of("/.dockerenv"))
+            && (allocation==null||allocation.isBlank());
+        this.job=local?"local-container":requiredEnv("SLURM_JOB_ID");
+        if((!local&&!job.matches("[0-9]+"))||!ACTIONS.contains(action))reject("MAINTENANCE_COMPUTE_JOB_REQUIRED");
+        // Local entry is a separate operator-owned container, never an HTTP route.
+        // Keep recovery and upgrades on the established reviewed maintenance path.
+        if(local&&!Set.of("Inspect","Initialize").contains(action))reject("LOCAL_INITIALIZATION_ONLY");
         if(!FIELDS.containsAll(input.keySet()))reject("UNDECLARED_MAINTENANCE_FIELD");
         if(!Objects.equals(text("instanceId"),requiredEnv("MDS_INSTANCE_ID")))reject("TARGET_INSTANCE_MISMATCH");
         String url=requiredEnv("SPRING_DATASOURCE_URL");

@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-5A12ACD3A2,泓泉水路模拟有限公司,零件供应,True,,,,循环泵/排水/进水件
+节点,ENT-5A12ACD3A2,常州工厂_WATER,,,NODE-D7E630441B,供应工厂,常州,循环泵/排水/进水件

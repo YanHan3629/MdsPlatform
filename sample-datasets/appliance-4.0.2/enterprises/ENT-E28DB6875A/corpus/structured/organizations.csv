@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-E28DB6875A,清源热交换模拟有限公司,零件供应,True,,,,热泵/冷凝/电热模块
+节点,ENT-E28DB6875A,扬州工厂_HEAT,,,NODE-84583EB901,供应工厂,扬州,热泵/冷凝/电热模块

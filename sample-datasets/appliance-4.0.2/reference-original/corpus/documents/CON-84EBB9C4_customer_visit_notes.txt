@@ -1,0 +1,82 @@
+栖月家居三型号服务包执行纪要
+模拟记录 | 4.0.2 | Asia/Shanghai
+合同 CON-84EBB9C4 第2条：R500/W8/A72各1服务包、各100 CNY，总300 CNY。
+三次回访仅绑定原已签收代表样机；不修改旧交付、异常或测量，不新增支付事实。
+
+--- 独立服务实例 ---
+service_id: SVC-5B83D437C4
+service_contract_id: CON-84EBB9C4
+sku_id: SKU-R500
+serial_id: SN-E13B4E87
+opened_at: 2026-09-22T09:00:00+08:00
+inspection_at: 2026-09-22T09:05:00+08:00
+resolved_at: 2026-09-22T09:45:00+08:00
+service_company_id: ENT-734C3223
+service_node_id: NODE-CC63B378
+symptom: 门封闭合与通风摆放回访
+inspection: 目视检查门封压合和背部通风空间，用户演示搁架取放
+diagnosis: 门体闭合完整，未发现可见夹物；散热通道未遮挡
+action: 说明食材摆放与开门管理；未更换部件
+retest: 客户复述操作步骤，外观复核无新增异常；仅本次文字观察，未记录连续测量
+state: 关闭/回访完成
+observation_start_at: 2026-09-22T09:10:00+08:00
+observation_end_at: 2026-09-22T09:35:00+08:00
+observation_method: 人工目视与操作演示纪要；无连续采样、不虚构数值测试
+customer_id: ENT-D4FDD152
+observation_node_id: NODE-C5E39CBE
+delivery_line_id: DL-8C74A77D
+service_scope: 原合同第2条该型号1服务包的独立执行；单包100 CNY，三包合计300 CNY；非付款事实，不重复计销售货款
+producer_id: ENT-734C3223
+data_provider_id: ENT-734C3223
+
+--- 独立服务实例 ---
+service_id: SVC-C6465BEC80
+service_contract_id: CON-84EBB9C4
+sku_id: SKU-W8
+serial_id: SN-91445FAA
+opened_at: 2026-09-22T10:00:00+08:00
+inspection_at: 2026-09-22T10:05:00+08:00
+resolved_at: 2026-09-22T10:45:00+08:00
+service_company_id: ENT-734C3223
+service_node_id: NODE-CC63B378
+symptom: 进排水连接与程序使用回访
+inspection: 目视检查进水接头和排水软管，用户演示程序选择
+diagnosis: 接头干燥；排水软管未见折扁；不据目视推断泵性能
+action: 整理外露软管并说明负载分配；未更换部件
+retest: 客户复述操作步骤，外观复核无新增异常；仅本次文字观察，未记录连续测量
+state: 关闭/回访完成
+observation_start_at: 2026-09-22T10:10:00+08:00
+observation_end_at: 2026-09-22T10:35:00+08:00
+observation_method: 人工目视与操作演示纪要；无连续采样、不虚构数值测试
+customer_id: ENT-D4FDD152
+observation_node_id: NODE-C5E39CBE
+delivery_line_id: DL-E046221F
+service_scope: 原合同第2条该型号1服务包的独立执行；单包100 CNY，三包合计300 CNY；非付款事实，不重复计销售货款
+producer_id: ENT-734C3223
+data_provider_id: ENT-734C3223
+
+--- 独立服务实例 ---
+service_id: SVC-B19FC70566
+service_contract_id: CON-84EBB9C4
+sku_id: SKU-A72
+serial_id: SN-9D236655
+opened_at: 2026-09-22T11:00:00+08:00
+inspection_at: 2026-09-22T11:05:00+08:00
+resolved_at: 2026-09-22T11:45:00+08:00
+service_company_id: ENT-734C3223
+service_node_id: NODE-CC63B378
+symptom: 内外机身份与遥控使用回访
+inspection: 核对整套样机及配对记录，目视检查外露排水软管，演示遥控模式
+diagnosis: 配对记录可追溯，外露软管未见折扁；未进行制冷性能或冷媒检测
+action: 说明模式切换和滤网维护；未更换部件
+retest: 客户复述操作步骤，外观复核无新增异常；仅本次文字观察，未记录连续测量
+state: 关闭/回访完成
+observation_start_at: 2026-09-22T11:10:00+08:00
+observation_end_at: 2026-09-22T11:35:00+08:00
+observation_method: 人工目视与操作演示纪要；无连续采样、不虚构数值测试
+customer_id: ENT-D4FDD152
+observation_node_id: NODE-C5E39CBE
+delivery_line_id: DL-A7C4500C
+service_scope: 原合同第2条该型号1服务包的独立执行；单包100 CNY，三包合计300 CNY；非付款事实，不重复计销售货款
+producer_id: ENT-734C3223
+data_provider_id: ENT-734C3223

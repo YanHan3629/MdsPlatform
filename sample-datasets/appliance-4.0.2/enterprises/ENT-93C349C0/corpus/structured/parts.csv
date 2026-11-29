@@ -1,0 +1,11 @@
+part_id,name,part_class,revision,spec,unit,supplier_id,unit_price_cny_tax_included,source_id,technical_applicability
+PART-7F5DA46C,制冷压缩机,制冷压缩机,A,R600a/220V固定速，100W,个,ENT-93C349C0,320,H03,
+PART-E08AB3DA,制冷压缩机,制冷压缩机,A,R600a/变频，140W,个,ENT-93C349C0,325,H03,
+PART-0F417DE6,洗涤电机,洗涤电机,A,水平内筒直驱，250W,个,ENT-93C349C0,330,H03,
+PART-11B378F3,洗涤电机,洗涤电机,A,竖向洗涤桶驱动，200W,个,ENT-93C349C0,335,H03,
+PART-CF542753,空调压缩机,空调压缩机,A,R32/变频，3500W配套能力,个,ENT-93C349C0,340,H03,
+PART-C567E239,空调压缩机,空调压缩机,A,R32/变频，7200W配套能力,个,ENT-93C349C0,345,H03,
+PART-CFC24687C6,洗涤驱动电机,洗涤电机,A,9kg 水平驱动；不跨轴向适配,个,ENT-93C349C0,395,FIVE-H02,仅SKU-W9F的标准接口
+PART-43CA8E6487,洗涤驱动电机,洗涤电机,A,12kg 水平驱动；不跨轴向适配,个,ENT-93C349C0,410,FIVE-H02,仅SKU-W12F的标准接口
+PART-705ABD8461,洗涤驱动电机,洗涤电机,A,10kg 竖向驱动；不跨轴向适配,个,ENT-93C349C0,410,FIVE-H02,仅SKU-W10T的标准接口
+PART-0D0428AED9,洗涤驱动电机,洗涤电机,A,12kg 竖向驱动；不跨轴向适配,个,ENT-93C349C0,404,FIVE-H02,仅SKU-W12T的标准接口

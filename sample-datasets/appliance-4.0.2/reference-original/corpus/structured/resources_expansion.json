@@ -1,0 +1,3345 @@
+{
+  "version": "4.0.2",
+  "simulation": true,
+  "timezone": "Asia/Shanghai",
+  "stations": [
+    {
+      "station_id": "STN-79F3ACFBD9",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "台式下翻门锁支承专用加工工位",
+      "equipment_id": "EQ-C8D5DBA2EE"
+    },
+    {
+      "station_id": "STN-F0D0058FD8",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "冷凝干衣圆风道法兰专用加工工位",
+      "equipment_id": "EQ-79AAAD0483"
+    },
+    {
+      "station_id": "STN-E4DF657BB6",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "冷凝集水泵固定座专用加工工位",
+      "equipment_id": "EQ-6AC3E1CFDD"
+    },
+    {
+      "station_id": "STN-9C8CCBC730",
+      "node_id": "NODE-230C57E894",
+      "owner_id": "ENT-9030B5D9C6",
+      "name": "台式喷淋臂旋转连接件专用加工工位",
+      "equipment_id": "EQ-D6E8568DDB"
+    },
+    {
+      "station_id": "STN-7331BD654F",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "双门可换向上铰链专用加工工位",
+      "equipment_id": "EQ-2AAE5F5913"
+    },
+    {
+      "station_id": "STN-1A9C6CA126",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "水平驱动减振支承专用加工工位",
+      "equipment_id": "EQ-FE23F168A5"
+    },
+    {
+      "station_id": "STN-E7A1634C56",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "柜机窄底座固定件专用加工工位",
+      "equipment_id": "EQ-CFFCC085AA"
+    },
+    {
+      "station_id": "STN-66A2D36EE7",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "对开搁架连接支承专用加工工位",
+      "equipment_id": "EQ-C7165BF7B7"
+    },
+    {
+      "station_id": "STN-BA4701B910",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "竖桶减速器支承座专用加工工位",
+      "equipment_id": "EQ-5B4587B229"
+    },
+    {
+      "station_id": "STN-3DA586594C",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "十字门中梁铰链支座专用加工工位",
+      "equipment_id": "EQ-741BF766CB"
+    },
+    {
+      "station_id": "STN-7DFFA121A6",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "壁挂长挂板专用加工工位",
+      "equipment_id": "EQ-B5894AB713"
+    },
+    {
+      "station_id": "STN-4B7A7863AA",
+      "node_id": "NODE-230C57E894",
+      "owner_id": "ENT-9030B5D9C6",
+      "name": "宽体干衣风道连接件专用加工工位",
+      "equipment_id": "EQ-0C982D8A17"
+    },
+    {
+      "station_id": "STN-AF3B12B871",
+      "node_id": "NODE-230C57E894",
+      "owner_id": "ENT-9030B5D9C6",
+      "name": "干衣门口双层滤网框专用加工工位",
+      "equipment_id": "EQ-DC591AD492"
+    },
+    {
+      "station_id": "STN-5F9A441F61",
+      "node_id": "NODE-AD64777A",
+      "owner_id": "ENT-5264A0E6",
+      "name": "排水阀专用加工工位",
+      "equipment_id": "EQ-E6ACF95183"
+    },
+    {
+      "station_id": "STN-8240F57278",
+      "node_id": "NODE-AD64777A",
+      "owner_id": "ENT-5264A0E6",
+      "name": "排水叶轮专用加工工位",
+      "equipment_id": "EQ-D810872C5F"
+    },
+    {
+      "station_id": "STN-041820F5F8",
+      "node_id": "NODE-AD64777A",
+      "owner_id": "ENT-5264A0E6",
+      "name": "门铰链专用加工工位",
+      "equipment_id": "EQ-949EEB3D74"
+    },
+    {
+      "station_id": "STN-7406CEB0AA",
+      "node_id": "NODE-AD64777A",
+      "owner_id": "ENT-5264A0E6",
+      "name": "门铰链专用加工工位",
+      "equipment_id": "EQ-1AD1215D55"
+    },
+    {
+      "station_id": "STN-AE1DCF4FC6",
+      "node_id": "NODE-AD64777A",
+      "owner_id": "ENT-5264A0E6",
+      "name": "安装支架专用加工工位",
+      "equipment_id": "EQ-870ACC42AF"
+    },
+    {
+      "station_id": "STN-132A86D5B1",
+      "node_id": "NODE-AD64777A",
+      "owner_id": "ENT-5264A0E6",
+      "name": "安装支架专用加工工位",
+      "equipment_id": "EQ-D43617202F"
+    },
+    {
+      "station_id": "STN-30F2757E25",
+      "node_id": "NODE-D7E630441B",
+      "owner_id": "ENT-5A12ACD3A2",
+      "name": "洗碗循环水路连接阀体专用加工工位",
+      "equipment_id": "EQ-8C00E61C2F"
+    },
+    {
+      "station_id": "STN-44013F3F35",
+      "node_id": "NODE-D7E630441B",
+      "owner_id": "ENT-5A12ACD3A2",
+      "name": "大流量排水泵水路接头专用加工工位",
+      "equipment_id": "EQ-3518462D70"
+    },
+    {
+      "station_id": "STN-E42C464548",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "干衣集水盒导轨专用加工工位",
+      "equipment_id": "EQ-8AEEE62BB5"
+    },
+    {
+      "station_id": "STN-437A950628",
+      "node_id": "NODE-230C57E894",
+      "owner_id": "ENT-9030B5D9C6",
+      "name": "嵌入碗篮支承连接件专用加工工位",
+      "equipment_id": "EQ-41706A6958"
+    },
+    {
+      "station_id": "STN-D52D3DD845",
+      "node_id": "NODE-5FD1600CCF",
+      "owner_id": "ENT-56F440A45E",
+      "name": "三门门封组件专用加工工位",
+      "equipment_id": "EQ-48BB7B7D98"
+    },
+    {
+      "station_id": "STN-0ACCCF6A67",
+      "node_id": "NODE-230C57E894",
+      "owner_id": "ENT-9030B5D9C6",
+      "name": "波轮排水阀连接法兰专用加工工位",
+      "equipment_id": "EQ-11CAF4177A"
+    },
+    {
+      "station_id": "STN-AE5FD6A073",
+      "node_id": "NODE-230C57E894",
+      "owner_id": "ENT-9030B5D9C6",
+      "name": "壁挂排水连接件专用加工工位",
+      "equipment_id": "EQ-B6BDFBA84C"
+    },
+    {
+      "station_id": "STN-4D16843BE7",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "洗碗碗篮导轨鞍座专用加工工位",
+      "equipment_id": "EQ-14628276CE"
+    },
+    {
+      "station_id": "STN-D4F95C23BD",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "嵌入门体叉形铰链连杆专用加工工位",
+      "equipment_id": "EQ-4A13834D9F"
+    },
+    {
+      "station_id": "STN-2419495F64",
+      "node_id": "NODE-5FD1600CCF",
+      "owner_id": "ENT-56F440A45E",
+      "name": "热泵干衣门封专用加工工位",
+      "equipment_id": "EQ-DA572EDD48"
+    },
+    {
+      "station_id": "STN-C818DAA4D0",
+      "node_id": "NODE-E3644AD158",
+      "owner_id": "ENT-7A8A504B85",
+      "name": "外机三叶风机叶轮专用加工工位",
+      "equipment_id": "EQ-4234E35519"
+    },
+    {
+      "station_id": "STN-39B59E0A66",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "双门直冷专用组装工位",
+      "equipment_id": "EQ-3BC92F0DEE"
+    },
+    {
+      "station_id": "STN-607F3E38C1",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "三门变频风冷专用组装工位",
+      "equipment_id": "EQ-2777F63CCA"
+    },
+    {
+      "station_id": "STN-BCD66E3299",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "前开门滚筒专用组装工位",
+      "equipment_id": "EQ-ABC206B43E"
+    },
+    {
+      "station_id": "STN-C092DB760A",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "大容量前开门滚筒专用组装工位",
+      "equipment_id": "EQ-16516AAA23"
+    },
+    {
+      "station_id": "STN-98A0E38993",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "紧凑壁挂分体专用组装工位",
+      "equipment_id": "EQ-25F775ECFD"
+    },
+    {
+      "station_id": "STN-5E54F233A3",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "大风量壁挂分体专用组装工位",
+      "equipment_id": "EQ-2995BF2600"
+    },
+    {
+      "station_id": "STN-68B4963A26",
+      "node_id": "NODE-CE54C82362",
+      "owner_id": "ENT-33E6D80C93",
+      "name": "独立热泵滚筒干衣机专用组装工位",
+      "equipment_id": "EQ-B20CB25215"
+    },
+    {
+      "station_id": "STN-1116C8BF06",
+      "node_id": "NODE-CE54C82362",
+      "owner_id": "ENT-33E6D80C93",
+      "name": "独立热泵滚筒干衣机专用组装工位",
+      "equipment_id": "EQ-FB96ABB97F"
+    },
+    {
+      "station_id": "STN-9DC49652D0",
+      "node_id": "NODE-F06D42B740",
+      "owner_id": "ENT-2747B4D515",
+      "name": "独立式洗碗机专用组装工位",
+      "equipment_id": "EQ-E8307824F4"
+    },
+    {
+      "station_id": "STN-25AE091A1E",
+      "node_id": "NODE-F06D42B740",
+      "owner_id": "ENT-2747B4D515",
+      "name": "全嵌入式洗碗机专用组装工位",
+      "equipment_id": "EQ-C61B2CC5A4"
+    },
+    {
+      "station_id": "STN-72E0416E86",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "对开门风冷专用组装工位",
+      "equipment_id": "EQ-7B5F683451"
+    },
+    {
+      "station_id": "STN-8E41FB94D9",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "大容积十字门专用组装工位",
+      "equipment_id": "EQ-973AE561F5"
+    },
+    {
+      "station_id": "STN-1B0286DE26",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "顶开门波轮专用组装工位",
+      "equipment_id": "EQ-E952F68A81"
+    },
+    {
+      "station_id": "STN-9AD4EB44CD",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "大容量顶开门波轮专用组装工位",
+      "equipment_id": "EQ-5B269092E3"
+    },
+    {
+      "station_id": "STN-A330B29317",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "紧凑立式柜式分体专用组装工位",
+      "equipment_id": "EQ-1C7ECC6650"
+    },
+    {
+      "station_id": "STN-4035948A9A",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "大容量立式柜式分体专用组装工位",
+      "equipment_id": "EQ-2907768911"
+    },
+    {
+      "station_id": "STN-E316AAE59E",
+      "node_id": "NODE-CE54C82362",
+      "owner_id": "ENT-33E6D80C93",
+      "name": "大容量热泵滚筒干衣机专用组装工位",
+      "equipment_id": "EQ-F765FC2959"
+    },
+    {
+      "station_id": "STN-98BA30FAD2",
+      "node_id": "NODE-CE54C82362",
+      "owner_id": "ENT-33E6D80C93",
+      "name": "宽体热泵滚筒干衣机专用组装工位",
+      "equipment_id": "EQ-EC98657CA3"
+    },
+    {
+      "station_id": "STN-8DA959D096",
+      "node_id": "NODE-006A1D6985",
+      "owner_id": "ENT-7CE2992E45",
+      "name": "独立冷凝式滚筒干衣机专用组装工位",
+      "equipment_id": "EQ-30A613874C"
+    },
+    {
+      "station_id": "STN-53C59607D2",
+      "node_id": "NODE-006A1D6985",
+      "owner_id": "ENT-7CE2992E45",
+      "name": "大容量冷凝式滚筒干衣机专用组装工位",
+      "equipment_id": "EQ-B658048E58"
+    },
+    {
+      "station_id": "STN-EA58B8E619",
+      "node_id": "NODE-006A1D6985",
+      "owner_id": "ENT-7CE2992E45",
+      "name": "台式洗碗机专用组装工位",
+      "equipment_id": "EQ-E516FE5596"
+    },
+    {
+      "station_id": "STN-E6918FB9C4",
+      "node_id": "NODE-006A1D6985",
+      "owner_id": "ENT-7CE2992E45",
+      "name": "大容量台式洗碗机专用组装工位",
+      "equipment_id": "EQ-1191DDB473"
+    },
+    {
+      "station_id": "STN-12877DFA66",
+      "node_id": "NODE-F06D42B740",
+      "owner_id": "ENT-2747B4D515",
+      "name": "紧凑独立式洗碗机专用组装工位",
+      "equipment_id": "EQ-5C77F900B0"
+    },
+    {
+      "station_id": "STN-8C1E35542B",
+      "node_id": "NODE-F06D42B740",
+      "owner_id": "ENT-2747B4D515",
+      "name": "高容积嵌入式洗碗机专用组装工位",
+      "equipment_id": "EQ-D544A3F68F"
+    },
+    {
+      "station_id": "STN-8E37B49EFE",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "三门风冷专用组装工位",
+      "equipment_id": "EQ-FA8F2EA27F"
+    },
+    {
+      "station_id": "STN-3D5029944F",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "十字门变频风冷专用组装工位",
+      "equipment_id": "EQ-2F61D1D223"
+    },
+    {
+      "station_id": "STN-21F6D83C99",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "前开门滚筒专用组装工位",
+      "equipment_id": "EQ-3C1ED8978A"
+    },
+    {
+      "station_id": "STN-82A4A85F58",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "顶开门波轮专用组装工位",
+      "equipment_id": "EQ-C9D0CBE91E"
+    },
+    {
+      "station_id": "STN-F2C4798EEF",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "壁挂分体专用组装工位",
+      "equipment_id": "EQ-3C4D1BDAF7"
+    },
+    {
+      "station_id": "STN-99A88E15E3",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "立式柜式分体专用组装工位",
+      "equipment_id": "EQ-D4BB3D064D"
+    }
+  ],
+  "equipment": [
+    {
+      "equipment_id": "EQ-C8D5DBA2EE",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "与台式下翻门锁支承匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-79AAAD0483",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "与冷凝干衣圆风道法兰匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-6AC3E1CFDD",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "与冷凝集水泵固定座匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-D6E8568DDB",
+      "node_id": "NODE-230C57E894",
+      "owner_id": "ENT-9030B5D9C6",
+      "name": "与台式喷淋臂旋转连接件匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-2AAE5F5913",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "与双门可换向上铰链匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-FE23F168A5",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "与水平驱动减振支承匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-CFFCC085AA",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "与柜机窄底座固定件匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-C7165BF7B7",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "与对开搁架连接支承匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-5B4587B229",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "与竖桶减速器支承座匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-741BF766CB",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "与十字门中梁铰链支座匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-B5894AB713",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "与壁挂长挂板匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-0C982D8A17",
+      "node_id": "NODE-230C57E894",
+      "owner_id": "ENT-9030B5D9C6",
+      "name": "与宽体干衣风道连接件匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-DC591AD492",
+      "node_id": "NODE-230C57E894",
+      "owner_id": "ENT-9030B5D9C6",
+      "name": "与干衣门口双层滤网框匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-E6ACF95183",
+      "node_id": "NODE-AD64777A",
+      "owner_id": "ENT-5264A0E6",
+      "name": "与排水阀匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-D810872C5F",
+      "node_id": "NODE-AD64777A",
+      "owner_id": "ENT-5264A0E6",
+      "name": "与排水叶轮匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-949EEB3D74",
+      "node_id": "NODE-AD64777A",
+      "owner_id": "ENT-5264A0E6",
+      "name": "与门铰链匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-1AD1215D55",
+      "node_id": "NODE-AD64777A",
+      "owner_id": "ENT-5264A0E6",
+      "name": "与门铰链匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-870ACC42AF",
+      "node_id": "NODE-AD64777A",
+      "owner_id": "ENT-5264A0E6",
+      "name": "与安装支架匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-D43617202F",
+      "node_id": "NODE-AD64777A",
+      "owner_id": "ENT-5264A0E6",
+      "name": "与安装支架匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-8C00E61C2F",
+      "node_id": "NODE-D7E630441B",
+      "owner_id": "ENT-5A12ACD3A2",
+      "name": "与洗碗循环水路连接阀体匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-3518462D70",
+      "node_id": "NODE-D7E630441B",
+      "owner_id": "ENT-5A12ACD3A2",
+      "name": "与大流量排水泵水路接头匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-8AEEE62BB5",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "与干衣集水盒导轨匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-41706A6958",
+      "node_id": "NODE-230C57E894",
+      "owner_id": "ENT-9030B5D9C6",
+      "name": "与嵌入碗篮支承连接件匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-48BB7B7D98",
+      "node_id": "NODE-5FD1600CCF",
+      "owner_id": "ENT-56F440A45E",
+      "name": "与三门门封组件匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-11CAF4177A",
+      "node_id": "NODE-230C57E894",
+      "owner_id": "ENT-9030B5D9C6",
+      "name": "与波轮排水阀连接法兰匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-B6BDFBA84C",
+      "node_id": "NODE-230C57E894",
+      "owner_id": "ENT-9030B5D9C6",
+      "name": "与壁挂排水连接件匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-14628276CE",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "与洗碗碗篮导轨鞍座匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-4A13834D9F",
+      "node_id": "NODE-FB475C0769",
+      "owner_id": "ENT-C9186A2F5D",
+      "name": "与嵌入门体叉形铰链连杆匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-DA572EDD48",
+      "node_id": "NODE-5FD1600CCF",
+      "owner_id": "ENT-56F440A45E",
+      "name": "与热泵干衣门封匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-4234E35519",
+      "node_id": "NODE-E3644AD158",
+      "owner_id": "ENT-7A8A504B85",
+      "name": "与外机三叶风机叶轮匹配的精修工具/检具组合",
+      "scope": "模拟设备组；不等同单一万能加工设备"
+    },
+    {
+      "equipment_id": "EQ-3BC92F0DEE",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "双门直冷装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-2777F63CCA",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "三门变频风冷装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-ABC206B43E",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "前开门滚筒装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-16516AAA23",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "大容量前开门滚筒装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-25F775ECFD",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "紧凑壁挂分体装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-2995BF2600",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "大风量壁挂分体装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-B20CB25215",
+      "node_id": "NODE-CE54C82362",
+      "owner_id": "ENT-33E6D80C93",
+      "name": "独立热泵滚筒干衣机装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-FB96ABB97F",
+      "node_id": "NODE-CE54C82362",
+      "owner_id": "ENT-33E6D80C93",
+      "name": "独立热泵滚筒干衣机装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-E8307824F4",
+      "node_id": "NODE-F06D42B740",
+      "owner_id": "ENT-2747B4D515",
+      "name": "独立式洗碗机装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-C61B2CC5A4",
+      "node_id": "NODE-F06D42B740",
+      "owner_id": "ENT-2747B4D515",
+      "name": "全嵌入式洗碗机装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-7B5F683451",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "对开门风冷装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-973AE561F5",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "大容积十字门装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-E952F68A81",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "顶开门波轮装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-5B269092E3",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "大容量顶开门波轮装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-1C7ECC6650",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "紧凑立式柜式分体装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-2907768911",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "大容量立式柜式分体装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-F765FC2959",
+      "node_id": "NODE-CE54C82362",
+      "owner_id": "ENT-33E6D80C93",
+      "name": "大容量热泵滚筒干衣机装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-EC98657CA3",
+      "node_id": "NODE-CE54C82362",
+      "owner_id": "ENT-33E6D80C93",
+      "name": "宽体热泵滚筒干衣机装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-30A613874C",
+      "node_id": "NODE-006A1D6985",
+      "owner_id": "ENT-7CE2992E45",
+      "name": "独立冷凝式滚筒干衣机装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-B658048E58",
+      "node_id": "NODE-006A1D6985",
+      "owner_id": "ENT-7CE2992E45",
+      "name": "大容量冷凝式滚筒干衣机装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-E516FE5596",
+      "node_id": "NODE-006A1D6985",
+      "owner_id": "ENT-7CE2992E45",
+      "name": "台式洗碗机装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-1191DDB473",
+      "node_id": "NODE-006A1D6985",
+      "owner_id": "ENT-7CE2992E45",
+      "name": "大容量台式洗碗机装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-5C77F900B0",
+      "node_id": "NODE-F06D42B740",
+      "owner_id": "ENT-2747B4D515",
+      "name": "紧凑独立式洗碗机装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-D544A3F68F",
+      "node_id": "NODE-F06D42B740",
+      "owner_id": "ENT-2747B4D515",
+      "name": "高容积嵌入式洗碗机装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-FA8F2EA27F",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "三门风冷装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-2F61D1D223",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "十字门变频风冷装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-3C1ED8978A",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "前开门滚筒装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-C9D0CBE91E",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "顶开门波轮装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-3C4D1BDAF7",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "壁挂分体装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "EQ-D4BB3D064D",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "立式柜式分体装配治具/接口测试台",
+      "scope": "模拟工位工具组合"
+    },
+    {
+      "equipment_id": "SENSOR-588F8EEA5C",
+      "node_id": "NODE-0E177E06",
+      "owner_id": "ENT-734C3223",
+      "name": "固定模拟测量通道组_SER-FB81C6E025",
+      "scope": "服务方在已交付代表样机上的单台固定测点窗口；原QC与此观察独立"
+    },
+    {
+      "equipment_id": "SENSOR-A44A10BF3F",
+      "node_id": "NODE-C5E39CBE",
+      "owner_id": "ENT-734C3223",
+      "name": "固定模拟测量通道组_SER-F1AF2FDA1B",
+      "scope": "服务方在已交付代表样机上的单台固定测点窗口；原QC与此观察独立"
+    },
+    {
+      "equipment_id": "SENSOR-8379FE6FF0",
+      "node_id": "NODE-C5E39CBE",
+      "owner_id": "ENT-734C3223",
+      "name": "固定模拟测量通道组_SER-27FDADC489",
+      "scope": "服务方在已交付代表样机上的单台固定测点窗口；原QC与此观察独立"
+    },
+    {
+      "equipment_id": "SENSOR-E68DBB28C5",
+      "node_id": "NODE-AC5370A5AA",
+      "owner_id": "ENT-734C3223",
+      "name": "固定模拟测量通道组_SER-A20073A94F",
+      "scope": "服务方在已交付代表样机上的单台固定测点窗口；原QC与此观察独立"
+    },
+    {
+      "equipment_id": "SENSOR-250C5AA93C",
+      "node_id": "NODE-AC5370A5AA",
+      "owner_id": "ENT-734C3223",
+      "name": "固定模拟测量通道组_SER-8E14495589",
+      "scope": "服务方在已交付代表样机上的单台固定测点窗口；原QC与此观察独立"
+    },
+    {
+      "equipment_id": "SENSOR-512EEAB26D",
+      "node_id": "NODE-AC5370A5AA",
+      "owner_id": "ENT-734C3223",
+      "name": "固定模拟测量通道组_SER-BC5163F9B9",
+      "scope": "服务方在已交付代表样机上的单台固定测点窗口；原QC与此观察独立"
+    },
+    {
+      "equipment_id": "SENSOR-28918F7A2C",
+      "node_id": "NODE-0E177E06",
+      "owner_id": "ENT-D4E0265B",
+      "name": "固定模拟测量通道组_SER-5B9B4C9E9A",
+      "scope": "客户收货后单台首用观察窗口；没有另造售后工单/全批逐台追踪"
+    },
+    {
+      "equipment_id": "SENSOR-FD1758883E",
+      "node_id": "NODE-AC5370A5AA",
+      "owner_id": "ENT-CCA5285537",
+      "name": "固定模拟测量通道组_SER-99E58F9EAF",
+      "scope": "客户收货后单台首用观察窗口；没有另造售后工单/全批逐台追踪"
+    },
+    {
+      "equipment_id": "SENSOR-8CABADDFCE",
+      "node_id": "NODE-481EEAE181",
+      "owner_id": "ENT-734C3223",
+      "name": "固定模拟测量通道组_SER-0076296474",
+      "scope": "服务方在已交付代表样机上的单台固定测点窗口；原QC与此观察独立"
+    },
+    {
+      "equipment_id": "SENSOR-018DCC618A",
+      "node_id": "NODE-0E177E06",
+      "owner_id": "ENT-24B92FF7B5",
+      "name": "固定模拟测量通道组_SER-3DAE180AC1",
+      "scope": "服务方在已交付代表样机上的单台固定测点窗口；原QC与此观察独立"
+    },
+    {
+      "equipment_id": "SENSOR-77828F5A07",
+      "node_id": "NODE-481EEAE181",
+      "owner_id": "ENT-24B92FF7B5",
+      "name": "固定模拟测量通道组_SER-6BD1CBE7AD",
+      "scope": "服务方在已交付代表样机上的单台固定测点窗口；原QC与此观察独立"
+    },
+    {
+      "equipment_id": "SENSOR-539CE18A66",
+      "node_id": "NODE-0E177E06",
+      "owner_id": "ENT-D4E0265B",
+      "name": "固定模拟测量通道组_SER-ED84CFDA89",
+      "scope": "客户收货后单台首用观察窗口；没有另造售后工单/全批逐台追踪"
+    },
+    {
+      "equipment_id": "SENSOR-C24C471D85",
+      "node_id": "NODE-C5E39CBE",
+      "owner_id": "ENT-D4FDD152",
+      "name": "固定模拟测量通道组_SER-5C4637D91F",
+      "scope": "客户收货后单台首用观察窗口；没有另造售后工单/全批逐台追踪"
+    },
+    {
+      "equipment_id": "SENSOR-25082C3B96",
+      "node_id": "NODE-481EEAE181",
+      "owner_id": "ENT-9D2A1E67E8",
+      "name": "固定模拟测量通道组_SER-9B05CA7795",
+      "scope": "客户收货后单台首用观察窗口；没有另造售后工单/全批逐台追踪"
+    },
+    {
+      "equipment_id": "SENSOR-34FFA7C5A9",
+      "node_id": "NODE-230C57E894",
+      "owner_id": "ENT-9030B5D9C6",
+      "name": "固定模拟测量通道组_SER-7D32751D28",
+      "scope": "工序内固定接口测点演示，181点不是181个独立QC实例"
+    },
+    {
+      "equipment_id": "SENSOR-BDED3F6D8C",
+      "node_id": "NODE-198463EB8C",
+      "owner_id": "ENT-45814C3D08",
+      "name": "固定模拟测量通道组_SER-1F80217E01",
+      "scope": "承运方普通家电车厢空气测点；非冷链、非GPS、非产品内部温度"
+    },
+    {
+      "equipment_id": "SENSOR-0415D76B1F",
+      "node_id": "NODE-46A9E1EE99",
+      "owner_id": "ENT-D484CDE8C3",
+      "name": "固定模拟测量通道组_SER-918A74DE1C",
+      "scope": "承运方普通家电车厢空气测点；非冷链、非GPS、非产品内部温度"
+    }
+  ],
+  "process_routes": [
+    {
+      "process_id": "PROC-9708175AC1",
+      "revision": "A",
+      "part_id": "PART-05DADFB1C1",
+      "sku_id": "SKU-Q8T",
+      "operations": [
+        "喷淋/碗篮/门连接毛坯精修",
+        "旋转/导向/铰接接口加工",
+        "水路/篮轨/门锁配合检验",
+        "表面/包装防护复核"
+      ],
+      "interface_spec": "带导向的短支承60x20x15",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-32F3C1A644",
+      "revision": "A",
+      "part_id": "PART-12051784BC",
+      "sku_id": "SKU-D7C",
+      "operations": [
+        "滤框/风道/集水支承毛坯整理",
+        "卡位/窗口/导轨接口加工",
+        "滤网/水盒/风路配合检验",
+        "表面/包装防护复核"
+      ],
+      "interface_spec": "外框84x70/圆管Ø44/4孔5",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-50C3EFC5C6",
+      "revision": "A",
+      "part_id": "PART-B589A2CC4B",
+      "sku_id": "SKU-D9C",
+      "operations": [
+        "滤框/风道/集水支承毛坯整理",
+        "卡位/窗口/导轨接口加工",
+        "滤网/水盒/风路配合检验",
+        "表面/包装防护复核"
+      ],
+      "interface_spec": "折面座70x50x32，2排水孔",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-724C8E9F5C",
+      "revision": "A",
+      "part_id": "PART-0B4370A34F",
+      "sku_id": "SKU-Q6T",
+      "operations": [
+        "喷淋/碗篮/门连接毛坯精修",
+        "旋转/导向/铰接接口加工",
+        "水路/篮轨/门锁配合检验",
+        "表面/包装防护复核"
+      ],
+      "interface_spec": "法兰Ø48/通道Ø16/3径向侧口",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-D2C489724A",
+      "revision": "A",
+      "part_id": "PART-1653221B46",
+      "sku_id": "SKU-R240",
+      "operations": [
+        "板/密封半成品接口加工",
+        "门体连接配合与清洁",
+        "尺寸/门封接口检验"
+      ],
+      "interface_spec": "板68x32x4；3孔/双耳轴套，专用H240",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-A4B1D4BD1E",
+      "revision": "A",
+      "part_id": "PART-2263E215EC",
+      "sku_id": "SKU-W9F",
+      "operations": [
+        "毛坯/法兰接口精修",
+        "驱动/水路连接特征处理",
+        "接口及动作检查"
+      ],
+      "interface_spec": "U型支承/双安装孔，90x45x40",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-B75C393C1C",
+      "revision": "A",
+      "part_id": "PART-513B5A78C8",
+      "sku_id": "SKU-A51",
+      "operations": [
+        "挂板/风叶半成品定型",
+        "槽口/叶片/排水接口精加工",
+        "孔距/叶数/配合检验"
+      ],
+      "interface_spec": "矩形带定位筋80x45x5，非B1",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-A4AC7E9A63",
+      "revision": "A",
+      "part_id": "PART-6110A1FFD8",
+      "sku_id": "SKU-R460",
+      "operations": [
+        "板/密封半成品接口加工",
+        "门体连接配合与清洁",
+        "尺寸/门封接口检验"
+      ],
+      "interface_spec": "带止挡的双螺钉支承，接口25mm",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-657C3D44F5",
+      "revision": "A",
+      "part_id": "PART-8B28CEC323",
+      "sku_id": "SKU-W12T",
+      "operations": [
+        "毛坯/法兰接口精修",
+        "驱动/水路连接特征处理",
+        "接口及动作检查"
+      ],
+      "interface_spec": "加强十字支承，固定孔距75mm",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-984D2621FB",
+      "revision": "A",
+      "part_id": "PART-C834B49542",
+      "sku_id": "SKU-R620",
+      "operations": [
+        "板/密封半成品接口加工",
+        "门体连接配合与清洁",
+        "尺寸/门封接口检验"
+      ],
+      "interface_spec": "带长槽L支座，70x45x55，轴孔8",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-E0BB440B3E",
+      "revision": "A",
+      "part_id": "PART-E955D3FFC6",
+      "sku_id": "SKU-A26",
+      "operations": [
+        "挂板/风叶半成品定型",
+        "槽口/叶片/排水接口精加工",
+        "孔距/叶数/配合检验"
+      ],
+      "interface_spec": "长板200x50，4槽/卡钩，仅紧凑内机",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-88DE616B8A",
+      "revision": "A",
+      "part_id": "PART-3F24CE1AEF",
+      "sku_id": "SKU-D12H",
+      "operations": [
+        "滤框/风道/集水支承毛坯整理",
+        "卡位/窗口/导轨接口加工",
+        "滤网/水盒/风路配合检验",
+        "表面/包装防护复核"
+      ],
+      "interface_spec": "宽风道70x45，双侧卡扣",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-04BD47884D",
+      "revision": "A",
+      "part_id": "PART-F2E4A7224C",
+      "sku_id": "SKU-D8H",
+      "operations": [
+        "滤框/风道/集水支承毛坯整理",
+        "卡位/窗口/导轨接口加工",
+        "滤网/水盒/风路配合检验",
+        "表面/包装防护复核"
+      ],
+      "interface_spec": "160x70x8，双层窗/2支承筋",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-98E5E463D1",
+      "revision": "A",
+      "part_id": "PART-4563572E",
+      "sku_id": "SKU-W8",
+      "operations": [
+        "毛坯/法兰接口精修",
+        "驱动/水路连接特征处理",
+        "接口及动作检查"
+      ],
+      "interface_spec": "重力排水阀V1，出口Ø30",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-2EDF3E771C",
+      "revision": "A",
+      "part_id": "PART-6E832CFA",
+      "sku_id": "SKU-W10",
+      "operations": [
+        "毛坯/法兰接口精修",
+        "驱动/水路连接特征处理",
+        "接口及动作检查"
+      ],
+      "interface_spec": "I1：底盘Ø48x3；轮毂Ø16/Ø6；6叶片",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-9B2249FB6E",
+      "revision": "A",
+      "part_id": "PART-732A1F05",
+      "sku_id": "SKU-R330",
+      "operations": [
+        "板/密封半成品接口加工",
+        "门体连接配合与清洁",
+        "尺寸/门封接口检验"
+      ],
+      "interface_spec": "上铰链H1：板80x30x4，轴套Ø12/Ø6x18",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-BBEF3C4665",
+      "revision": "A",
+      "part_id": "PART-B7AE1420",
+      "sku_id": "SKU-R500",
+      "operations": [
+        "板/密封半成品接口加工",
+        "门体连接配合与清洁",
+        "尺寸/门封接口检验"
+      ],
+      "interface_spec": "四门铰链H2：板95x35x5，接口独立",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-8C649AC19C",
+      "revision": "A",
+      "part_id": "PART-F25D1000",
+      "sku_id": "SKU-A72",
+      "operations": [
+        "挂板/风叶半成品定型",
+        "槽口/叶片/排水接口精加工",
+        "孔距/叶数/配合检验"
+      ],
+      "interface_spec": "B2：柜机地脚固定件100x60x5，不适配B1",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-7A97A7C70E",
+      "revision": "A",
+      "part_id": "PART-FC46BD0E",
+      "sku_id": "SKU-A35",
+      "operations": [
+        "挂板/风叶半成品定型",
+        "槽口/叶片/排水接口精加工",
+        "孔距/叶数/配合检验"
+      ],
+      "interface_spec": "B1：单个内机定位支架80x40x60x4；4孔Ø6",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-91BE8466ED",
+      "revision": "A",
+      "part_id": "PART-6129E06964",
+      "sku_id": "SKU-Q12F",
+      "operations": [
+        "喷淋/碗篮/门连接毛坯精修",
+        "旋转/导向/铰接接口加工",
+        "水路/篮轨/门锁配合检验",
+        "表面/包装防护复核"
+      ],
+      "interface_spec": "进出口25mm双密封接口",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-F4EAD0A4C5",
+      "revision": "A",
+      "part_id": "PART-63E54BE26C",
+      "sku_id": "SKU-W12F",
+      "operations": [
+        "毛坯/法兰接口精修",
+        "驱动/水路连接特征处理",
+        "接口及动作检查"
+      ],
+      "interface_spec": "直角带法兰接头，出口32mm",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-0493887C77",
+      "revision": "A",
+      "part_id": "PART-65D4883A9C",
+      "sku_id": "SKU-D10H",
+      "operations": [
+        "滤框/风道/集水支承毛坯整理",
+        "卡位/窗口/导轨接口加工",
+        "滤网/水盒/风路配合检验",
+        "表面/包装防护复核"
+      ],
+      "interface_spec": "150x35x25，双长槽/止挡",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-6947492466",
+      "revision": "A",
+      "part_id": "PART-71BD846082",
+      "sku_id": "SKU-Q14B",
+      "operations": [
+        "喷淋/碗篮/门连接毛坯精修",
+        "旋转/导向/铰接接口加工",
+        "水路/篮轨/门锁配合检验",
+        "表面/包装防护复核"
+      ],
+      "interface_spec": "双卡扣，适配14套两层篮",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-651D2924C9",
+      "revision": "A",
+      "part_id": "PART-731629F7A9",
+      "sku_id": "SKU-R360",
+      "operations": [
+        "板/密封半成品接口加工",
+        "门体连接配合与清洁",
+        "尺寸/门封接口检验"
+      ],
+      "interface_spec": "三腔门封，截面8x12；角接头专用",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-0506140297",
+      "revision": "A",
+      "part_id": "PART-95189A0D60",
+      "sku_id": "SKU-W10T",
+      "operations": [
+        "毛坯/法兰接口精修",
+        "驱动/水路连接特征处理",
+        "接口及动作检查"
+      ],
+      "interface_spec": "三耳环法兰，内孔30/3孔6",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-9F770231A5",
+      "revision": "A",
+      "part_id": "PART-EEDCF9C70A",
+      "sku_id": "SKU-A50",
+      "operations": [
+        "挂板/风叶半成品定型",
+        "槽口/叶片/排水接口精加工",
+        "孔距/叶数/配合检验"
+      ],
+      "interface_spec": "带斜坡管口与锁止卡，出口16mm",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-D1A49A15E4",
+      "revision": "A",
+      "part_id": "PART-9C8787858E",
+      "sku_id": "SKU-Q14F",
+      "operations": [
+        "喷淋/碗篮/门连接毛坯精修",
+        "旋转/导向/铰接接口加工",
+        "水路/篮轨/门锁配合检验",
+        "表面/包装防护复核"
+      ],
+      "interface_spec": "U槽80x30x26，双孔6/挡边",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-20AA2CF9B6",
+      "revision": "A",
+      "part_id": "PART-C7C47199B7",
+      "sku_id": "SKU-Q16B",
+      "operations": [
+        "喷淋/碗篮/门连接毛坯精修",
+        "旋转/导向/铰接接口加工",
+        "水路/篮轨/门锁配合检验",
+        "表面/包装防护复核"
+      ],
+      "interface_spec": "Y形叉，双销孔8/调节长槽",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-34BC780979",
+      "revision": "A",
+      "part_id": "PART-B2D966F402",
+      "sku_id": "SKU-D9H",
+      "operations": [
+        "滤框/风道/集水支承毛坯整理",
+        "卡位/窗口/导轨接口加工",
+        "滤网/水盒/风路配合检验",
+        "表面/包装防护复核"
+      ],
+      "interface_spec": "耐温门封，专用9kg开口450mm",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    },
+    {
+      "process_id": "PROC-9904362E4B",
+      "revision": "A",
+      "part_id": "PART-D71A2EEA9A",
+      "sku_id": "SKU-A90",
+      "operations": [
+        "挂板/风叶半成品定型",
+        "槽口/叶片/排水接口精加工",
+        "孔距/叶数/配合检验"
+      ],
+      "interface_spec": "三宽叶，直径450/轮毂60/轴孔12；演示简化非气动认证",
+      "scope": "从合格半成品开始，不展开冶炼/化工；工艺与限值为模拟假设"
+    }
+  ],
+  "input_lots": [
+    {
+      "input_lot_id": "INPUT-C9928A3A34",
+      "work_order_id": "SWO-1DAFFB2227",
+      "available_at": "2026-09-25T07:53:00+08:00",
+      "opening_quantity": 6,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-84D146D0E0",
+      "work_order_id": "SWO-55C874A644",
+      "available_at": "2026-09-25T07:43:00+08:00",
+      "opening_quantity": 6,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-03D0154C9B",
+      "work_order_id": "SWO-70D972AE37",
+      "available_at": "2026-09-25T07:43:00+08:00",
+      "opening_quantity": 8,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-3B392604BF",
+      "work_order_id": "SWO-03F1B02D0A",
+      "available_at": "2026-09-25T07:53:00+08:00",
+      "opening_quantity": 5,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-06513A052C",
+      "work_order_id": "SWO-CF13ED9453",
+      "available_at": "2026-09-25T07:37:00+08:00",
+      "opening_quantity": 5,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-EED9CE17AE",
+      "work_order_id": "SWO-DF364E7814",
+      "available_at": "2026-09-25T07:49:00+08:00",
+      "opening_quantity": 8,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-F5BA21D34C",
+      "work_order_id": "SWO-B86AF98B8F",
+      "available_at": "2026-09-25T08:00:00+08:00",
+      "opening_quantity": 6,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-C525EB0CEF",
+      "work_order_id": "SWO-141F243E04",
+      "available_at": "2026-09-25T07:37:00+08:00",
+      "opening_quantity": 7,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-024F51D213",
+      "work_order_id": "SWO-FF65DEB119",
+      "available_at": "2026-09-25T07:49:00+08:00",
+      "opening_quantity": 6,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-C37F972764",
+      "work_order_id": "SWO-EEA0A46AA9",
+      "available_at": "2026-09-25T07:37:00+08:00",
+      "opening_quantity": 9,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-3D26A81D14",
+      "work_order_id": "SWO-16C97E24C6",
+      "available_at": "2026-09-25T08:00:00+08:00",
+      "opening_quantity": 10,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-772D6BAF69",
+      "work_order_id": "SWO-F657705446",
+      "available_at": "2026-09-25T07:43:00+08:00",
+      "opening_quantity": 5,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-97859FD842",
+      "work_order_id": "SWO-C4AE8918EA",
+      "available_at": "2026-09-25T07:43:00+08:00",
+      "opening_quantity": 7,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-C84016279A",
+      "work_order_id": "SWO-CA59744628",
+      "available_at": "2026-09-25T07:49:00+08:00",
+      "opening_quantity": 3,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-3FC0E1C5F5",
+      "work_order_id": "SWO-6B9F97F14A",
+      "available_at": "2026-09-25T07:49:00+08:00",
+      "opening_quantity": 4,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-A4EBBC3E21",
+      "work_order_id": "SWO-C069CD4760",
+      "available_at": "2026-09-25T07:37:00+08:00",
+      "opening_quantity": 3,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-DADC8473F7",
+      "work_order_id": "SWO-201AAC61F6",
+      "available_at": "2026-09-25T07:37:00+08:00",
+      "opening_quantity": 5,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-ED0022A838",
+      "work_order_id": "SWO-002596CB03",
+      "available_at": "2026-09-25T08:00:00+08:00",
+      "opening_quantity": 2,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-F3B5C22EBB",
+      "work_order_id": "SWO-953A66FD6B",
+      "available_at": "2026-09-25T08:00:00+08:00",
+      "opening_quantity": 4,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-A95DB9C8DA",
+      "work_order_id": "SWO-936875CF16",
+      "available_at": "2026-09-25T07:53:00+08:00",
+      "opening_quantity": 9,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-62E55E8E9A",
+      "work_order_id": "SWO-C81E3F155F",
+      "available_at": "2026-09-25T07:49:00+08:00",
+      "opening_quantity": 5,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-7CFDF77776",
+      "work_order_id": "SWO-9D9EC32D1C",
+      "available_at": "2026-09-25T07:43:00+08:00",
+      "opening_quantity": 10,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-6E36276FF4",
+      "work_order_id": "SWO-7B0EEE126B",
+      "available_at": "2026-09-25T07:53:00+08:00",
+      "opening_quantity": 9,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-B420C23A4D",
+      "work_order_id": "SWO-59C5AA8C87",
+      "available_at": "2026-09-25T07:37:00+08:00",
+      "opening_quantity": 7,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-96F25AA759",
+      "work_order_id": "SWO-E6408ED289",
+      "available_at": "2026-09-25T07:49:00+08:00",
+      "opening_quantity": 12,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-A352F767E4",
+      "work_order_id": "SWO-48E010BDDD",
+      "available_at": "2026-09-25T08:00:00+08:00",
+      "opening_quantity": 14,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-17D2A5106D",
+      "work_order_id": "SWO-95FA0D9DE0",
+      "available_at": "2026-09-25T07:53:00+08:00",
+      "opening_quantity": 6,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-B950C5E512",
+      "work_order_id": "SWO-C7A5BAE0AB",
+      "available_at": "2026-09-25T07:53:00+08:00",
+      "opening_quantity": 9,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-3D29D2CCA4",
+      "work_order_id": "SWO-1B4504CAA7",
+      "available_at": "2026-09-25T07:43:00+08:00",
+      "opening_quantity": 5,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    },
+    {
+      "input_lot_id": "INPUT-765A69F4AB",
+      "work_order_id": "SWO-814DA763FC",
+      "available_at": "2026-09-25T08:00:00+08:00",
+      "opening_quantity": 9,
+      "unit": "个",
+      "source": "按成品件数计的合格半成品期初假设，非真实上游交易"
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "LOC-9C2A40F5C5",
+      "node_id": "NODE-006A1D6985",
+      "name": "待检收货",
+      "inventory_state": "待检",
+      "owner_id": "ENT-7CE2992E45"
+    },
+    {
+      "slot_id": "LOC-224C7C3CD2",
+      "node_id": "NODE-006A1D6985",
+      "name": "关键件货位",
+      "inventory_state": "可用",
+      "owner_id": "ENT-7CE2992E45"
+    },
+    {
+      "slot_id": "LOC-AD1902B2C4",
+      "node_id": "NODE-006A1D6985",
+      "name": "异常隔离",
+      "inventory_state": "隔离",
+      "owner_id": "ENT-7CE2992E45"
+    },
+    {
+      "slot_id": "LOC-92C1BEA6FF",
+      "node_id": "NODE-06C58EBF",
+      "name": "待检收货",
+      "inventory_state": "待检",
+      "owner_id": "ENT-FF29F425"
+    },
+    {
+      "slot_id": "LOC-BB48711CA6",
+      "node_id": "NODE-06C58EBF",
+      "name": "关键件货位",
+      "inventory_state": "可用",
+      "owner_id": "ENT-FF29F425"
+    },
+    {
+      "slot_id": "LOC-6B02BEB152",
+      "node_id": "NODE-CE54C82362",
+      "name": "待检收货",
+      "inventory_state": "待检",
+      "owner_id": "ENT-33E6D80C93"
+    },
+    {
+      "slot_id": "LOC-3AB505B62E",
+      "node_id": "NODE-CE54C82362",
+      "name": "关键件货位",
+      "inventory_state": "可用",
+      "owner_id": "ENT-33E6D80C93"
+    },
+    {
+      "slot_id": "LOC-25ADF9673F",
+      "node_id": "NODE-F06D42B740",
+      "name": "待检收货",
+      "inventory_state": "待检",
+      "owner_id": "ENT-2747B4D515"
+    },
+    {
+      "slot_id": "LOC-675313ACF8",
+      "node_id": "NODE-F06D42B740",
+      "name": "关键件货位",
+      "inventory_state": "可用",
+      "owner_id": "ENT-2747B4D515"
+    },
+    {
+      "slot_id": "LOC-FB170D222D",
+      "node_id": "NODE-038C3604",
+      "name": "成品货位",
+      "inventory_state": "可用",
+      "owner_id": "ENT-ACC079A8"
+    },
+    {
+      "slot_id": "LOC-F40E2DE739",
+      "node_id": "NODE-198463EB8C",
+      "name": "成品货位",
+      "inventory_state": "可用",
+      "owner_id": "ENT-06F51BA2EC"
+    },
+    {
+      "slot_id": "LOC-75DBD4F505",
+      "node_id": "NODE-46A9E1EE99",
+      "name": "成品货位",
+      "inventory_state": "可用",
+      "owner_id": "ENT-69AB9D53BE"
+    },
+    {
+      "slot_id": "LOC-B552B72A4C",
+      "node_id": "NODE-038C3604",
+      "name": "发运暂存",
+      "inventory_state": "已拣待发",
+      "owner_id": "ENT-ACC079A8"
+    },
+    {
+      "slot_id": "LOC-6888EDF58A",
+      "node_id": "NODE-198463EB8C",
+      "name": "发运暂存",
+      "inventory_state": "已拣待发",
+      "owner_id": "ENT-06F51BA2EC"
+    },
+    {
+      "slot_id": "LOC-0F810CF8D3",
+      "node_id": "NODE-46A9E1EE99",
+      "name": "发运暂存",
+      "inventory_state": "已拣待发",
+      "owner_id": "ENT-69AB9D53BE"
+    }
+  ],
+  "vehicles": [
+    {
+      "vehicle_id": "VEH-C5D26A2323",
+      "owner_id": "ENT-EAE985EA",
+      "depot_node_id": "NODE-DF124AB5FF",
+      "name": "2吨级封闭家电配送车_CAR11",
+      "payload_kg": 2000,
+      "volume_m3": 22,
+      "usable_floor_m2": 8.4,
+      "scope": "普通家电竖向不叠放配载，非冷链"
+    },
+    {
+      "vehicle_id": "VEH-D5C4AAB51F",
+      "owner_id": "ENT-EAE985EA",
+      "depot_node_id": "NODE-DF124AB5FF",
+      "name": "2吨级封闭家电配送车_CAR12",
+      "payload_kg": 2000,
+      "volume_m3": 22,
+      "usable_floor_m2": 8.4,
+      "scope": "普通家电竖向不叠放配载，非冷链"
+    },
+    {
+      "vehicle_id": "VEH-F8D3FD2770",
+      "owner_id": "ENT-EAE985EA",
+      "depot_node_id": "NODE-DF124AB5FF",
+      "name": "2吨级封闭家电配送车_CAR13",
+      "payload_kg": 2000,
+      "volume_m3": 22,
+      "usable_floor_m2": 8.4,
+      "scope": "普通家电竖向不叠放配载，非冷链"
+    },
+    {
+      "vehicle_id": "VEH-445A9DA6E7",
+      "owner_id": "ENT-EAE985EA",
+      "depot_node_id": "NODE-DF124AB5FF",
+      "name": "2吨级封闭家电配送车_CAR14",
+      "payload_kg": 2000,
+      "volume_m3": 22,
+      "usable_floor_m2": 8.4,
+      "scope": "普通家电竖向不叠放配载，非冷链"
+    },
+    {
+      "vehicle_id": "VEH-60B1C3378E",
+      "owner_id": "ENT-EAE985EA",
+      "depot_node_id": "NODE-DF124AB5FF",
+      "name": "2吨级封闭家电配送车_CAR15",
+      "payload_kg": 2000,
+      "volume_m3": 22,
+      "usable_floor_m2": 8.4,
+      "scope": "普通家电竖向不叠放配载，非冷链"
+    },
+    {
+      "vehicle_id": "VEH-F6EE2B5080",
+      "owner_id": "ENT-EAE985EA",
+      "depot_node_id": "NODE-DF124AB5FF",
+      "name": "2吨级封闭家电配送车_CAR16",
+      "payload_kg": 2000,
+      "volume_m3": 22,
+      "usable_floor_m2": 8.4,
+      "scope": "普通家电竖向不叠放配载，非冷链"
+    },
+    {
+      "vehicle_id": "VEH-75ACC8736C",
+      "owner_id": "ENT-EAE985EA",
+      "depot_node_id": "NODE-DF124AB5FF",
+      "name": "2吨级封闭家电配送车_CAR17",
+      "payload_kg": 2000,
+      "volume_m3": 22,
+      "usable_floor_m2": 8.4,
+      "scope": "普通家电竖向不叠放配载，非冷链"
+    },
+    {
+      "vehicle_id": "VEH-4BF3A96337",
+      "owner_id": "ENT-EAE985EA",
+      "depot_node_id": "NODE-DF124AB5FF",
+      "name": "2吨级封闭家电配送车_CAR18",
+      "payload_kg": 2000,
+      "volume_m3": 22,
+      "usable_floor_m2": 8.4,
+      "scope": "普通家电竖向不叠放配载，非冷链"
+    },
+    {
+      "vehicle_id": "VEH-DD4F0CABF2",
+      "owner_id": "ENT-45814C3D08",
+      "depot_node_id": "NODE-310C771C48",
+      "name": "2吨级封闭家电配送车_CAR21",
+      "payload_kg": 2000,
+      "volume_m3": 22,
+      "usable_floor_m2": 8.4,
+      "scope": "普通家电竖向不叠放配载，非冷链"
+    },
+    {
+      "vehicle_id": "VEH-4AA0458F27",
+      "owner_id": "ENT-45814C3D08",
+      "depot_node_id": "NODE-310C771C48",
+      "name": "2吨级封闭家电配送车_CAR22",
+      "payload_kg": 2000,
+      "volume_m3": 22,
+      "usable_floor_m2": 8.4,
+      "scope": "普通家电竖向不叠放配载，非冷链"
+    },
+    {
+      "vehicle_id": "VEH-D60F54C8BE",
+      "owner_id": "ENT-45814C3D08",
+      "depot_node_id": "NODE-310C771C48",
+      "name": "2吨级封闭家电配送车_CAR23",
+      "payload_kg": 2000,
+      "volume_m3": 22,
+      "usable_floor_m2": 8.4,
+      "scope": "普通家电竖向不叠放配载，非冷链"
+    },
+    {
+      "vehicle_id": "VEH-84542009D3",
+      "owner_id": "ENT-D484CDE8C3",
+      "depot_node_id": "NODE-F9FEFD4E25",
+      "name": "2吨级封闭家电配送车_CAR31",
+      "payload_kg": 2000,
+      "volume_m3": 22,
+      "usable_floor_m2": 8.4,
+      "scope": "普通家电竖向不叠放配载，非冷链"
+    },
+    {
+      "vehicle_id": "VEH-718F10836C",
+      "owner_id": "ENT-D484CDE8C3",
+      "depot_node_id": "NODE-F9FEFD4E25",
+      "name": "2吨级封闭家电配送车_CAR32",
+      "payload_kg": 2000,
+      "volume_m3": 22,
+      "usable_floor_m2": 8.4,
+      "scope": "普通家电竖向不叠放配载，非冷链"
+    },
+    {
+      "vehicle_id": "VEH-65934A943E",
+      "owner_id": "ENT-D484CDE8C3",
+      "depot_node_id": "NODE-F9FEFD4E25",
+      "name": "2吨级封闭家电配送车_CAR33",
+      "payload_kg": 2000,
+      "volume_m3": 22,
+      "usable_floor_m2": 8.4,
+      "scope": "普通家电竖向不叠放配载，非冷链"
+    },
+    {
+      "vehicle_id": "VEH-E968B88AB2",
+      "owner_id": "ENT-D484CDE8C3",
+      "depot_node_id": "NODE-F9FEFD4E25",
+      "name": "2吨级封闭家电配送车_CAR34",
+      "payload_kg": 2000,
+      "volume_m3": 22,
+      "usable_floor_m2": 8.4,
+      "scope": "普通家电竖向不叠放配载，非冷链"
+    },
+    {
+      "vehicle_id": "VEH-49053E6640",
+      "owner_id": "ENT-D484CDE8C3",
+      "depot_node_id": "NODE-F9FEFD4E25",
+      "name": "2吨级封闭家电配送车_CAR35",
+      "payload_kg": 2000,
+      "volume_m3": 22,
+      "usable_floor_m2": 8.4,
+      "scope": "普通家电竖向不叠放配载，非冷链"
+    }
+  ],
+  "trace_links": [],
+  "sensors": [],
+  "inventory_scope": {
+    "description": "沿用原指定范围；新期间跟踪30SKU选定关键件新批及全部新增成品，其他料号有完整采购/批次/领用但不声称WMS全厂全物料",
+    "opening_quantity": 0,
+    "tracked_supplier_batch_ids": [
+      "SB-88022E965C",
+      "SB-8B67F16C91",
+      "SB-54AB520D2B",
+      "SB-B23322CB38",
+      "SB-CE702E351A",
+      "SB-BB10C9D6CD",
+      "SB-A477E01D64",
+      "SB-E807ED4C37",
+      "SB-769AFEB16E",
+      "SB-023F04E794",
+      "SB-4A8154E6C5",
+      "SB-EADDE5761D",
+      "SB-73C764085A",
+      "SB-B76A1D905A",
+      "SB-1AAEF2FD89",
+      "SB-A6E41B28E3",
+      "SB-961D8979C5",
+      "SB-240EE05DBA",
+      "SB-0C714C5718",
+      "SB-5CE54A5C19",
+      "SB-69E254B94F",
+      "SB-037562B3D7",
+      "SB-EA16199D5C",
+      "SB-723C2620E2",
+      "SB-CCBD468650",
+      "SB-4E0B46B2CC",
+      "SB-922CD3999C",
+      "SB-EA91F0F349",
+      "SB-D2061CB929",
+      "SB-E84F1578E2"
+    ],
+    "tracked_finished_batch_ids": [
+      "FG-48E3B53CCF",
+      "FG-AEED213543",
+      "FG-4A3F7967D6",
+      "FG-8E1B7BE2E2",
+      "FG-435C92CA55",
+      "FG-A3B78E8768",
+      "FG-48C304734A",
+      "FG-AB75B681DD",
+      "FG-63BAE1DAD2",
+      "FG-835A351412",
+      "FG-17CB479D58",
+      "FG-B2562D456B",
+      "FG-4CDCC2682A",
+      "FG-F4428AC3C8",
+      "FG-1DFF57323F",
+      "FG-25DB8203D4",
+      "FG-1207ECFFA5",
+      "FG-923CDAA258",
+      "FG-11062D8E99",
+      "FG-54D61A5C27",
+      "FG-1A19A58B4B",
+      "FG-5ECEEEE7A5",
+      "FG-7996E51374",
+      "FG-2EF96F397C",
+      "FG-B23B037260",
+      "FG-DE56263AB2",
+      "FG-AFFDF44E0A",
+      "FG-C827A0092D",
+      "FG-160DEF0821",
+      "FG-222C5E6A14",
+      "FG-A76D06E572",
+      "FG-BD38AA4255",
+      "FG-93AD44EB8A",
+      "FG-92CA833DED",
+      "FG-16E1C1DAEF"
+    ]
+  },
+  "measurement_series": [
+    {
+      "series_id": "SER-FB81C6E025",
+      "sku_ids": [
+        "SKU-R240"
+      ],
+      "object_type": "代表样机",
+      "object_id": "SN-7DC4133BE1",
+      "serial_id": "SN-7DC4133BE1",
+      "service_id": "SVC-F2537E5F63",
+      "delivery_line_id": "DL-B5C08F1F04",
+      "started_at": "2026-10-03T09:10:00+08:00",
+      "completed_at": "2026-10-03T13:10:00+08:00",
+      "sampling_interval_s": 60,
+      "sensor_id": "SENSOR-588F8EEA5C",
+      "node_id": "NODE-0E177E06",
+      "data_provider_id": "ENT-734C3223",
+      "producer_id": "ENT-734C3223",
+      "channels": {
+        "compartment_temperature_c": "°C",
+        "input_power_w": "W"
+      },
+      "observation_scope": "服务方在已交付代表样机上的单台固定测点窗口；原QC与此观察独立",
+      "event_time_semantics": "采样窗口首末实际timestamp；交付/序列创建时间仅作上下文",
+      "context_times": {
+        "serial_created_at": "2026-09-30T10:43:00+08:00",
+        "signed_at": "2026-10-02T14:49:00+08:00"
+      },
+      "source_paths": [
+        "corpus/structured/serials.csv",
+        "corpus/structured/deliveries.csv",
+        "corpus/structured/services.csv"
+      ],
+      "limitations": "只记录固定冷藏室测点温度与整机输入功率，不据此推定冷冻室温度、制冷剂状态、全批QC或额定认证",
+      "path": "corpus/timeseries/SER-FB81C6E025.csv",
+      "main_sample_count": 241,
+      "is_excerpt": false,
+      "primary_key": [
+        "series_id",
+        "timestamp"
+      ],
+      "simulation": true
+    },
+    {
+      "series_id": "SER-F1AF2FDA1B",
+      "sku_ids": [
+        "SKU-R620"
+      ],
+      "object_type": "代表样机",
+      "object_id": "SN-13B8EEDF9F",
+      "serial_id": "SN-13B8EEDF9F",
+      "service_id": "SVC-233ECF186F",
+      "delivery_line_id": "DL-E7B745CE9F",
+      "started_at": "2026-10-03T09:10:00+08:00",
+      "completed_at": "2026-10-03T13:10:00+08:00",
+      "sampling_interval_s": 60,
+      "sensor_id": "SENSOR-A44A10BF3F",
+      "node_id": "NODE-C5E39CBE",
+      "data_provider_id": "ENT-734C3223",
+      "producer_id": "ENT-734C3223",
+      "channels": {
+        "compartment_temperature_c": "°C",
+        "input_power_w": "W"
+      },
+      "observation_scope": "服务方在已交付代表样机上的单台固定测点窗口；原QC与此观察独立",
+      "event_time_semantics": "采样窗口首末实际timestamp；交付/序列创建时间仅作上下文",
+      "context_times": {
+        "serial_created_at": "2026-09-30T10:59:00+08:00",
+        "signed_at": "2026-10-02T10:01:00+08:00"
+      },
+      "source_paths": [
+        "corpus/structured/serials.csv",
+        "corpus/structured/deliveries.csv",
+        "corpus/structured/services.csv"
+      ],
+      "limitations": "只记录固定冷藏室测点温度与整机输入功率，不据此推定冷冻室温度、制冷剂状态、全批QC或额定认证",
+      "path": "corpus/timeseries/SER-F1AF2FDA1B.csv",
+      "main_sample_count": 241,
+      "is_excerpt": false,
+      "primary_key": [
+        "series_id",
+        "timestamp"
+      ],
+      "simulation": true
+    },
+    {
+      "series_id": "SER-27FDADC489",
+      "sku_ids": [
+        "SKU-W9F"
+      ],
+      "object_type": "代表样机",
+      "object_id": "SN-FFEF0C57EE",
+      "serial_id": "SN-FFEF0C57EE",
+      "service_id": "SVC-24C88F15ED",
+      "delivery_line_id": "DL-956C93A04B",
+      "started_at": "2026-10-03T09:10:00+08:00",
+      "completed_at": "2026-10-03T10:40:00+08:00",
+      "sampling_interval_s": 30,
+      "sensor_id": "SENSOR-8379FE6FF0",
+      "node_id": "NODE-C5E39CBE",
+      "data_provider_id": "ENT-734C3223",
+      "producer_id": "ENT-734C3223",
+      "channels": {
+        "water_temperature_c": "°C",
+        "water_level_mm": "mm",
+        "wash_or_spin_motion_rpm": "rpm",
+        "input_power_w": "W"
+      },
+      "observation_scope": "服务方在已交付代表样机上的单台固定测点窗口；原QC与此观察独立",
+      "event_time_semantics": "采样窗口首末实际timestamp；交付/序列创建时间仅作上下文",
+      "context_times": {
+        "serial_created_at": "2026-09-30T11:51:00+08:00",
+        "signed_at": "2026-10-02T10:05:00+08:00"
+      },
+      "source_paths": [
+        "corpus/structured/serials.csv",
+        "corpus/structured/deliveries.csv",
+        "corpus/structured/services.csv"
+      ],
+      "limitations": "无水阶段水温留空，wash_or_spin_motion_rpm按洗涤或脱水阶段解释；不推定全批QC、故障或额定认证",
+      "path": "corpus/timeseries/SER-27FDADC489.csv",
+      "main_sample_count": 181,
+      "is_excerpt": false,
+      "primary_key": [
+        "series_id",
+        "timestamp"
+      ],
+      "simulation": true
+    },
+    {
+      "series_id": "SER-A20073A94F",
+      "sku_ids": [
+        "SKU-W10T"
+      ],
+      "object_type": "代表样机",
+      "object_id": "SN-24F02E3483",
+      "serial_id": "SN-24F02E3483",
+      "service_id": "SVC-F93A780E1E",
+      "delivery_line_id": "DL-37CA24F9E0",
+      "started_at": "2026-10-03T09:10:00+08:00",
+      "completed_at": "2026-10-03T10:40:00+08:00",
+      "sampling_interval_s": 30,
+      "sensor_id": "SENSOR-E68DBB28C5",
+      "node_id": "NODE-AC5370A5AA",
+      "data_provider_id": "ENT-734C3223",
+      "producer_id": "ENT-734C3223",
+      "channels": {
+        "water_temperature_c": "°C",
+        "water_level_mm": "mm",
+        "wash_or_spin_motion_rpm": "rpm",
+        "input_power_w": "W"
+      },
+      "observation_scope": "服务方在已交付代表样机上的单台固定测点窗口；原QC与此观察独立",
+      "event_time_semantics": "采样窗口首末实际timestamp；交付/序列创建时间仅作上下文",
+      "context_times": {
+        "serial_created_at": "2026-09-30T11:35:00+08:00",
+        "signed_at": "2026-10-02T12:17:00+08:00"
+      },
+      "source_paths": [
+        "corpus/structured/serials.csv",
+        "corpus/structured/deliveries.csv",
+        "corpus/structured/services.csv"
+      ],
+      "limitations": "无水阶段水温留空，wash_or_spin_motion_rpm按洗涤或脱水阶段解释；不推定全批QC、故障或额定认证",
+      "path": "corpus/timeseries/SER-A20073A94F.csv",
+      "main_sample_count": 181,
+      "is_excerpt": false,
+      "primary_key": [
+        "series_id",
+        "timestamp"
+      ],
+      "simulation": true
+    },
+    {
+      "series_id": "SER-8E14495589",
+      "sku_ids": [
+        "SKU-A50"
+      ],
+      "object_type": "代表样机",
+      "object_id": "SN-DC78640B98",
+      "serial_id": "SN-DC78640B98",
+      "service_id": "SVC-85FF29C23A",
+      "delivery_line_id": "DL-B91A98CC68",
+      "started_at": "2026-10-03T09:10:00+08:00",
+      "completed_at": "2026-10-03T10:40:00+08:00",
+      "sampling_interval_s": 30,
+      "sensor_id": "SENSOR-250C5AA93C",
+      "node_id": "NODE-AC5370A5AA",
+      "data_provider_id": "ENT-734C3223",
+      "producer_id": "ENT-734C3223",
+      "channels": {
+        "return_air_temperature_c": "°C",
+        "supply_air_temperature_c": "°C",
+        "input_power_w": "W"
+      },
+      "observation_scope": "服务方在已交付代表样机上的单台固定测点窗口；原QC与此观察独立",
+      "event_time_semantics": "采样窗口首末实际timestamp；交付/序列创建时间仅作上下文",
+      "context_times": {
+        "serial_created_at": "2026-09-30T11:50:00+08:00",
+        "signed_at": "2026-10-02T12:26:00+08:00"
+      },
+      "source_paths": [
+        "corpus/structured/serials.csv",
+        "corpus/structured/deliveries.csv",
+        "corpus/structured/services.csv"
+      ],
+      "limitations": "记录固定回风、送风测点温度与整套输入功率，不据此推定制冷剂状态、制冷量、全批QC或额定认证",
+      "path": "corpus/timeseries/SER-8E14495589.csv",
+      "main_sample_count": 181,
+      "is_excerpt": false,
+      "primary_key": [
+        "series_id",
+        "timestamp"
+      ],
+      "simulation": true
+    },
+    {
+      "series_id": "SER-BC5163F9B9",
+      "sku_ids": [
+        "SKU-A90"
+      ],
+      "object_type": "代表样机",
+      "object_id": "SN-D135A8BD0A",
+      "serial_id": "SN-D135A8BD0A",
+      "service_id": "SVC-91B2AC3160",
+      "delivery_line_id": "DL-C0FC4AEA0E",
+      "started_at": "2026-10-03T09:10:00+08:00",
+      "completed_at": "2026-10-03T10:40:00+08:00",
+      "sampling_interval_s": 30,
+      "sensor_id": "SENSOR-512EEAB26D",
+      "node_id": "NODE-AC5370A5AA",
+      "data_provider_id": "ENT-734C3223",
+      "producer_id": "ENT-734C3223",
+      "channels": {
+        "return_air_temperature_c": "°C",
+        "supply_air_temperature_c": "°C",
+        "input_power_w": "W"
+      },
+      "observation_scope": "服务方在已交付代表样机上的单台固定测点窗口；原QC与此观察独立",
+      "event_time_semantics": "采样窗口首末实际timestamp；交付/序列创建时间仅作上下文",
+      "context_times": {
+        "serial_created_at": "2026-09-30T11:18:00+08:00",
+        "signed_at": "2026-10-02T12:20:00+08:00"
+      },
+      "source_paths": [
+        "corpus/structured/serials.csv",
+        "corpus/structured/deliveries.csv",
+        "corpus/structured/services.csv"
+      ],
+      "limitations": "记录固定回风、送风测点温度与整套输入功率，不据此推定制冷剂状态、制冷量、全批QC或额定认证",
+      "path": "corpus/timeseries/SER-BC5163F9B9.csv",
+      "main_sample_count": 181,
+      "is_excerpt": false,
+      "primary_key": [
+        "series_id",
+        "timestamp"
+      ],
+      "simulation": true
+    },
+    {
+      "series_id": "SER-5B9B4C9E9A",
+      "sku_ids": [
+        "SKU-D8H"
+      ],
+      "object_type": "代表样机",
+      "object_id": "SN-B0EAADB8A9",
+      "serial_id": "SN-B0EAADB8A9",
+      "service_id": "",
+      "delivery_line_id": "DL-EAB110A4A3",
+      "started_at": "2026-10-05T10:00:00+08:00",
+      "completed_at": "2026-10-05T12:00:00+08:00",
+      "sampling_interval_s": 30,
+      "sensor_id": "SENSOR-28918F7A2C",
+      "node_id": "NODE-0E177E06",
+      "data_provider_id": "ENT-D4E0265B",
+      "producer_id": "ENT-D4E0265B",
+      "channels": {
+        "drum_air_temperature_c": "°C",
+        "return_air_relative_humidity_pct": "%RH",
+        "input_power_w": "W",
+        "drum_rpm": "rpm"
+      },
+      "observation_scope": "客户收货后单台首用观察窗口；没有另造售后工单/全批逐台追踪",
+      "event_time_semantics": "采样窗口首末实际timestamp；交付/序列创建时间仅作上下文",
+      "context_times": {
+        "serial_created_at": "2026-09-30T12:35:00+08:00",
+        "signed_at": "2026-10-04T10:47:00+08:00"
+      },
+      "source_paths": [
+        "corpus/structured/serials.csv",
+        "corpus/structured/deliveries.csv"
+      ],
+      "limitations": "温度为滚筒空气温度，湿度为回风相对湿度，转速为滚筒转速；不表示水温、衣物含水率、全批QC或额定认证",
+      "path": "corpus/timeseries/SER-5B9B4C9E9A.csv",
+      "main_sample_count": 241,
+      "is_excerpt": false,
+      "primary_key": [
+        "series_id",
+        "timestamp"
+      ],
+      "simulation": true
+    },
+    {
+      "series_id": "SER-99E58F9EAF",
+      "sku_ids": [
+        "SKU-D10H"
+      ],
+      "object_type": "代表样机",
+      "object_id": "SN-3AF4007C7B",
+      "serial_id": "SN-3AF4007C7B",
+      "service_id": "",
+      "delivery_line_id": "DL-8B25D5CEE9",
+      "started_at": "2026-10-05T10:00:00+08:00",
+      "completed_at": "2026-10-05T12:00:00+08:00",
+      "sampling_interval_s": 30,
+      "sensor_id": "SENSOR-FD1758883E",
+      "node_id": "NODE-AC5370A5AA",
+      "data_provider_id": "ENT-CCA5285537",
+      "producer_id": "ENT-CCA5285537",
+      "channels": {
+        "drum_air_temperature_c": "°C",
+        "return_air_relative_humidity_pct": "%RH",
+        "input_power_w": "W",
+        "drum_rpm": "rpm"
+      },
+      "observation_scope": "客户收货后单台首用观察窗口；没有另造售后工单/全批逐台追踪",
+      "event_time_semantics": "采样窗口首末实际timestamp；交付/序列创建时间仅作上下文",
+      "context_times": {
+        "serial_created_at": "2026-09-30T12:35:00+08:00",
+        "signed_at": "2026-10-04T12:48:00+08:00"
+      },
+      "source_paths": [
+        "corpus/structured/serials.csv",
+        "corpus/structured/deliveries.csv"
+      ],
+      "limitations": "温度为滚筒空气温度，湿度为回风相对湿度，转速为滚筒转速；不表示水温、衣物含水率、全批QC或额定认证",
+      "path": "corpus/timeseries/SER-99E58F9EAF.csv",
+      "main_sample_count": 241,
+      "is_excerpt": false,
+      "primary_key": [
+        "series_id",
+        "timestamp"
+      ],
+      "simulation": true
+    },
+    {
+      "series_id": "SER-0076296474",
+      "sku_ids": [
+        "SKU-D12H"
+      ],
+      "object_type": "代表样机",
+      "object_id": "SN-730342B097",
+      "serial_id": "SN-730342B097",
+      "service_id": "SVC-6129E250B2",
+      "delivery_line_id": "DL-0806E8115A",
+      "started_at": "2026-10-05T10:00:00+08:00",
+      "completed_at": "2026-10-05T12:00:00+08:00",
+      "sampling_interval_s": 30,
+      "sensor_id": "SENSOR-8CABADDFCE",
+      "node_id": "NODE-481EEAE181",
+      "data_provider_id": "ENT-734C3223",
+      "producer_id": "ENT-734C3223",
+      "channels": {
+        "drum_air_temperature_c": "°C",
+        "return_air_relative_humidity_pct": "%RH",
+        "input_power_w": "W",
+        "drum_rpm": "rpm"
+      },
+      "observation_scope": "服务方在已交付代表样机上的单台固定测点窗口；原QC与此观察独立",
+      "event_time_semantics": "采样窗口首末实际timestamp；交付/序列创建时间仅作上下文",
+      "context_times": {
+        "serial_created_at": "2026-09-30T11:49:00+08:00",
+        "signed_at": "2026-10-04T13:45:00+08:00"
+      },
+      "source_paths": [
+        "corpus/structured/serials.csv",
+        "corpus/structured/deliveries.csv",
+        "corpus/structured/services.csv"
+      ],
+      "limitations": "温度为滚筒空气温度，湿度为回风相对湿度，转速为滚筒转速；不表示水温、衣物含水率、全批QC或额定认证",
+      "path": "corpus/timeseries/SER-0076296474.csv",
+      "main_sample_count": 241,
+      "is_excerpt": false,
+      "primary_key": [
+        "series_id",
+        "timestamp"
+      ],
+      "simulation": true
+    },
+    {
+      "series_id": "SER-3DAE180AC1",
+      "sku_ids": [
+        "SKU-D7C"
+      ],
+      "object_type": "代表样机",
+      "object_id": "SN-6A92183707",
+      "serial_id": "SN-6A92183707",
+      "service_id": "SVC-21FD654093",
+      "delivery_line_id": "DL-E764A17C1D",
+      "started_at": "2026-10-07T09:10:00+08:00",
+      "completed_at": "2026-10-07T11:10:00+08:00",
+      "sampling_interval_s": 30,
+      "sensor_id": "SENSOR-018DCC618A",
+      "node_id": "NODE-0E177E06",
+      "data_provider_id": "ENT-24B92FF7B5",
+      "producer_id": "ENT-24B92FF7B5",
+      "channels": {
+        "drum_air_temperature_c": "°C",
+        "return_air_relative_humidity_pct": "%RH",
+        "input_power_w": "W",
+        "drum_rpm": "rpm"
+      },
+      "observation_scope": "服务方在已交付代表样机上的单台固定测点窗口；原QC与此观察独立",
+      "event_time_semantics": "采样窗口首末实际timestamp；交付/序列创建时间仅作上下文",
+      "context_times": {
+        "serial_created_at": "2026-09-30T12:12:00+08:00",
+        "signed_at": "2026-10-06T12:02:00+08:00"
+      },
+      "source_paths": [
+        "corpus/structured/serials.csv",
+        "corpus/structured/deliveries.csv",
+        "corpus/structured/services.csv"
+      ],
+      "limitations": "温度为滚筒空气温度，湿度为回风相对湿度，转速为滚筒转速；不表示水温、衣物含水率、全批QC或额定认证",
+      "path": "corpus/timeseries/SER-3DAE180AC1.csv",
+      "main_sample_count": 241,
+      "is_excerpt": false,
+      "primary_key": [
+        "series_id",
+        "timestamp"
+      ],
+      "simulation": true
+    },
+    {
+      "series_id": "SER-6BD1CBE7AD",
+      "sku_ids": [
+        "SKU-Q6T"
+      ],
+      "object_type": "代表样机",
+      "object_id": "SN-E06C4DA56C",
+      "serial_id": "SN-E06C4DA56C",
+      "service_id": "SVC-9FFEF14FA5",
+      "delivery_line_id": "DL-E451F7FD20",
+      "started_at": "2026-10-07T09:10:00+08:00",
+      "completed_at": "2026-10-07T11:10:00+08:00",
+      "sampling_interval_s": 30,
+      "sensor_id": "SENSOR-77828F5A07",
+      "node_id": "NODE-481EEAE181",
+      "data_provider_id": "ENT-24B92FF7B5",
+      "producer_id": "ENT-24B92FF7B5",
+      "channels": {
+        "sump_water_temperature_c": "°C",
+        "water_level_mm": "mm",
+        "circulation_flow_l_min": "L/min",
+        "chamber_air_temperature_c": "°C",
+        "input_power_w": "W"
+      },
+      "observation_scope": "服务方在已交付代表样机上的单台固定测点窗口；原QC与此观察独立",
+      "event_time_semantics": "采样窗口首末实际timestamp；交付/序列创建时间仅作上下文",
+      "context_times": {
+        "serial_created_at": "2026-09-30T12:29:00+08:00",
+        "signed_at": "2026-10-06T11:28:00+08:00"
+      },
+      "source_paths": [
+        "corpus/structured/serials.csv",
+        "corpus/structured/deliveries.csv",
+        "corpus/structured/services.csv"
+      ],
+      "limitations": "无水阶段集水槽水温留空，水温与腔体空气温度为不同通道，循环流量按阶段解释；不推定餐具洁净度、全批QC或额定认证",
+      "path": "corpus/timeseries/SER-6BD1CBE7AD.csv",
+      "main_sample_count": 241,
+      "is_excerpt": false,
+      "primary_key": [
+        "series_id",
+        "timestamp"
+      ],
+      "simulation": true
+    },
+    {
+      "series_id": "SER-ED84CFDA89",
+      "sku_ids": [
+        "SKU-Q8T"
+      ],
+      "object_type": "代表样机",
+      "object_id": "SN-01CB6C444B",
+      "serial_id": "SN-01CB6C444B",
+      "service_id": "",
+      "delivery_line_id": "DL-A7472DBEB6",
+      "started_at": "2026-10-07T10:00:00+08:00",
+      "completed_at": "2026-10-07T12:00:00+08:00",
+      "sampling_interval_s": 30,
+      "sensor_id": "SENSOR-539CE18A66",
+      "node_id": "NODE-0E177E06",
+      "data_provider_id": "ENT-D4E0265B",
+      "producer_id": "ENT-D4E0265B",
+      "channels": {
+        "sump_water_temperature_c": "°C",
+        "water_level_mm": "mm",
+        "circulation_flow_l_min": "L/min",
+        "chamber_air_temperature_c": "°C",
+        "input_power_w": "W"
+      },
+      "observation_scope": "客户收货后单台首用观察窗口；没有另造售后工单/全批逐台追踪",
+      "event_time_semantics": "采样窗口首末实际timestamp；交付/序列创建时间仅作上下文",
+      "context_times": {
+        "serial_created_at": "2026-09-30T12:56:00+08:00",
+        "signed_at": "2026-10-06T12:02:00+08:00"
+      },
+      "source_paths": [
+        "corpus/structured/serials.csv",
+        "corpus/structured/deliveries.csv"
+      ],
+      "limitations": "无水阶段集水槽水温留空，水温与腔体空气温度为不同通道，循环流量按阶段解释；不推定餐具洁净度、全批QC或额定认证",
+      "path": "corpus/timeseries/SER-ED84CFDA89.csv",
+      "main_sample_count": 241,
+      "is_excerpt": false,
+      "primary_key": [
+        "series_id",
+        "timestamp"
+      ],
+      "simulation": true
+    },
+    {
+      "series_id": "SER-5C4637D91F",
+      "sku_ids": [
+        "SKU-Q14F"
+      ],
+      "object_type": "代表样机",
+      "object_id": "SN-A55E08302B",
+      "serial_id": "SN-A55E08302B",
+      "service_id": "",
+      "delivery_line_id": "DL-6880D34B28",
+      "started_at": "2026-10-07T10:00:00+08:00",
+      "completed_at": "2026-10-07T12:00:00+08:00",
+      "sampling_interval_s": 30,
+      "sensor_id": "SENSOR-C24C471D85",
+      "node_id": "NODE-C5E39CBE",
+      "data_provider_id": "ENT-D4FDD152",
+      "producer_id": "ENT-D4FDD152",
+      "channels": {
+        "sump_water_temperature_c": "°C",
+        "water_level_mm": "mm",
+        "circulation_flow_l_min": "L/min",
+        "chamber_air_temperature_c": "°C",
+        "input_power_w": "W"
+      },
+      "observation_scope": "客户收货后单台首用观察窗口；没有另造售后工单/全批逐台追踪",
+      "event_time_semantics": "采样窗口首末实际timestamp；交付/序列创建时间仅作上下文",
+      "context_times": {
+        "serial_created_at": "2026-09-30T12:56:00+08:00",
+        "signed_at": "2026-10-06T13:15:00+08:00"
+      },
+      "source_paths": [
+        "corpus/structured/serials.csv",
+        "corpus/structured/deliveries.csv"
+      ],
+      "limitations": "无水阶段集水槽水温留空，水温与腔体空气温度为不同通道，循环流量按阶段解释；不推定餐具洁净度、全批QC或额定认证",
+      "path": "corpus/timeseries/SER-5C4637D91F.csv",
+      "main_sample_count": 241,
+      "is_excerpt": false,
+      "primary_key": [
+        "series_id",
+        "timestamp"
+      ],
+      "simulation": true
+    },
+    {
+      "series_id": "SER-9B05CA7795",
+      "sku_ids": [
+        "SKU-Q16B"
+      ],
+      "object_type": "代表样机",
+      "object_id": "SN-33533838E4",
+      "serial_id": "SN-33533838E4",
+      "service_id": "",
+      "delivery_line_id": "DL-DC1AAF39AA",
+      "started_at": "2026-10-07T10:00:00+08:00",
+      "completed_at": "2026-10-07T12:00:00+08:00",
+      "sampling_interval_s": 30,
+      "sensor_id": "SENSOR-25082C3B96",
+      "node_id": "NODE-481EEAE181",
+      "data_provider_id": "ENT-9D2A1E67E8",
+      "producer_id": "ENT-9D2A1E67E8",
+      "channels": {
+        "sump_water_temperature_c": "°C",
+        "water_level_mm": "mm",
+        "circulation_flow_l_min": "L/min",
+        "chamber_air_temperature_c": "°C",
+        "input_power_w": "W"
+      },
+      "observation_scope": "客户收货后单台首用观察窗口；没有另造售后工单/全批逐台追踪",
+      "event_time_semantics": "采样窗口首末实际timestamp；交付/序列创建时间仅作上下文",
+      "context_times": {
+        "serial_created_at": "2026-09-30T13:23:00+08:00",
+        "signed_at": "2026-10-06T11:28:00+08:00"
+      },
+      "source_paths": [
+        "corpus/structured/serials.csv",
+        "corpus/structured/deliveries.csv"
+      ],
+      "limitations": "无水阶段集水槽水温留空，水温与腔体空气温度为不同通道，循环流量按阶段解释；不推定餐具洁净度、全批QC或额定认证",
+      "path": "corpus/timeseries/SER-9B05CA7795.csv",
+      "main_sample_count": 241,
+      "is_excerpt": false,
+      "primary_key": [
+        "series_id",
+        "timestamp"
+      ],
+      "simulation": true
+    },
+    {
+      "series_id": "SER-7D32751D28",
+      "sku_ids": [
+        "SKU-Q6T"
+      ],
+      "object_type": "供应商工序",
+      "object_id": "SOP-6624F5EBC4",
+      "operation_id": "SOP-6624F5EBC4",
+      "part_id": "PART-0B4370A34F",
+      "supplier_batch_id": "SB-B23322CB38",
+      "started_at": "2026-09-25T09:25:00+08:00",
+      "completed_at": "2026-09-25T09:43:00+08:00",
+      "sampling_interval_s": 6,
+      "sensor_id": "SENSOR-34FFA7C5A9",
+      "node_id": "NODE-230C57E894",
+      "producer_id": "ENT-9030B5D9C6",
+      "data_provider_id": "ENT-9030B5D9C6",
+      "channels": {
+        "bore_diameter_mm": "mm",
+        "probe_air_temperature_c": "°C"
+      },
+      "observation_scope": "工序内固定接口测点演示，181点不是181个独立QC实例",
+      "event_time_semantics": "具体工序内首末采样；不沿同SKU制造/来料日期扩张",
+      "context_times": {
+        "operation_started_at": "2026-09-25T09:24:00+08:00",
+        "operation_completed_at": "2026-09-25T09:44:00+08:00"
+      },
+      "source_paths": [
+        "corpus/structured/supplier_operations.csv"
+      ],
+      "limitations": "接口工装观测不证明起动力合格；来料去毛刺/复检是后续独立事项",
+      "path": "corpus/timeseries/SER-7D32751D28.csv",
+      "main_sample_count": 181,
+      "is_excerpt": false,
+      "primary_key": [
+        "series_id",
+        "timestamp"
+      ],
+      "simulation": true
+    },
+    {
+      "series_id": "SER-1F80217E01",
+      "sku_ids": [
+        "SKU-D12H"
+      ],
+      "object_type": "运次",
+      "object_id": "SHIP-5A00F4D255",
+      "shipment_id": "SHIP-5A00F4D255",
+      "vehicle_id": "VEH-4AA0458F27",
+      "started_at": "2026-10-04T08:25:00+08:00",
+      "completed_at": "2026-10-04T13:05:00+08:00",
+      "sampling_interval_s": 93.33333333333333,
+      "sampling_clock": "按完整模拟在途窗口等间隔181点，可有小数秒；不提供更细粒度事件测定",
+      "sensor_id": "SENSOR-BDED3F6D8C",
+      "node_id": "NODE-198463EB8C",
+      "producer_id": "ENT-45814C3D08",
+      "data_provider_id": "ENT-45814C3D08",
+      "channels": {
+        "cargo_air_temperature_c": "°C",
+        "cargo_relative_humidity_pct": "%RH"
+      },
+      "observation_scope": "承运方普通家电车厢空气测点；非冷链、非GPS、非产品内部温度",
+      "event_time_semantics": "仅本运次departed_at至arrived_at，不含装卸/签收",
+      "context_times": {
+        "loading_started_at": "2026-10-04T07:50:00+08:00",
+        "signed_at": "2026-10-04T13:45:00+08:00"
+      },
+      "source_paths": [
+        "corpus/structured/shipments.csv",
+        "corpus/structured/shipment_lines.csv"
+      ],
+      "limitations": "不能从空气曲线推断产品故障、道路位置或全运次精确门开事件",
+      "path": "corpus/timeseries/SER-1F80217E01.csv",
+      "main_sample_count": 181,
+      "is_excerpt": false,
+      "primary_key": [
+        "series_id",
+        "timestamp"
+      ],
+      "simulation": true
+    },
+    {
+      "series_id": "SER-918A74DE1C",
+      "sku_ids": [
+        "SKU-D9C"
+      ],
+      "object_type": "运次",
+      "object_id": "SHIP-D8E7B82ABB",
+      "shipment_id": "SHIP-D8E7B82ABB",
+      "vehicle_id": "VEH-E968B88AB2",
+      "started_at": "2026-10-06T09:10:00+08:00",
+      "completed_at": "2026-10-06T12:25:00+08:00",
+      "sampling_interval_s": 65.0,
+      "sampling_clock": "按完整模拟在途窗口等间隔181点，可有小数秒；不提供更细粒度事件测定",
+      "sensor_id": "SENSOR-0415D76B1F",
+      "node_id": "NODE-46A9E1EE99",
+      "producer_id": "ENT-D484CDE8C3",
+      "data_provider_id": "ENT-D484CDE8C3",
+      "channels": {
+        "cargo_air_temperature_c": "°C",
+        "cargo_relative_humidity_pct": "%RH"
+      },
+      "observation_scope": "承运方普通家电车厢空气测点；非冷链、非GPS、非产品内部温度",
+      "event_time_semantics": "仅本运次departed_at至arrived_at，不含装卸/签收",
+      "context_times": {
+        "loading_started_at": "2026-10-06T08:29:00+08:00",
+        "signed_at": "2026-10-06T13:08:00+08:00"
+      },
+      "source_paths": [
+        "corpus/structured/shipments.csv",
+        "corpus/structured/shipment_lines.csv"
+      ],
+      "limitations": "不能从空气曲线推断产品故障、道路位置或全运次精确门开事件",
+      "path": "corpus/timeseries/SER-918A74DE1C.csv",
+      "main_sample_count": 181,
+      "is_excerpt": false,
+      "primary_key": [
+        "series_id",
+        "timestamp"
+      ],
+      "simulation": true
+    }
+  ],
+  "service_cases": [
+    {
+      "case_id": "CASE-84B0454AD7",
+      "case_type": "干衣风路安装间距",
+      "object_id": "SVC-6129E250B2",
+      "sku_id": "SKU-D12H",
+      "closed": true
+    },
+    {
+      "case_id": "CASE-62FF8EBAF9",
+      "case_type": "嵌入开口深度调整",
+      "object_id": "SVC-242654EF8D",
+      "sku_id": "SKU-Q14B",
+      "closed": true
+    }
+  ],
+  "warehouse_transfers": [
+    {
+      "handover_id": "HAND-6022C7EBA8",
+      "manufacturing_batch_id": "MB-5046E1D6A3",
+      "finished_batch_id": "FG-48E3B53CCF",
+      "sku_id": "SKU-R240",
+      "quantity": 5,
+      "unit": "台",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-09-30T12:30:00+08:00",
+      "arrived_at": "2026-09-30T13:05:00+08:00",
+      "received_at": "2026-09-30T13:17:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-136D25FE50",
+      "manufacturing_batch_id": "MB-7A4638E16D",
+      "finished_batch_id": "FG-AEED213543",
+      "sku_id": "SKU-R360",
+      "quantity": 7,
+      "unit": "台",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-09-30T13:12:00+08:00",
+      "arrived_at": "2026-09-30T13:47:00+08:00",
+      "received_at": "2026-09-30T13:59:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-4ADF7A4773",
+      "manufacturing_batch_id": "MB-4E98158259",
+      "finished_batch_id": "FG-4A3F7967D6",
+      "sku_id": "SKU-W9F",
+      "quantity": 8,
+      "unit": "台",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-09-30T13:53:00+08:00",
+      "arrived_at": "2026-09-30T14:28:00+08:00",
+      "received_at": "2026-09-30T14:40:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-533A61B049",
+      "manufacturing_batch_id": "MB-B6D91833ED",
+      "finished_batch_id": "FG-8E1B7BE2E2",
+      "sku_id": "SKU-W12F",
+      "quantity": 5,
+      "unit": "台",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-09-30T12:50:00+08:00",
+      "arrived_at": "2026-09-30T13:25:00+08:00",
+      "received_at": "2026-09-30T13:37:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-50F2AE37E2",
+      "manufacturing_batch_id": "MB-D2C65A8154",
+      "finished_batch_id": "FG-435C92CA55",
+      "sku_id": "SKU-A26",
+      "quantity": 5,
+      "unit": "套",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-09-30T13:05:00+08:00",
+      "arrived_at": "2026-09-30T13:40:00+08:00",
+      "received_at": "2026-09-30T13:52:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-6C873AFCDE",
+      "manufacturing_batch_id": "MB-14AA73D9E4",
+      "finished_batch_id": "FG-A3B78E8768",
+      "sku_id": "SKU-A50",
+      "quantity": 7,
+      "unit": "套",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-09-30T13:47:00+08:00",
+      "arrived_at": "2026-09-30T14:22:00+08:00",
+      "received_at": "2026-09-30T14:34:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-BCB81A9D16",
+      "manufacturing_batch_id": "MB-151901E38B",
+      "finished_batch_id": "FG-48C304734A",
+      "sku_id": "SKU-D8H",
+      "quantity": 7,
+      "unit": "台",
+      "origin_node_id": "NODE-CE54C82362",
+      "destination_node_id": "NODE-198463EB8C",
+      "giver_id": "ENT-33E6D80C93",
+      "receiver_id": "ENT-06F51BA2EC",
+      "departed_at": "2026-09-30T14:32:00+08:00",
+      "arrived_at": "2026-09-30T15:20:00+08:00",
+      "received_at": "2026-09-30T15:32:00+08:00",
+      "distance_km": 18,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-B3AE35F8D8",
+      "manufacturing_batch_id": "MB-630B0D63E5",
+      "finished_batch_id": "FG-AB75B681DD",
+      "sku_id": "SKU-D9H",
+      "quantity": 5,
+      "unit": "台",
+      "origin_node_id": "NODE-CE54C82362",
+      "destination_node_id": "NODE-198463EB8C",
+      "giver_id": "ENT-33E6D80C93",
+      "receiver_id": "ENT-06F51BA2EC",
+      "departed_at": "2026-09-30T13:36:00+08:00",
+      "arrived_at": "2026-09-30T14:24:00+08:00",
+      "received_at": "2026-09-30T14:36:00+08:00",
+      "distance_km": 18,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-489CD95F89",
+      "manufacturing_batch_id": "MB-BE061615CA",
+      "finished_batch_id": "FG-63BAE1DAD2",
+      "sku_id": "SKU-Q14F",
+      "quantity": 6,
+      "unit": "台",
+      "origin_node_id": "NODE-F06D42B740",
+      "destination_node_id": "NODE-46A9E1EE99",
+      "giver_id": "ENT-2747B4D515",
+      "receiver_id": "ENT-69AB9D53BE",
+      "departed_at": "2026-09-30T14:48:00+08:00",
+      "arrived_at": "2026-09-30T15:28:00+08:00",
+      "received_at": "2026-09-30T15:40:00+08:00",
+      "distance_km": 15,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-043F58A37F",
+      "manufacturing_batch_id": "MB-7B49060473",
+      "finished_batch_id": "FG-835A351412",
+      "sku_id": "SKU-Q14B",
+      "quantity": 9,
+      "unit": "台",
+      "origin_node_id": "NODE-F06D42B740",
+      "destination_node_id": "NODE-46A9E1EE99",
+      "giver_id": "ENT-2747B4D515",
+      "receiver_id": "ENT-69AB9D53BE",
+      "departed_at": "2026-09-30T16:24:00+08:00",
+      "arrived_at": "2026-09-30T17:04:00+08:00",
+      "received_at": "2026-09-30T17:16:00+08:00",
+      "distance_km": 15,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-F9A6EDE70B",
+      "manufacturing_batch_id": "MB-8B8A90ADBC",
+      "finished_batch_id": "FG-17CB479D58",
+      "sku_id": "SKU-R460",
+      "quantity": 7,
+      "unit": "台",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-09-30T13:12:00+08:00",
+      "arrived_at": "2026-09-30T13:47:00+08:00",
+      "received_at": "2026-09-30T13:59:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-BD64EDF7DB",
+      "manufacturing_batch_id": "MB-5A07B86915",
+      "finished_batch_id": "FG-B2562D456B",
+      "sku_id": "SKU-R620",
+      "quantity": 6,
+      "unit": "台",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-09-30T12:51:00+08:00",
+      "arrived_at": "2026-09-30T13:26:00+08:00",
+      "received_at": "2026-09-30T13:38:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-01B22CA390",
+      "manufacturing_batch_id": "MB-B1895B638D",
+      "finished_batch_id": "FG-4CDCC2682A",
+      "sku_id": "SKU-W10T",
+      "quantity": 7,
+      "unit": "台",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-09-30T13:32:00+08:00",
+      "arrived_at": "2026-09-30T14:07:00+08:00",
+      "received_at": "2026-09-30T14:19:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-CA9D9561B5",
+      "manufacturing_batch_id": "MB-157D426DBC",
+      "finished_batch_id": "FG-F4428AC3C8",
+      "sku_id": "SKU-W12T",
+      "quantity": 6,
+      "unit": "台",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-09-30T13:11:00+08:00",
+      "arrived_at": "2026-09-30T13:46:00+08:00",
+      "received_at": "2026-09-30T13:58:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-936466DA77",
+      "manufacturing_batch_id": "MB-8CB20963FC",
+      "finished_batch_id": "FG-1DFF57323F",
+      "sku_id": "SKU-A51",
+      "quantity": 6,
+      "unit": "套",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-09-30T13:26:00+08:00",
+      "arrived_at": "2026-09-30T14:01:00+08:00",
+      "received_at": "2026-09-30T14:13:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-B2FBE13DDE",
+      "manufacturing_batch_id": "MB-7C352A72A2",
+      "finished_batch_id": "FG-25DB8203D4",
+      "sku_id": "SKU-A90",
+      "quantity": 5,
+      "unit": "套",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-09-30T13:05:00+08:00",
+      "arrived_at": "2026-09-30T13:40:00+08:00",
+      "received_at": "2026-09-30T13:52:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-8D70CB4D60",
+      "manufacturing_batch_id": "MB-F028ED1508",
+      "finished_batch_id": "FG-1207ECFFA5",
+      "sku_id": "SKU-D10H",
+      "quantity": 7,
+      "unit": "台",
+      "origin_node_id": "NODE-CE54C82362",
+      "destination_node_id": "NODE-198463EB8C",
+      "giver_id": "ENT-33E6D80C93",
+      "receiver_id": "ENT-06F51BA2EC",
+      "departed_at": "2026-09-30T14:32:00+08:00",
+      "arrived_at": "2026-09-30T15:20:00+08:00",
+      "received_at": "2026-09-30T15:32:00+08:00",
+      "distance_km": 18,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-7517E89315",
+      "manufacturing_batch_id": "MB-4DB58BE3E0",
+      "finished_batch_id": "FG-923CDAA258",
+      "sku_id": "SKU-D12H",
+      "quantity": 5,
+      "unit": "台",
+      "origin_node_id": "NODE-CE54C82362",
+      "destination_node_id": "NODE-198463EB8C",
+      "giver_id": "ENT-33E6D80C93",
+      "receiver_id": "ENT-06F51BA2EC",
+      "departed_at": "2026-09-30T13:36:00+08:00",
+      "arrived_at": "2026-09-30T14:24:00+08:00",
+      "received_at": "2026-09-30T14:36:00+08:00",
+      "distance_km": 18,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-FDF0D3C6DC",
+      "manufacturing_batch_id": "MB-2EE304D998",
+      "finished_batch_id": "FG-11062D8E99",
+      "sku_id": "SKU-D7C",
+      "quantity": 6,
+      "unit": "台",
+      "origin_node_id": "NODE-006A1D6985",
+      "destination_node_id": "NODE-46A9E1EE99",
+      "giver_id": "ENT-7CE2992E45",
+      "receiver_id": "ENT-69AB9D53BE",
+      "departed_at": "2026-09-30T14:04:00+08:00",
+      "arrived_at": "2026-09-30T15:39:00+08:00",
+      "received_at": "2026-09-30T15:51:00+08:00",
+      "distance_km": 42,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-5AE00256EF",
+      "manufacturing_batch_id": "MB-3AE699040A",
+      "finished_batch_id": "FG-54D61A5C27",
+      "sku_id": "SKU-D9C",
+      "quantity": 8,
+      "unit": "台",
+      "origin_node_id": "NODE-006A1D6985",
+      "destination_node_id": "NODE-46A9E1EE99",
+      "giver_id": "ENT-7CE2992E45",
+      "receiver_id": "ENT-69AB9D53BE",
+      "departed_at": "2026-09-30T15:00:00+08:00",
+      "arrived_at": "2026-09-30T16:35:00+08:00",
+      "received_at": "2026-09-30T16:47:00+08:00",
+      "distance_km": 42,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-F21902CE1B",
+      "manufacturing_batch_id": "MB-029543D69B",
+      "finished_batch_id": "FG-1A19A58B4B",
+      "sku_id": "SKU-Q6T",
+      "quantity": 5,
+      "unit": "台",
+      "origin_node_id": "NODE-006A1D6985",
+      "destination_node_id": "NODE-46A9E1EE99",
+      "giver_id": "ENT-7CE2992E45",
+      "receiver_id": "ENT-69AB9D53BE",
+      "departed_at": "2026-09-30T14:16:00+08:00",
+      "arrived_at": "2026-09-30T15:51:00+08:00",
+      "received_at": "2026-09-30T16:03:00+08:00",
+      "distance_km": 42,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-2D28115538",
+      "manufacturing_batch_id": "MB-3BA798C2DF",
+      "finished_batch_id": "FG-5ECEEEE7A5",
+      "sku_id": "SKU-Q8T",
+      "quantity": 6,
+      "unit": "台",
+      "origin_node_id": "NODE-006A1D6985",
+      "destination_node_id": "NODE-46A9E1EE99",
+      "giver_id": "ENT-7CE2992E45",
+      "receiver_id": "ENT-69AB9D53BE",
+      "departed_at": "2026-09-30T14:48:00+08:00",
+      "arrived_at": "2026-09-30T16:23:00+08:00",
+      "received_at": "2026-09-30T16:35:00+08:00",
+      "distance_km": 42,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-FBD8222D04",
+      "manufacturing_batch_id": "MB-6C67B7FB88",
+      "finished_batch_id": "FG-7996E51374",
+      "sku_id": "SKU-Q12F",
+      "quantity": 9,
+      "unit": "台",
+      "origin_node_id": "NODE-F06D42B740",
+      "destination_node_id": "NODE-46A9E1EE99",
+      "giver_id": "ENT-2747B4D515",
+      "receiver_id": "ENT-69AB9D53BE",
+      "departed_at": "2026-09-30T16:24:00+08:00",
+      "arrived_at": "2026-09-30T17:04:00+08:00",
+      "received_at": "2026-09-30T17:16:00+08:00",
+      "distance_km": 15,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-AA95BD3062",
+      "manufacturing_batch_id": "MB-D8E926B2CB",
+      "finished_batch_id": "FG-2EF96F397C",
+      "sku_id": "SKU-Q16B",
+      "quantity": 7,
+      "unit": "台",
+      "origin_node_id": "NODE-F06D42B740",
+      "destination_node_id": "NODE-46A9E1EE99",
+      "giver_id": "ENT-2747B4D515",
+      "receiver_id": "ENT-69AB9D53BE",
+      "departed_at": "2026-09-30T15:20:00+08:00",
+      "arrived_at": "2026-09-30T16:00:00+08:00",
+      "received_at": "2026-09-30T16:12:00+08:00",
+      "distance_km": 15,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-82B586174B",
+      "manufacturing_batch_id": "MB-FB4CF7EFD0",
+      "finished_batch_id": "FG-B23B037260",
+      "sku_id": "SKU-R330",
+      "quantity": 3,
+      "unit": "台",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-10-08T11:58:00+08:00",
+      "arrived_at": "2026-10-08T12:33:00+08:00",
+      "received_at": "2026-10-08T12:45:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-0B22F27838",
+      "manufacturing_batch_id": "MB-9A2A70DA39",
+      "finished_batch_id": "FG-DE56263AB2",
+      "sku_id": "SKU-R500",
+      "quantity": 5,
+      "unit": "台",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-10-08T12:40:00+08:00",
+      "arrived_at": "2026-10-08T13:15:00+08:00",
+      "received_at": "2026-10-08T13:27:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-CA235407A1",
+      "manufacturing_batch_id": "MB-0A60BD153B",
+      "finished_batch_id": "FG-AFFDF44E0A",
+      "sku_id": "SKU-W10",
+      "quantity": 4,
+      "unit": "台",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-10-08T12:19:00+08:00",
+      "arrived_at": "2026-10-08T12:54:00+08:00",
+      "received_at": "2026-10-08T13:06:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-07688C520A",
+      "manufacturing_batch_id": "MB-B7F05E3AFF",
+      "finished_batch_id": "FG-C827A0092D",
+      "sku_id": "SKU-W8",
+      "quantity": 3,
+      "unit": "台",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-10-08T11:58:00+08:00",
+      "arrived_at": "2026-10-08T12:33:00+08:00",
+      "received_at": "2026-10-08T12:45:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-A2D55D2810",
+      "manufacturing_batch_id": "MB-0F9C648A28",
+      "finished_batch_id": "FG-160DEF0821",
+      "sku_id": "SKU-A35",
+      "quantity": 2,
+      "unit": "套",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-10-08T11:37:00+08:00",
+      "arrived_at": "2026-10-08T12:12:00+08:00",
+      "received_at": "2026-10-08T12:24:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-ACCC5B470A",
+      "manufacturing_batch_id": "MB-C83A66E3A8",
+      "finished_batch_id": "FG-222C5E6A14",
+      "sku_id": "SKU-A72",
+      "quantity": 2,
+      "unit": "套",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-10-08T11:37:00+08:00",
+      "arrived_at": "2026-10-08T12:12:00+08:00",
+      "received_at": "2026-10-08T12:24:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-48FDAD068F",
+      "manufacturing_batch_id": "MB-195D44339B",
+      "finished_batch_id": "FG-A76D06E572",
+      "sku_id": "SKU-R620",
+      "quantity": 3,
+      "unit": "台",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-10-18T12:03:00+08:00",
+      "arrived_at": "2026-10-18T12:38:00+08:00",
+      "received_at": "2026-10-18T12:50:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-ACBF23AA63",
+      "manufacturing_batch_id": "MB-53D7672172",
+      "finished_batch_id": "FG-BD38AA4255",
+      "sku_id": "SKU-W10T",
+      "quantity": 5,
+      "unit": "台",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-10-18T12:45:00+08:00",
+      "arrived_at": "2026-10-18T13:20:00+08:00",
+      "received_at": "2026-10-18T13:32:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-4B7475D429",
+      "manufacturing_batch_id": "MB-5D607FC31A",
+      "finished_batch_id": "FG-93AD44EB8A",
+      "sku_id": "SKU-A90",
+      "quantity": 4,
+      "unit": "套",
+      "origin_node_id": "NODE-06C58EBF",
+      "destination_node_id": "NODE-038C3604",
+      "giver_id": "ENT-FF29F425",
+      "receiver_id": "ENT-ACC079A8",
+      "departed_at": "2026-10-18T12:24:00+08:00",
+      "arrived_at": "2026-10-18T12:59:00+08:00",
+      "received_at": "2026-10-18T13:11:00+08:00",
+      "distance_km": 8,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-587CCD6DFC",
+      "manufacturing_batch_id": "MB-CF6A225338",
+      "finished_batch_id": "FG-92CA833DED",
+      "sku_id": "SKU-D10H",
+      "quantity": 3,
+      "unit": "台",
+      "origin_node_id": "NODE-CE54C82362",
+      "destination_node_id": "NODE-198463EB8C",
+      "giver_id": "ENT-33E6D80C93",
+      "receiver_id": "ENT-06F51BA2EC",
+      "departed_at": "2026-10-18T12:50:00+08:00",
+      "arrived_at": "2026-10-18T13:38:00+08:00",
+      "received_at": "2026-10-18T13:50:00+08:00",
+      "distance_km": 18,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    },
+    {
+      "handover_id": "HAND-BF1F4D6DF1",
+      "manufacturing_batch_id": "MB-F28BE993EF",
+      "finished_batch_id": "FG-16E1C1DAEF",
+      "sku_id": "SKU-Q16B",
+      "quantity": 2,
+      "unit": "台",
+      "origin_node_id": "NODE-F06D42B740",
+      "destination_node_id": "NODE-46A9E1EE99",
+      "giver_id": "ENT-2747B4D515",
+      "receiver_id": "ENT-69AB9D53BE",
+      "departed_at": "2026-10-18T12:30:00+08:00",
+      "arrived_at": "2026-10-18T13:10:00+08:00",
+      "received_at": "2026-10-18T13:22:00+08:00",
+      "distance_km": 15,
+      "scope": "工厂转仓交接摘要，未展开完整转仓TMS/车辆码；不与销售运次混计"
+    }
+  ],
+  "incoming_cases": [
+    {
+      "case_id": "CASE-68461219AC",
+      "supplier_batch_id": "SB-B23322CB38",
+      "part_id": "PART-0B4370A34F",
+      "sku_id": "SKU-Q6T",
+      "original_qc_id": "QC-BA0AE0C17D",
+      "retest_qc_id": "QC-D615A9457B",
+      "isolated_at": "2026-09-26T08:55:00+08:00",
+      "action_at": "2026-09-26T10:25:00+08:00",
+      "released_at": "2026-09-27T09:25:00+08:00",
+      "action": "对旋转接口去毛刺/清洁，不改变孔径，不新增件；复检起动力1.1N",
+      "quantity": 5,
+      "unit": "个",
+      "closed": true
+    }
+  ],
+  "packing_cases": [
+    {
+      "case_id": "CASE-5D4FBBE4C6",
+      "sku_id": "SKU-R620",
+      "finished_batch_id": "FG-B2562D456B",
+      "old_package_id": "PACK-9322DE61F2",
+      "new_package_id": "PACK-A19D2E757B",
+      "occurred_at": "2026-10-01T08:33:00+08:00",
+      "reason": "原箱组护角受压，装车前换新箱与复核；整机数量未变",
+      "closed": true
+    }
+  ],
+  "appointment_cases": [
+    {
+      "case_id": "CASE-361C5B0AA0",
+      "order_id": "SO-5CB21BDE31",
+      "occurred_at": "2026-10-01T14:10:00+08:00",
+      "old_planned_arrival_at": "2026-10-02T11:00:00+08:00",
+      "new_planned_arrival_at": "2026-10-02T14:00:00+08:00",
+      "reason": "客户新收货窗口改至14:00，出车前重新预约，同车新货采用同一窗口",
+      "customer_id": "ENT-D4E0265B",
+      "closed": true
+    }
+  ]
+}

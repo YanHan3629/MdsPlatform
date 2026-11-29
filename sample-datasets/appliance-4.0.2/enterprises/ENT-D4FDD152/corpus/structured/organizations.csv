@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-D4FDD152,栖月家居模拟有限公司,客户,True,,,,
+节点,ENT-D4FDD152,南京家居收货点,,,NODE-C5E39CBE,客户节点,南京,

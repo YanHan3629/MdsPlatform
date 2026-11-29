@@ -38,7 +38,7 @@ FIELD_TERMS = {
     'batch_id': r'批号|成品批|出库',
     'object_id': r'批号|批次|终检',
     'manufacturing_batch_id': r'生产批|制造批|生产单|追溯|领用',
-    'supplier_batch_id': r'来料批|供货批|物料批|来源|来自|追溯|领用',
+    'supplier_batch_id': r'供应批|来料批|供货批|物料批|来源|来自|追溯|领用',
     'delivery_id': r'交付单|交付记录',
     'delivery_line_id': r'交付单|交付行|分批|每次签收',
     'difference_quantity': r'数量差异|差异数量|差了多少|短收',
@@ -71,12 +71,12 @@ FIELD_TERMS = {
     'service_contract_id': r'服务合同|售后合同',
     'serial_id': r'序列号|序列标识',
     'shipment_id': r'运输|发运|到达|卸货|签收',
-    'arrived_at': r'到达|抵达|运抵',
+    'arrived_at': r'到货|到达|抵达|运抵',
     'unloading_completed_at': r'卸货',
     'signed_at': r'签收|交付',
     'destination_node_id': r'目的地|地点|卸货|签收',
     'event_id': r'哪一条事件|哪条事件|事件编号|事件号',
-    'event_type': r'事件|清点|到达|抵达|卸货|签收|终检|放行|转为|移交',
+    'event_type': r'事件|清点|到货|到达|抵达|卸货|签收|终检|放行|转为|移交',
     'timestamp': r'时间|时刻|多久|用时|间隔|耗时|时长|什么时候|何时|同一天|移交|清点',
     'waybill_line_ids': r'运单行|清点',
     'from_state': r'状态|转为|移交|放行',
@@ -93,7 +93,7 @@ FIELD_TERMS = {
     'inspected_at': r'检验|验货',
     'received_at': r'收货|入库|实收',
     'last_signed_at': r'最后签收|末次签收|截止',
-    'due_at': r'截止|交期|承诺时间|到期',
+    'due_at': r'截止|交期|承诺时间|到期|最晚交付(?:时间|时刻)?|交付期限',
     'gross_weight_kg': r'毛重|载重|配载|箱重|多重|每箱.{0,8}重量',
     'vehicle_capacity_kg': r'载重|配载|重量上限',
     'vehicle_volume_m3': r'容积|体积|配载',
@@ -2301,6 +2301,15 @@ def _read_batch_reconciliation(reader, scope, plans, question, tokens, model_ids
     return evidence
 
 
+def _parallel_record_views(plans):
+    """Bound repeated enterprise projections without choosing an unchecked copy."""
+    if not 2 < len(plans) <= 4 or any(len(plan[2]) != 1 for plan in plans):
+        return False
+    signatures = {canonical({'selector': plan[2], 'fields': sorted(field['name'] for field in plan[3])})
+                  for plan in plans}
+    return len(signatures) == 1
+
+
 def records(client, scope, question, filters, intent, trace, *, prior_questions=()):
     assets = {str(asset['assetId']): asset for asset in filters.get('assets', [])
               if asset.get('scope') == 'corpus' and asset.get('nativeEvidence') and asset['originalFormat'] in FORMATS
@@ -2462,11 +2471,14 @@ def records(client, scope, question, filters, intent, trace, *, prior_questions=
         field_count = max(len(plan[3]) for plan in plans)
         plans = [plan for plan in plans if len(plan[3]) == field_count]
     signoff_summary = False
+    parallel_views = False
     if len(plans) > 2 and not (quality_plans or fulfillment_plans or timeline_plans or road_plans):
-        plans = _order_line_signoff_summary(question, plans)
-        if not plans:
-            return []
-        signoff_summary = True
+        parallel_views = _parallel_record_views(plans)
+        if not parallel_views:
+            plans = _order_line_signoff_summary(question, plans)
+            if not plans:
+                return []
+            signoff_summary = True
     dates = LOCAL_DATE.findall(question) if inherited and timeline else []
     if dates and not timeline_plans:
         plans = [plan for plan in plans if any(field['name'] == 'arrived_at' for field in plan[3])]
@@ -2481,6 +2493,7 @@ def records(client, scope, question, filters, intent, trace, *, prior_questions=
     inspection_signature = None
     fulfillment_keys = None
     observed_deliveries = {}
+    parallel_values = set()
     for asset, table, selectors, requested in plans:
         asset_id = str(asset['assetId'])
         metadata = reader.metadata(asset)
@@ -2521,6 +2534,11 @@ def records(client, scope, question, filters, intent, trace, *, prior_questions=
             scoped_rows = [row for row in scoped_rows if len(dates) == 1 and re.match(
                 date, str(row['values'].get('arrived_at', '')))]
         rows = _match_rows(scoped_rows, selectors)
+        if parallel_views:
+            if len(rows) != 1 or any(rows[0]['values'].get(field) is None for field in columns):
+                raise BusinessRecordClarification('同一业务记录在多份授权台账中未能唯一完整读取，请核对记录范围。')
+            values = canonical({field: rows[0]['values'][field] for field in sorted(columns)})
+            parallel_values.add(values)
         if purchase_line_quantities:
             line_keys = [selector for selector in selectors if selector['field'] == 'purchase_line_id']
             if (len(rows) != len(line_keys) or any(sum(same_key(row['values']['purchase_line_id'], key)
@@ -2806,4 +2824,12 @@ def records(client, scope, question, filters, intent, trace, *, prior_questions=
         raise ValueError('EVIDENCE_DELIVERY_LINK_INCOMPLETE: 授权签收行未与订单台账的完整签收清单对应。')
     if direct_duration and timeline_plans and duration_times is None:
         raise ValueError('EVIDENCE_SHIPMENT_LINK_INCOMPLETE: 未在授权台账中找到追问所指日期的运输单。')
+    if parallel_views:
+        for candidate in evidence:
+            candidate['provenance']['parallelBusinessRecords'] = True
+            context = json.loads(candidate['nativeModelContext'])
+            context['parallelRecordComparison'] = {'sourceCount': len(plans),
+                'rawValuesIdentical': len(parallel_values) == 1,
+                'scope': 'Independent original records; differing values and missing timezones remain unmerged.'}
+            candidate['nativeModelContext'] = json.dumps(context, ensure_ascii=False, separators=(',', ':'))
     return evidence

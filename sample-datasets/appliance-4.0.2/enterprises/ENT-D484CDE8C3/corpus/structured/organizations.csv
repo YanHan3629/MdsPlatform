@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-D484CDE8C3,澄江承运模拟有限公司,承运,True,,,,常州/江阴厨电运输
+节点,ENT-D484CDE8C3,常州承运出车场站,,,NODE-F9FEFD4E25,承运场站,常州,新运次出车检查/交接节点，非GPS定位

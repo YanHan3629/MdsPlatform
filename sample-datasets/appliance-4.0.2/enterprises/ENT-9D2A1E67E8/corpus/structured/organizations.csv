@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-9D2A1E67E8,澄汇渠道模拟有限公司,客户,True,,,,多品类渠道采购
+节点,ENT-9D2A1E67E8,江阴项目收货点_CUST4,,,NODE-481EEAE181,客户节点,江阴,多品类渠道采购

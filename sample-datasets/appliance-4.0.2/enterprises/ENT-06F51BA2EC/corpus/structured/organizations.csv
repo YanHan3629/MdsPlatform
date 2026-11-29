@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-06F51BA2EC,扬宁储运模拟有限公司,仓储,True,,,,干衣小批成品仓
+节点,ENT-06F51BA2EC,扬州成品仓_WH2,,,NODE-198463EB8C,仓库,扬州,干衣小批成品仓

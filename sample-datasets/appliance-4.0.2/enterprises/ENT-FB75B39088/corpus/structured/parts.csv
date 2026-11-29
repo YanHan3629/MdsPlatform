@@ -1,0 +1,5 @@
+part_id,name,part_class,revision,spec,unit,supplier_id,unit_price_cny_tax_included,source_id,technical_applicability
+PART-FCC50AE34A,共用舱室温度传感器,温度探头,A,10kΩ/2针/相同NTC接口，非压缩机互换,个,ENT-FB75B39088,26,FIVE-H03,统一明确接口适配：SKU-R240;SKU-R360;SKU-R460;SKU-R620
+PART-B11E2FE42F,共用回风温度探头,温度探头,A,10kΩ/2针/相同回风测点接口，非内外机互换,个,ENT-FB75B39088,26,FIVE-H03,统一明确接口适配：SKU-A26;SKU-A50;SKU-A51;SKU-A90
+PART-94AE303CF0,共用集水盒浮子开关,水位开关,A,12V/3针满水开关/统一集水报警接口,个,ENT-FB75B39088,26,FIVE-H03,统一明确接口适配：SKU-D8H;SKU-D9H;SKU-D10H;SKU-D12H;SKU-D7C;SKU-D9C
+PART-15C568A2D3,共用底盘防漏浮子,防漏开关,A,12V/2针/统一底盘漏水接口，非喷淋组件互换,个,ENT-FB75B39088,26,FIVE-H03,统一明确接口适配：SKU-Q6T;SKU-Q8T;SKU-Q12F;SKU-Q14F;SKU-Q14B;SKU-Q16B

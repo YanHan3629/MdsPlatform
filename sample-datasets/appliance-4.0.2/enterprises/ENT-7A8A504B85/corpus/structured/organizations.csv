@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-7A8A504B85,岚动风机模拟有限公司,零件供应,True,,,,风机/风叶
+节点,ENT-7A8A504B85,扬州工厂_FAN,,,NODE-E3644AD158,供应工厂,扬州,风机/风叶

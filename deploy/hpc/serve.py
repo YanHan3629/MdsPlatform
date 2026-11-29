@@ -57,10 +57,17 @@ class Deployment:
         self.app = self.home / 'apps/mds-platform'
         self.packages = self.home / 'packages/mds-platform'
         self.data = self.home / 'data/mds-platform'
-        self.snapshot = Path(args.snapshot).resolve(strict=True)
+        self.fresh_install = bool(args.fresh_config)
+        self.snapshot = Path(args.fresh_config or args.snapshot).resolve(strict=True)
         if not (self.snapshot / '.verified').is_file() or not (self.app / 'source/.verified').is_file():
             raise RuntimeError('Run prepare_bundle.py successfully before starting services')
         self.secrets = json.loads((self.snapshot / 'secrets.json').read_text())
+        if self.fresh_install:
+            info = (self.snapshot / 'secrets.json').stat()
+            if info.st_uid != os.getuid() or info.st_mode & 0o077:
+                raise RuntimeError('Fresh deployment secrets must be private')
+            if args.storage_only:
+                raise RuntimeError('Storage restore check is not a fresh-install action')
         self.run = self.data / 'runs' / os.environ['SLURM_JOB_ID']
         self.run.mkdir(parents=True)
         self.children = []
@@ -100,7 +107,8 @@ class Deployment:
                         raise RuntimeError('QA model release identity differs from the capability record')
                 if model_identity.get('quantization') != self.qa_capabilities['quantization']:
                     raise RuntimeError('QA release does not bind the required FP8 quantization')
-                if os.environ.get('SLURM_JOB_PARTITION') != self.qa_gpu['partition']:
+                expected_partition = getattr(args, 'gpu_partition', None) or self.qa_gpu['partition']
+                if os.environ.get('SLURM_JOB_PARTITION') != expected_partition:
                     raise RuntimeError('QA GPU partition does not match the selected profile')
             (self.run / 'runtime-bindings-verified.json').write_text(json.dumps(proof, indent=2))
         required = ('postgres', 'minio', 'mc', 'redis')
@@ -292,7 +300,8 @@ raise SystemExit(int(bool(status) or devices.value != 1))
             raise TimeoutError('PostgreSQL startup')
         if fresh:
             self.execute('createdb', self.sif('postgres', ['createdb', '-h', '127.0.0.1', '-U', 'sirius', 'siriusdb'], pg_env))
-            self.execute('restore-db', self.sif('postgres', ['pg_restore', '--exit-on-error', '--no-owner', '-h', '127.0.0.1', '-U', 'sirius', '-d', 'siriusdb', '/snapshot/postgres.dump'], pg_env, pg_bind))
+            if not self.fresh_install:
+                self.execute('restore-db', self.sif('postgres', ['pg_restore', '--exit-on-error', '--no-owner', '-h', '127.0.0.1', '-U', 'sirius', '-d', 'siriusdb', '/snapshot/postgres.dump'], pg_env, pg_bind))
             (self.data / 'database-restored').write_text(str(self.snapshot))
         elif not (self.data / 'database-restored').exists():
             raise RuntimeError('Partial database restore detected; preserve and diagnose before retrying')
@@ -305,7 +314,7 @@ raise SystemExit(int(bool(status) or devices.value != 1))
         self.execute('minio-init', self.sif('mc', ['sh', '/scripts/init-minio.sh'], minio_env, [(init, '/scripts:ro')]))
         from urllib.parse import quote
         host = 'http://' + quote(self.secrets['MINIO_ACCESS_KEY'], safe='') + ':' + quote(self.secrets['MINIO_SECRET_KEY'], safe='') + '@127.0.0.1:19000'
-        if not (self.data / 'objects-restored').exists():
+        if not self.fresh_install and not (self.data / 'objects-restored').exists():
             self.execute('restore-objects', self.sif('mc', ['mc', 'mirror', '--quiet', '/snapshot/objects/' + self.secrets['MINIO_BUCKET'], 'target/' + self.secrets['MINIO_BUCKET']],
                 {'MC_HOST_target': host}, [(self.snapshot, '/snapshot:ro')]), timeout=1800)
             (self.data / 'objects-restored').write_text(str(self.snapshot))
@@ -369,7 +378,7 @@ raise SystemExit(int(bool(status) or devices.value != 1))
         java_tmp.mkdir(mode=0o700)
         java = [str(self.java), '-Djava.io.tmpdir=' + str(java_tmp)]
         self.start('backend', [*java, '-Djdk.net.hosts.file=' + str(self.hosts), '-jar', str(self.jar)], hostenv)
-        if not (self.data / 'receipts-restored').exists():
+        if not self.fresh_install and not (self.data / 'receipts-restored').exists():
             for item in (self.snapshot / 'receiver-data').iterdir():
                 target = self.data / 'receiver-data' / item.name
                 if target.exists():
@@ -576,8 +585,11 @@ raise SystemExit(int(bool(status) or devices.value != 1))
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('--snapshot', required=True)
+    installation = parser.add_mutually_exclusive_group(required=True)
+    installation.add_argument('--snapshot')
+    installation.add_argument('--fresh-config', help='Private configuration directory for a new empty deployment')
     parser.add_argument('--workspace-root', help='Absolute private directory containing apps, packages and data; defaults to the current user home')
+    parser.add_argument('--gpu-partition', help='Site-specific Slurm partition; does not modify the shared QA capability bytes')
     parser.add_argument('--duration', type=int, default=1800)
     parser.add_argument('--cpu-only', action='store_true')
     parser.add_argument('--gpu-type', choices=('L40', 'A800'), default='L40')

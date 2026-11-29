@@ -1,0 +1,7 @@
+part_id,name,part_class,revision,spec,unit,supplier_id,unit_price_cny_tax_included,source_id,technical_applicability
+PART-732A1F05,门铰链,门铰链,A,上铰链H1：板80x30x4，轴套Ø12/Ø6x18,个,ENT-5264A0E6,35,H03,
+PART-B7AE1420,门铰链,门铰链,A,四门铰链H2：板95x35x5，接口独立,个,ENT-5264A0E6,40,H03,
+PART-6E832CFA,排水叶轮,排水叶轮,A,I1：底盘Ø48x3；轮毂Ø16/Ø6；6叶片,个,ENT-5264A0E6,45,S07,
+PART-4563572E,排水阀,排水阀,A,重力排水阀V1，出口Ø30,个,ENT-5264A0E6,50,H03,
+PART-FC46BD0E,安装支架,安装支架,A,B1：单个内机定位支架80x40x60x4；4孔Ø6,个,ENT-5264A0E6,55,H03,
+PART-F25D1000,安装支架,安装支架,A,B2：柜机地脚固定件100x60x5，不适配B1,个,ENT-5264A0E6,60,H03,

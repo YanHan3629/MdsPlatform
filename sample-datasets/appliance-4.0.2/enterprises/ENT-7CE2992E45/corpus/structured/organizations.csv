@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-7CE2992E45,霁辰生活家电模拟有限公司,制造,True,,,,冷凝干衣机/台式洗碗机
+节点,ENT-7CE2992E45,江阴工厂_MIX,,,NODE-006A1D6985,工厂,江阴,冷凝干衣机/台式洗碗机

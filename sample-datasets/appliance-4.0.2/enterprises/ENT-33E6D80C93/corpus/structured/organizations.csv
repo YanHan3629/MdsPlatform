@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-33E6D80C93,乾序家电模拟有限公司,制造,True,,,,独立热泵干衣机
+节点,ENT-33E6D80C93,扬州工厂_DRY,,,NODE-CE54C82362,工厂,扬州,独立热泵干衣机

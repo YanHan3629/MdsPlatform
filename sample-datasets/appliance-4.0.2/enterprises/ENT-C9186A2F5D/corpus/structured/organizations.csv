@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-C9186A2F5D,衡拓金属模拟有限公司,零件供应,True,,,,铰链/支架/连接件
+节点,ENT-C9186A2F5D,南京工厂_METAL,,,NODE-FB475C0769,供应工厂,南京,铰链/支架/连接件

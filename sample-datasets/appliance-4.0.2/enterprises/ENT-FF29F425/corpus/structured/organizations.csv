@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-FF29F425,澄岚家电制造有限公司,制造,True,,,,
+节点,ENT-FF29F425,江宁装配厂,,,NODE-06C58EBF,工厂,南京,

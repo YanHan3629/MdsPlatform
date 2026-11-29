@@ -1,0 +1,663 @@
+{
+  "sourceVersion": "4.0.2",
+  "synthetic": true,
+  "sourceCatalogSha256": "30cd3cc221cfdb49f1babce16da2e4b9f2138f4253479676f567ff5e03ce0145",
+  "enterprises": [
+    {
+      "enterpriseId": "ENT-06F51BA2EC",
+      "name": "扬宁储运模拟有限公司",
+      "role": "仓储",
+      "businessStages": [
+        "仓储",
+        "包装",
+        "资源/关联"
+      ],
+      "path": "enterprises/ENT-06F51BA2EC",
+      "businessFiles": 6,
+      "formats": {
+        "CSV": 4,
+        "JSON": 1,
+        "XLSX": 1
+      }
+    },
+    {
+      "enterpriseId": "ENT-24B92FF7B5",
+      "name": "泽安安装服务模拟有限公司",
+      "role": "服务",
+      "businessStages": [
+        "合同",
+        "服务",
+        "资源/关联",
+        "运行测量"
+      ],
+      "path": "enterprises/ENT-24B92FF7B5",
+      "businessFiles": 20,
+      "formats": {
+        "PDF": 6,
+        "TXT": 3,
+        "PNG": 3,
+        "CSV": 5,
+        "JSONL": 2,
+        "JSON": 1
+      }
+    },
+    {
+      "enterpriseId": "ENT-2747B4D515",
+      "name": "净岚厨电模拟有限公司",
+      "role": "制造",
+      "businessStages": [
+        "产品资料",
+        "仓储",
+        "制造",
+        "合同",
+        "技术配置",
+        "检验",
+        "组装",
+        "资源/关联",
+        "运输",
+        "追溯",
+        "采购",
+        "销售"
+      ],
+      "path": "enterprises/ENT-2747B4D515",
+      "businessFiles": 44,
+      "formats": {
+        "PDF": 10,
+        "TXT": 1,
+        "PNG": 5,
+        "JPG": 4,
+        "JSON": 3,
+        "CSV": 16,
+        "XLSX": 3,
+        "JSONL": 2
+      }
+    },
+    {
+      "enterpriseId": "ENT-2CC48BE6D4",
+      "name": "沐川制冷模拟有限公司",
+      "role": "零件供应",
+      "businessStages": [
+        "合同",
+        "来料",
+        "资源/关联",
+        "采购",
+        "零件资料"
+      ],
+      "path": "enterprises/ENT-2CC48BE6D4",
+      "businessFiles": 8,
+      "formats": {
+        "CSV": 6,
+        "JSONL": 1,
+        "XLSX": 1
+      }
+    },
+    {
+      "enterpriseId": "ENT-33E6D80C93",
+      "name": "乾序家电模拟有限公司",
+      "role": "制造",
+      "businessStages": [
+        "产品资料",
+        "仓储",
+        "制造",
+        "合同",
+        "技术配置",
+        "检验",
+        "组装",
+        "资源/关联",
+        "运输",
+        "追溯",
+        "采购",
+        "销售"
+      ],
+      "path": "enterprises/ENT-33E6D80C93",
+      "businessFiles": 46,
+      "formats": {
+        "PDF": 12,
+        "TXT": 1,
+        "PNG": 5,
+        "JPG": 4,
+        "JSON": 3,
+        "CSV": 16,
+        "XLSX": 3,
+        "JSONL": 2
+      }
+    },
+    {
+      "enterpriseId": "ENT-37C427FD",
+      "name": "星衡电子模拟有限公司",
+      "role": "电子供应",
+      "businessStages": [
+        "主数据/业务关系",
+        "合同",
+        "来料",
+        "资源/关联",
+        "采购",
+        "零件资料"
+      ],
+      "path": "enterprises/ENT-37C427FD",
+      "businessFiles": 10,
+      "formats": {
+        "PDF": 1,
+        "XLSX": 2,
+        "CSV": 6,
+        "JSONL": 1
+      }
+    },
+    {
+      "enterpriseId": "ENT-3A1A8B90F8",
+      "name": "锐芯电控模拟有限公司",
+      "role": "零件供应",
+      "businessStages": [
+        "合同",
+        "来料",
+        "资源/关联",
+        "采购",
+        "零件资料"
+      ],
+      "path": "enterprises/ENT-3A1A8B90F8",
+      "businessFiles": 10,
+      "formats": {
+        "CSV": 6,
+        "JSONL": 1,
+        "XLSX": 3
+      }
+    },
+    {
+      "enterpriseId": "ENT-45814C3D08",
+      "name": "扬常承运模拟有限公司",
+      "role": "承运",
+      "businessStages": [
+        "资源/关联",
+        "运输"
+      ],
+      "path": "enterprises/ENT-45814C3D08",
+      "businessFiles": 10,
+      "formats": {
+        "PDF": 2,
+        "CSV": 4,
+        "JSONL": 2,
+        "XLSX": 1,
+        "JSON": 1
+      }
+    },
+    {
+      "enterpriseId": "ENT-5264A0E6",
+      "name": "合序机械模拟有限公司",
+      "role": "机械供应",
+      "businessStages": [
+        "主数据/业务关系",
+        "产品/工程资料",
+        "产品BOM",
+        "合同",
+        "来料",
+        "来料检验",
+        "检验",
+        "生产",
+        "资源/关联",
+        "采购",
+        "零件生产",
+        "零件资料",
+        "领料摘要"
+      ],
+      "path": "enterprises/ENT-5264A0E6",
+      "businessFiles": 31,
+      "formats": {
+        "PDF": 2,
+        "TXT": 1,
+        "SVG": 3,
+        "PNG": 5,
+        "STEP": 3,
+        "OBJ": 3,
+        "XLSX": 3,
+        "CSV": 8,
+        "JSONL": 1,
+        "JSON": 2
+      }
+    },
+    {
+      "enterpriseId": "ENT-56F440A45E",
+      "name": "益达密封模拟有限公司",
+      "role": "零件供应",
+      "businessStages": [
+        "合同",
+        "来料",
+        "生产",
+        "资源/关联",
+        "采购",
+        "零件资料"
+      ],
+      "path": "enterprises/ENT-56F440A45E",
+      "businessFiles": 13,
+      "formats": {
+        "TXT": 1,
+        "CSV": 8,
+        "JSONL": 1,
+        "XLSX": 2,
+        "JSON": 1
+      }
+    },
+    {
+      "enterpriseId": "ENT-5A12ACD3A2",
+      "name": "泓泉水路模拟有限公司",
+      "role": "零件供应",
+      "businessStages": [
+        "合同",
+        "来料",
+        "生产",
+        "资源/关联",
+        "采购",
+        "零件资料"
+      ],
+      "path": "enterprises/ENT-5A12ACD3A2",
+      "businessFiles": 15,
+      "formats": {
+        "TXT": 1,
+        "PNG": 1,
+        "CSV": 8,
+        "JSONL": 1,
+        "XLSX": 3,
+        "JSON": 1
+      }
+    },
+    {
+      "enterpriseId": "ENT-69AB9D53BE",
+      "name": "常澄仓储模拟有限公司",
+      "role": "仓储",
+      "businessStages": [
+        "仓储",
+        "包装",
+        "资源/关联"
+      ],
+      "path": "enterprises/ENT-69AB9D53BE",
+      "businessFiles": 6,
+      "formats": {
+        "CSV": 4,
+        "JSON": 1,
+        "XLSX": 1
+      }
+    },
+    {
+      "enterpriseId": "ENT-734C3223",
+      "name": "安序服务模拟有限公司",
+      "role": "服务",
+      "businessStages": [
+        "主数据/业务关系",
+        "合同",
+        "售后",
+        "服务",
+        "资源/关联",
+        "运行测量"
+      ],
+      "path": "enterprises/ENT-734C3223",
+      "businessFiles": 47,
+      "formats": {
+        "PDF": 14,
+        "TXT": 13,
+        "PNG": 4,
+        "JPG": 3,
+        "CSV": 10,
+        "JSONL": 2,
+        "JSON": 1
+      }
+    },
+    {
+      "enterpriseId": "ENT-7A8A504B85",
+      "name": "岚动风机模拟有限公司",
+      "role": "零件供应",
+      "businessStages": [
+        "合同",
+        "来料",
+        "生产",
+        "资源/关联",
+        "采购",
+        "零件资料"
+      ],
+      "path": "enterprises/ENT-7A8A504B85",
+      "businessFiles": 21,
+      "formats": {
+        "PDF": 2,
+        "TXT": 1,
+        "SVG": 1,
+        "PNG": 2,
+        "STEP": 1,
+        "OBJ": 1,
+        "CSV": 8,
+        "JSONL": 1,
+        "XLSX": 3,
+        "JSON": 1
+      }
+    },
+    {
+      "enterpriseId": "ENT-7CE2992E45",
+      "name": "霁辰生活家电模拟有限公司",
+      "role": "制造",
+      "businessStages": [
+        "产品资料",
+        "仓储",
+        "制造",
+        "合同",
+        "技术配置",
+        "检验",
+        "组装",
+        "资源/关联",
+        "运输",
+        "追溯",
+        "采购",
+        "销售"
+      ],
+      "path": "enterprises/ENT-7CE2992E45",
+      "businessFiles": 45,
+      "formats": {
+        "PDF": 12,
+        "TXT": 1,
+        "PNG": 4,
+        "JPG": 4,
+        "JSON": 3,
+        "CSV": 16,
+        "XLSX": 2,
+        "JSONL": 3
+      }
+    },
+    {
+      "enterpriseId": "ENT-9030B5D9C6",
+      "name": "致衡塑胶模拟有限公司",
+      "role": "零件供应",
+      "businessStages": [
+        "合同",
+        "来料",
+        "生产",
+        "资源/关联",
+        "运行测量",
+        "采购",
+        "零件资料"
+      ],
+      "path": "enterprises/ENT-9030B5D9C6",
+      "businessFiles": 36,
+      "formats": {
+        "PDF": 6,
+        "TXT": 1,
+        "SVG": 3,
+        "PNG": 6,
+        "STEP": 3,
+        "OBJ": 3,
+        "CSV": 8,
+        "JSONL": 1,
+        "XLSX": 4,
+        "JSON": 1
+      }
+    },
+    {
+      "enterpriseId": "ENT-93C349C0",
+      "name": "汇泉驱动模拟有限公司",
+      "role": "驱动供应",
+      "businessStages": [
+        "合同",
+        "来料",
+        "资源/关联",
+        "采购",
+        "零件资料"
+      ],
+      "path": "enterprises/ENT-93C349C0",
+      "businessFiles": 9,
+      "formats": {
+        "XLSX": 2,
+        "CSV": 6,
+        "JSONL": 1
+      }
+    },
+    {
+      "enterpriseId": "ENT-9D2A1E67E8",
+      "name": "澄汇渠道模拟有限公司",
+      "role": "客户",
+      "businessStages": [
+        "合同",
+        "服务",
+        "资源/关联",
+        "运行测量",
+        "运输",
+        "销售"
+      ],
+      "path": "enterprises/ENT-9D2A1E67E8",
+      "businessFiles": 8,
+      "formats": {
+        "CSV": 6,
+        "XLSX": 1,
+        "JSON": 1
+      }
+    },
+    {
+      "enterpriseId": "ENT-ACC079A8",
+      "name": "江宁储运模拟有限公司",
+      "role": "仓储",
+      "businessStages": [
+        "仓储",
+        "仓储包装",
+        "包装",
+        "资源/关联"
+      ],
+      "path": "enterprises/ENT-ACC079A8",
+      "businessFiles": 12,
+      "formats": {
+        "PDF": 1,
+        "PNG": 2,
+        "CSV": 4,
+        "JSONL": 1,
+        "JSON": 2,
+        "XLSX": 2
+      }
+    },
+    {
+      "enterpriseId": "ENT-C9186A2F5D",
+      "name": "衡拓金属模拟有限公司",
+      "role": "零件供应",
+      "businessStages": [
+        "合同",
+        "来料",
+        "生产",
+        "资源/关联",
+        "采购",
+        "零件资料"
+      ],
+      "path": "enterprises/ENT-C9186A2F5D",
+      "businessFiles": 62,
+      "formats": {
+        "PDF": 14,
+        "TXT": 1,
+        "SVG": 8,
+        "PNG": 9,
+        "STEP": 8,
+        "OBJ": 8,
+        "CSV": 8,
+        "JSONL": 1,
+        "XLSX": 4,
+        "JSON": 1
+      }
+    },
+    {
+      "enterpriseId": "ENT-CCA5285537",
+      "name": "悦棠商厨模拟有限公司",
+      "role": "客户",
+      "businessStages": [
+        "合同",
+        "服务",
+        "资源/关联",
+        "运行测量",
+        "运输",
+        "销售"
+      ],
+      "path": "enterprises/ENT-CCA5285537",
+      "businessFiles": 8,
+      "formats": {
+        "CSV": 6,
+        "XLSX": 1,
+        "JSON": 1
+      }
+    },
+    {
+      "enterpriseId": "ENT-D484CDE8C3",
+      "name": "澄江承运模拟有限公司",
+      "role": "承运",
+      "businessStages": [
+        "资源/关联",
+        "运输"
+      ],
+      "path": "enterprises/ENT-D484CDE8C3",
+      "businessFiles": 12,
+      "formats": {
+        "PDF": 2,
+        "JPG": 2,
+        "CSV": 4,
+        "JSONL": 2,
+        "XLSX": 1,
+        "JSON": 1
+      }
+    },
+    {
+      "enterpriseId": "ENT-D4E0265B",
+      "name": "青禾公寓模拟有限公司",
+      "role": "客户",
+      "businessStages": [
+        "主数据/业务关系",
+        "交付",
+        "合同",
+        "售后",
+        "服务",
+        "资源/关联",
+        "运行测量",
+        "运输",
+        "销售"
+      ],
+      "path": "enterprises/ENT-D4E0265B",
+      "businessFiles": 11,
+      "formats": {
+        "PDF": 2,
+        "PNG": 1,
+        "XLSX": 1,
+        "CSV": 6,
+        "JSON": 1
+      }
+    },
+    {
+      "enterpriseId": "ENT-D4FDD152",
+      "name": "栖月家居模拟有限公司",
+      "role": "客户",
+      "businessStages": [
+        "主数据/业务关系",
+        "交付",
+        "合同",
+        "服务",
+        "资源/关联",
+        "运行测量",
+        "运输",
+        "销售"
+      ],
+      "path": "enterprises/ENT-D4FDD152",
+      "businessFiles": 10,
+      "formats": {
+        "PDF": 2,
+        "XLSX": 1,
+        "CSV": 6,
+        "JSON": 1
+      }
+    },
+    {
+      "enterpriseId": "ENT-E28DB6875A",
+      "name": "清源热交换模拟有限公司",
+      "role": "零件供应",
+      "businessStages": [
+        "合同",
+        "来料",
+        "资源/关联",
+        "采购",
+        "零件资料"
+      ],
+      "path": "enterprises/ENT-E28DB6875A",
+      "businessFiles": 9,
+      "formats": {
+        "CSV": 6,
+        "JSONL": 1,
+        "XLSX": 2
+      }
+    },
+    {
+      "enterpriseId": "ENT-EAE985EA",
+      "name": "宁镇承运模拟有限公司",
+      "role": "承运",
+      "businessStages": [
+        "资源/关联",
+        "运输"
+      ],
+      "path": "enterprises/ENT-EAE985EA",
+      "businessFiles": 22,
+      "formats": {
+        "PDF": 7,
+        "PNG": 2,
+        "JPG": 3,
+        "CSV": 4,
+        "JSONL": 2,
+        "XLSX": 2,
+        "JSON": 2
+      }
+    },
+    {
+      "enterpriseId": "ENT-FB75B39088",
+      "name": "启越传感模拟有限公司",
+      "role": "零件供应",
+      "businessStages": [
+        "合同",
+        "来料",
+        "资源/关联",
+        "采购",
+        "零件资料"
+      ],
+      "path": "enterprises/ENT-FB75B39088",
+      "businessFiles": 14,
+      "formats": {
+        "PNG": 3,
+        "CSV": 6,
+        "JSONL": 1,
+        "XLSX": 4
+      }
+    },
+    {
+      "enterpriseId": "ENT-FF29F425",
+      "name": "澄岚家电制造有限公司",
+      "role": "制造",
+      "businessStages": [
+        "主数据/业务关系",
+        "交付",
+        "交付签收",
+        "产品",
+        "产品/工程资料",
+        "产品资料",
+        "仓储",
+        "制造",
+        "制造放行摘要",
+        "合同",
+        "技术配置",
+        "整机组装",
+        "来料检验",
+        "检验",
+        "组装",
+        "资源/关联",
+        "运输",
+        "追溯",
+        "采购",
+        "销售",
+        "销售履约",
+        "领料摘要"
+      ],
+      "path": "enterprises/ENT-FF29F425",
+      "businessFiles": 132,
+      "formats": {
+        "PDF": 50,
+        "PNG": 29,
+        "JPG": 18,
+        "JSON": 11,
+        "CSV": 17,
+        "XLSX": 5,
+        "JSONL": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-2747B4D515,净岚厨电模拟有限公司,制造,True,,,,独立/嵌入洗碗机
+节点,ENT-2747B4D515,常州工厂_DW,,,NODE-F06D42B740,工厂,常州,独立/嵌入洗碗机

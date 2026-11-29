@@ -1,0 +1,5 @@
+order_id,order_line_id,contract_id,customer_id,sku_id,ordered_at,quantity,unit,unit_price_cny,amount_cny,currency,tax_basis,due_at,delivery_state,manufacturer_id,channel,price_rule,source_system_category
+SO-A2F5A04979,SL-0F870C897B,CON-C9F4F4C5A3,ENT-D4E0265B,SKU-D7C,2026-09-24T09:13:00+08:00,6,台,2199.0,13194.0,CNY,含税,2026-10-07T17:00:00+08:00,签收数量核销完成,ENT-7CE2992E45,B2B项目/渠道,按本合同订单确认价；多SKU2%/第二批3%价差已包含在单价，不另扣金额,模拟ERP
+SO-3C980F3FB7,SL-B85077A936,CON-77526310CA,ENT-D4FDD152,SKU-D9C,2026-09-25T09:14:00+08:00,8,台,2699.0,21592.0,CNY,含税,2026-10-07T17:00:00+08:00,签收数量核销完成,ENT-7CE2992E45,B2B项目/渠道,按本合同订单确认价；多SKU2%/第二批3%价差已包含在单价，不另扣金额,模拟ERP
+SO-DCA8454211,SL-1C34757968,CON-4DC9E20AA8,ENT-9D2A1E67E8,SKU-Q6T,2026-09-26T09:15:00+08:00,5,台,1799.0,8995.0,CNY,含税,2026-10-07T17:00:00+08:00,签收数量核销完成,ENT-7CE2992E45,B2B项目/渠道,按本合同订单确认价；多SKU2%/第二批3%价差已包含在单价，不另扣金额,模拟ERP
+SO-835D534C91,SL-393F9429AA,CON-C9F4F4C5A3,ENT-D4E0265B,SKU-Q8T,2026-09-23T09:16:00+08:00,6,台,2399.0,14394.0,CNY,含税,2026-10-07T17:00:00+08:00,签收数量核销完成,ENT-7CE2992E45,B2B项目/渠道,按本合同订单确认价；多SKU2%/第二批3%价差已包含在单价，不另扣金额,模拟ERP

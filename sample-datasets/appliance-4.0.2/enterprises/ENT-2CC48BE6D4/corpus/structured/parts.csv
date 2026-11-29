@@ -1,0 +1,9 @@
+part_id,name,part_class,revision,spec,unit,supplier_id,unit_price_cny_tax_included,source_id,technical_applicability
+PART-C9F4AA04BC,冰箱制冷压缩机,制冷压缩机,A,R600a；适配240L，型号专用功率接口,个,ENT-2CC48BE6D4,408,FIVE-H02,仅SKU-R240的标准接口
+PART-A48AC9FB9F,冰箱制冷压缩机,制冷压缩机,A,R600a；适配360L，型号专用功率接口,个,ENT-2CC48BE6D4,396,FIVE-H02,仅SKU-R360的标准接口
+PART-2600D75E43,冰箱制冷压缩机,制冷压缩机,A,R600a；适配460L，型号专用功率接口,个,ENT-2CC48BE6D4,399,FIVE-H02,仅SKU-R460的标准接口
+PART-1D6BD6ACEC,冰箱制冷压缩机,制冷压缩机,A,R600a；适配620L，型号专用功率接口,个,ENT-2CC48BE6D4,390,FIVE-H02,仅SKU-R620的标准接口
+PART-7BD92C8874,空调变频制冷压缩机,空调压缩机,A,R32；2600W能力配套/专用内外机接口,个,ENT-2CC48BE6D4,427,FIVE-H02,仅SKU-A26的标准接口
+PART-8FF27C6FFD,空调变频制冷压缩机,空调压缩机,A,R32；5000W能力配套/专用内外机接口,个,ENT-2CC48BE6D4,415,FIVE-H02,仅SKU-A50的标准接口
+PART-BA7F019984,空调变频制冷压缩机,空调压缩机,A,R32；5100W能力配套/专用内外机接口,个,ENT-2CC48BE6D4,427,FIVE-H02,仅SKU-A51的标准接口
+PART-088E84ABAF,空调变频制冷压缩机,空调压缩机,A,R32；9000W能力配套/专用内外机接口,个,ENT-2CC48BE6D4,421,FIVE-H02,仅SKU-A90的标准接口

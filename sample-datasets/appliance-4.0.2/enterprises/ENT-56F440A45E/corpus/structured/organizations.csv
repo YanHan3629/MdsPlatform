@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-56F440A45E,益达密封模拟有限公司,零件供应,True,,,,门封/密封接口
+节点,ENT-56F440A45E,南京工厂_SEAL,,,NODE-5FD1600CCF,供应工厂,南京,门封/密封接口

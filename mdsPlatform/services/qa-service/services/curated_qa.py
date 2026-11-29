@@ -201,7 +201,7 @@ _ANALYTICAL_RECORD_MARKERS = (
     'purchaseReceiptRole', 'packagingChangeRole', 'firstInspectionRecord', 'relativeInspectionRole', 'serviceContractBuyerRole',
     'replenishmentInspectionRole', 'incomingInspectionResult', 'verifiedServiceRegistration',
     'verifiedDrainTiming', 'verifiedOrderAllocation', 'serviceReplacementEvidence', 'supplyCostReview',
-    'orderLineAmountDeadlineReview',
+    'orderLineAmountDeadlineReview', 'parallelBusinessRecords',
 )
 
 
@@ -609,6 +609,11 @@ def _messages(question, task_type, sources, image_parts, status, *, visual_only=
                    '先回答原记录已明确支持的检验与处置结论；只有抽样依据时，不将样品数量推广为全批。'
                    '分别说明已检验合格、已放行或入可用库、实际投产的记录依据。'
                    '缺少后续实际投产记录不能否定前一步已明确记录的放行可用；已放行可用也不等于已实际投产。')
+    if any(source.provenance.get('parallelBusinessRecords') for source in sources):
+        system += ('\n同一业务键在多份授权台账中独立读取。分别保留原值并引用对应来源，不把重复台账相加。'
+                   '数量或期限不同须明确列出差异，不能静默选一份。'
+                   '某份时间未声明时区时不替其补时区，也不能仅因此断定与带时区记录矛盾；'
+                   '有带时区的明确期限时可按该来源回答，并说明另一份记录的时区缺项。')
     if any(source.provenance.get('firstInspectionRecord') for source in sources):
         system += ("\n只使用首检原表的检验数量、计量单位和合格数量解释当前记录。"
                    "同一检验单的多行可能是不同检验项目，不自行累加，也不将检验数量推为整批产量或放行数量。")
@@ -1288,6 +1293,16 @@ def _natural_calculation(question, filters):
         return result
     tables=[t for t in filters.get("tables",[]) if t["scope"]=="corpus" and re.search(
         r'(?<![A-Za-z0-9_.-])'+re.escape(t['logicalPath'].rsplit('/',1)[-1])+r'(?![A-Za-z0-9_.-])',question,re.I)]
+    if not tables:
+        from services.record_evidence_plan import literal
+        anchors = [value for entity in filters.get('entities', [])
+                   for value in (entity.get('entity_id'), entity.get('name')) if isinstance(value, str)]
+        anchors.extend(field['name'] for table in filters.get('tables', []) for field in table.get('fields', []))
+        named_source = re.search(r'[^\s，。；？]+\.(?:csv|xlsx?|jsonl?|txt|pdf)\b', question, re.I)
+        if not named_source and not any(literal(question, value, ignore_case=True) for value in anchors):
+            # An aggregate word is not evidence that an unrelated subject is in
+            # this snapshot. Let normal relevance admission establish that first.
+            return None
     if len(tables)!=1:
         raise ValueError("NEEDS_CLARIFICATION: 请说明要统计的业务表或工作表，以及字段和对象；例如在问题中写出文件名及实际字段名称。")
     table=tables[0];fields=[f for f in table["fields"] if f["name"] in question and op in f.get("aggregations",[])]

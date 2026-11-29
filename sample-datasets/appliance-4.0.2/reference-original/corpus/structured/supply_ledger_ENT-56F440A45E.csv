@@ -1,0 +1,3 @@
+﻿supplier_batch_id,part_id,purchase_id,purchase_line_id,contract_id,supplier_id,buyer_manufacturer_id,quantity,unit,unit_price_cny,line_amount_cny,completed_at,shipped_at,destination_node_id,work_order_id,manufacturing_scope
+SB-723C2620E2,PART-731629F7A9,PO-33763AE2AB,PL-E2C5056CFF,CON-AC4FE41A77,ENT-56F440A45E,ENT-FF29F425,7,个,58.0,406.0,2026-09-25T09:50:00+08:00,2026-09-26T07:20:00+08:00,NODE-06C58EBF,SWO-59C5AA8C87,选定关键件加工已展开
+SB-D2061CB929,PART-B2D966F402,PO-8762170BE7,PL-9601771CA2,CON-AC4FE41A77,ENT-56F440A45E,ENT-33E6D80C93,5,个,92.0,460.0,2026-09-25T09:48:00+08:00,2026-09-26T07:20:00+08:00,NODE-CE54C82362,SWO-1B4504CAA7,选定关键件加工已展开

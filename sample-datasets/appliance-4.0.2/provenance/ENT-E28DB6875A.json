@@ -1,0 +1,567 @@
+{
+  "enterpriseId": "ENT-E28DB6875A",
+  "ruleVersion": "enterprise-responsibility-v4",
+  "files": [
+    {
+      "path": "corpus/structured/contracts.csv",
+      "sha256": "35fc44abdc6c817347fcf40b97bc9c9e9cd44de0db7f5608cade525f7353b90c",
+      "kind": "ROW_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/contracts.csv",
+      "sourceFileId": "5d12325e-1c0e-53fa-a8a6-f932a29916f6",
+      "sourceSha256": "78db7a8a7dd773702478996cd2e0756518006376ab5186601baa6b9bac87480b",
+      "locations": [
+        {
+          "recordId": "CON-5B7FDCA24A",
+          "source": {
+            "row": 30
+          },
+          "view": {
+            "row": 2
+          },
+          "locator": "row 2"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/events.jsonl",
+      "sha256": "c35fda47f81ef5885504cc8b876b363382f0d7a00128e8004916a34e77c7955b",
+      "kind": "JSONL_RECORD_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/events.jsonl",
+      "sourceFileId": "7672f552-171b-50e1-bb14-ae5a6e40fcd4",
+      "sourceSha256": "74e16a59d2592decd44a081d628153ac3bb9cf58d2c50b5dafc585e9c63feed8",
+      "locations": [
+        {
+          "recordId": "EV-9AE221EEF2",
+          "source": {
+            "line": 215
+          },
+          "view": {
+            "line": 1
+          },
+          "locator": "line 1"
+        },
+        {
+          "recordId": "EV-98277DBFDA",
+          "source": {
+            "line": 216
+          },
+          "view": {
+            "line": 2
+          },
+          "locator": "line 2"
+        },
+        {
+          "recordId": "EV-7D1F759416",
+          "source": {
+            "line": 217
+          },
+          "view": {
+            "line": 3
+          },
+          "locator": "line 3"
+        },
+        {
+          "recordId": "EV-BD748F2850",
+          "source": {
+            "line": 218
+          },
+          "view": {
+            "line": 4
+          },
+          "locator": "line 4"
+        },
+        {
+          "recordId": "EV-AB26C83CBB",
+          "source": {
+            "line": 219
+          },
+          "view": {
+            "line": 5
+          },
+          "locator": "line 5"
+        },
+        {
+          "recordId": "EV-DCDE43BF1F",
+          "source": {
+            "line": 220
+          },
+          "view": {
+            "line": 6
+          },
+          "locator": "line 6"
+        },
+        {
+          "recordId": "EV-560713FC22",
+          "source": {
+            "line": 221
+          },
+          "view": {
+            "line": 7
+          },
+          "locator": "line 7"
+        },
+        {
+          "recordId": "EV-18CC1D07F0",
+          "source": {
+            "line": 222
+          },
+          "view": {
+            "line": 8
+          },
+          "locator": "line 8"
+        },
+        {
+          "recordId": "EV-D7E5741DC8",
+          "source": {
+            "line": 231
+          },
+          "view": {
+            "line": 9
+          },
+          "locator": "line 9"
+        },
+        {
+          "recordId": "EV-76888E6CE7",
+          "source": {
+            "line": 232
+          },
+          "view": {
+            "line": 10
+          },
+          "locator": "line 10"
+        },
+        {
+          "recordId": "EV-6D1DEAD898",
+          "source": {
+            "line": 233
+          },
+          "view": {
+            "line": 11
+          },
+          "locator": "line 11"
+        },
+        {
+          "recordId": "EV-4F777F369B",
+          "source": {
+            "line": 234
+          },
+          "view": {
+            "line": 12
+          },
+          "locator": "line 12"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/organizations.csv",
+      "sha256": "0b740fe053f9b0cb300ec5f8d64b5090994a620797344609b0058a44cbc179f6",
+      "kind": "ROW_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/organizations.csv",
+      "sourceFileId": "8fda23a6-2114-5480-9f4d-5bb8946cbd46",
+      "sourceSha256": "d311713c9741debebfa050bf936dbd163f54dda8bf9d80a5879ab83bb18cfd7c",
+      "locations": [
+        {
+          "recordId": "ENT-E28DB6875A",
+          "source": {
+            "row": 27
+          },
+          "view": {
+            "row": 2
+          },
+          "locator": "row 2"
+        },
+        {
+          "recordId": "NODE-84583EB901",
+          "source": {
+            "row": 28
+          },
+          "view": {
+            "row": 3
+          },
+          "locator": "row 3"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/parts.csv",
+      "sha256": "5137c70567d0736a8c3343488a887c38de5f0f248cf3ffe0db89b81d8a7d9c08",
+      "kind": "ROW_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/parts.csv",
+      "sourceFileId": "e2e9bbf8-a570-5a2f-846d-3a2c9d308611",
+      "sourceSha256": "99dac69b076c888fa89615e382c67790854f0bb156d26ef0924581de2f55efc6",
+      "locations": [
+        {
+          "recordId": "PART-372491D951",
+          "source": {
+            "row": 57
+          },
+          "view": {
+            "row": 2
+          },
+          "locator": "row 2"
+        },
+        {
+          "recordId": "PART-FCBCBC3925",
+          "source": {
+            "row": 60
+          },
+          "view": {
+            "row": 3
+          },
+          "locator": "row 3"
+        },
+        {
+          "recordId": "PART-B69119F47D",
+          "source": {
+            "row": 63
+          },
+          "view": {
+            "row": 4
+          },
+          "locator": "row 4"
+        },
+        {
+          "recordId": "PART-27A82D7955",
+          "source": {
+            "row": 66
+          },
+          "view": {
+            "row": 5
+          },
+          "locator": "row 5"
+        },
+        {
+          "recordId": "PART-416D45B41D",
+          "source": {
+            "row": 69
+          },
+          "view": {
+            "row": 6
+          },
+          "locator": "row 6"
+        },
+        {
+          "recordId": "PART-DC436497F0",
+          "source": {
+            "row": 72
+          },
+          "view": {
+            "row": 7
+          },
+          "locator": "row 7"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/procurement_production_DRY.xlsx",
+      "sha256": "a5669f39e086830dc464080905858745c919f4293b4f06d99bbeee328adf00d4",
+      "kind": "XLSX_VISIBLE_TYPED_CELL_REBUILD",
+      "formulaProjectionRule": "AUTHORIZED_RANGE_AGGREGATES_V1",
+      "sourcePath": "corpus/structured/procurement_production_DRY.xlsx",
+      "sourceFileId": "e52af181-0750-5ea6-973a-809ab6ab0133",
+      "sourceSha256": "bbf7e9460202bc18302b52b1b226b07caf37b220b81b49c67ae654e568c4852c",
+      "locations": [
+        {
+          "recordId": "PL-9DA606E4FE",
+          "source": {
+            "sheet": "采购订单",
+            "row": 8
+          },
+          "view": {
+            "sheet": "采购订单",
+            "row": 2
+          },
+          "locator": "采购订单!A2"
+        },
+        {
+          "recordId": "PL-6A45AF4203",
+          "source": {
+            "sheet": "采购订单",
+            "row": 9
+          },
+          "view": {
+            "sheet": "采购订单",
+            "row": 3
+          },
+          "locator": "采购订单!A3"
+        },
+        {
+          "recordId": "PL-BBF4524CDA",
+          "source": {
+            "sheet": "采购订单",
+            "row": 10
+          },
+          "view": {
+            "sheet": "采购订单",
+            "row": 4
+          },
+          "locator": "采购订单!A4"
+        },
+        {
+          "recordId": "PL-F302E7528F",
+          "source": {
+            "sheet": "采购订单",
+            "row": 11
+          },
+          "view": {
+            "sheet": "采购订单",
+            "row": 5
+          },
+          "locator": "采购订单!A5"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/procurement_production_MIX.xlsx",
+      "sha256": "ada5f2004ab7dfc9e32c1f77dadd982ecc8e8d46ce48fcbc5d601cc80e387bd9",
+      "kind": "XLSX_VISIBLE_TYPED_CELL_REBUILD",
+      "formulaProjectionRule": "AUTHORIZED_RANGE_AGGREGATES_V1",
+      "sourcePath": "corpus/structured/procurement_production_MIX.xlsx",
+      "sourceFileId": "4cbd27a2-8fd3-5bb0-ba75-d85c6a3d6b70",
+      "sourceSha256": "ff75ed575eca71e33d8a0149459eaa5c1bccb385341d77c86eaa1d01d2e43a04",
+      "locations": [
+        {
+          "recordId": "PL-4397F08A19",
+          "source": {
+            "sheet": "采购订单",
+            "row": 16
+          },
+          "view": {
+            "sheet": "采购订单",
+            "row": 2
+          },
+          "locator": "采购订单!A2"
+        },
+        {
+          "recordId": "PL-09BDD50CEE",
+          "source": {
+            "sheet": "采购订单",
+            "row": 17
+          },
+          "view": {
+            "sheet": "采购订单",
+            "row": 3
+          },
+          "locator": "采购订单!A3"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/supplier_batches.csv",
+      "sha256": "90c7a757000aa12c43328381916e3b517e0318f536a08f831a78ccf8a3dfe654",
+      "kind": "ROW_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/supplier_batches.csv",
+      "sourceFileId": "c9ce8203-3199-5b08-a81d-3db3ad657fd1",
+      "sourceSha256": "04ed600644a55eb63e6fdaa5c647ef3a32f655f5732487ea9f138731ae03f723",
+      "locations": [
+        {
+          "recordId": "SB-23AC93A07E",
+          "source": {
+            "row": 72
+          },
+          "view": {
+            "row": 2
+          },
+          "locator": "row 2"
+        },
+        {
+          "recordId": "SB-583405FFF2",
+          "source": {
+            "row": 73
+          },
+          "view": {
+            "row": 3
+          },
+          "locator": "row 3"
+        },
+        {
+          "recordId": "SB-F3E3C2EEF2",
+          "source": {
+            "row": 74
+          },
+          "view": {
+            "row": 4
+          },
+          "locator": "row 4"
+        },
+        {
+          "recordId": "SB-452F915CB8",
+          "source": {
+            "row": 75
+          },
+          "view": {
+            "row": 5
+          },
+          "locator": "row 5"
+        },
+        {
+          "recordId": "SB-88E002BC5B",
+          "source": {
+            "row": 80
+          },
+          "view": {
+            "row": 6
+          },
+          "locator": "row 6"
+        },
+        {
+          "recordId": "SB-0D19599D61",
+          "source": {
+            "row": 81
+          },
+          "view": {
+            "row": 7
+          },
+          "locator": "row 7"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/supply_ledger_ENT-E28DB6875A.csv",
+      "sha256": "1e6d243256b37d27797cfcbfc2fc0ce730e332b8164deabe79df9567edf34684",
+      "kind": "ROW_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/supply_ledger_ENT-E28DB6875A.csv",
+      "sourceFileId": "67bf9d72-6098-5ed5-ad61-360abd1cd944",
+      "sourceSha256": "a21dddae87a922bec67b2651fc672b916a31854a0ae2443fe448d95f39964fb1",
+      "locations": [
+        {
+          "recordId": "SB-23AC93A07E",
+          "source": {
+            "row": 2
+          },
+          "view": {
+            "row": 2
+          },
+          "locator": "row 2"
+        },
+        {
+          "recordId": "SB-583405FFF2",
+          "source": {
+            "row": 3
+          },
+          "view": {
+            "row": 3
+          },
+          "locator": "row 3"
+        },
+        {
+          "recordId": "SB-F3E3C2EEF2",
+          "source": {
+            "row": 4
+          },
+          "view": {
+            "row": 4
+          },
+          "locator": "row 4"
+        },
+        {
+          "recordId": "SB-452F915CB8",
+          "source": {
+            "row": 5
+          },
+          "view": {
+            "row": 5
+          },
+          "locator": "row 5"
+        },
+        {
+          "recordId": "SB-88E002BC5B",
+          "source": {
+            "row": 6
+          },
+          "view": {
+            "row": 6
+          },
+          "locator": "row 6"
+        },
+        {
+          "recordId": "SB-0D19599D61",
+          "source": {
+            "row": 7
+          },
+          "view": {
+            "row": 7
+          },
+          "locator": "row 7"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/party_purchases.csv",
+      "sha256": "1525bec104d647000a4dbea179bbc852d0f208f97a1b46b71ffbfd1299e36a98",
+      "kind": "EXPLICIT_PARTY_COLUMN_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/purchases.csv",
+      "sourceFileId": "3a4eb7a2-04ba-5317-abbe-61e659e426f6",
+      "sourceSha256": "82672a182b203ffdfd7e252126abed4b99561990af107ea261fa2cde4ab9d6c2",
+      "locations": [
+        {
+          "recordId": "PL-9DA606E4FE",
+          "source": {
+            "row": 70
+          },
+          "view": {
+            "row": 2
+          },
+          "locator": "row 2"
+        },
+        {
+          "recordId": "PL-6A45AF4203",
+          "source": {
+            "row": 71
+          },
+          "view": {
+            "row": 3
+          },
+          "locator": "row 3"
+        },
+        {
+          "recordId": "PL-BBF4524CDA",
+          "source": {
+            "row": 72
+          },
+          "view": {
+            "row": 4
+          },
+          "locator": "row 4"
+        },
+        {
+          "recordId": "PL-F302E7528F",
+          "source": {
+            "row": 73
+          },
+          "view": {
+            "row": 5
+          },
+          "locator": "row 5"
+        },
+        {
+          "recordId": "PL-4397F08A19",
+          "source": {
+            "row": 78
+          },
+          "view": {
+            "row": 6
+          },
+          "locator": "row 6"
+        },
+        {
+          "recordId": "PL-09BDD50CEE",
+          "source": {
+            "row": 79
+          },
+          "view": {
+            "row": 7
+          },
+          "locator": "row 7"
+        }
+      ]
+    }
+  ]
+}

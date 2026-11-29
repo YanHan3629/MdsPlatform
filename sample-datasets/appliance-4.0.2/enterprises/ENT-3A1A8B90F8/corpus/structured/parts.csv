@@ -1,0 +1,15 @@
+part_id,name,part_class,revision,spec,unit,supplier_id,unit_price_cny_tax_included,source_id,technical_applicability
+PART-E013542F94,冷藏风路控制组件,控制板,A,CL-R240专用温控/除霜接口,个,ENT-3A1A8B90F8,123,FIVE-H02,仅SKU-R240的标准接口
+PART-896A78E340,冷藏风路控制组件,控制板,A,CL-R360专用温控/除霜接口,个,ENT-3A1A8B90F8,111,FIVE-H02,仅SKU-R360的标准接口
+PART-E6ED28F875,冷藏风路控制组件,控制板,A,CL-R460专用温控/除霜接口,个,ENT-3A1A8B90F8,114,FIVE-H02,仅SKU-R460的标准接口
+PART-88B1A9B778,冷藏风路控制组件,控制板,A,CL-R620专用温控/除霜接口,个,ENT-3A1A8B90F8,105,FIVE-H02,仅SKU-R620的标准接口
+PART-793844EF5C,空调风路控制板,控制板,A,CL-A26专用出风/温控,个,ENT-3A1A8B90F8,142,FIVE-H02,仅SKU-A26的标准接口
+PART-0D761B4585,空调风路控制板,控制板,A,CL-A50专用出风/温控,个,ENT-3A1A8B90F8,130,FIVE-H02,仅SKU-A50的标准接口
+PART-B83A916515,空调风路控制板,控制板,A,CL-A51专用出风/温控,个,ENT-3A1A8B90F8,142,FIVE-H02,仅SKU-A51的标准接口
+PART-1268805E56,空调风路控制板,控制板,A,CL-A90专用出风/温控,个,ENT-3A1A8B90F8,136,FIVE-H02,仅SKU-A90的标准接口
+PART-97F6586CFC,洗碗加热控制模块,控制板,A,循环水管式电热；1200W量级,个,ENT-3A1A8B90F8,132,FIVE-H02,仅SKU-Q6T的标准接口
+PART-C8C025CDB5,洗碗加热控制模块,控制板,A,加热泵循环；1450W量级,个,ENT-3A1A8B90F8,120,FIVE-H02,仅SKU-Q8T的标准接口
+PART-F48C084D72,洗碗加热控制模块,控制板,A,管式电热循环；1800W量级,个,ENT-3A1A8B90F8,132,FIVE-H02,仅SKU-Q12F的标准接口
+PART-5630EDDDC1,洗碗加热控制模块,控制板,A,加热泵循环；1850W量级,个,ENT-3A1A8B90F8,129,FIVE-H02,仅SKU-Q14F的标准接口
+PART-C15A7629EE,洗碗加热控制模块,控制板,A,加热泵循环；1800W量级,个,ENT-3A1A8B90F8,129,FIVE-H02,仅SKU-Q14B的标准接口
+PART-6F9D5B8B1C,洗碗加热控制模块,控制板,A,分区加热泵循环；2000W量级,个,ENT-3A1A8B90F8,129,FIVE-H02,仅SKU-Q16B的标准接口

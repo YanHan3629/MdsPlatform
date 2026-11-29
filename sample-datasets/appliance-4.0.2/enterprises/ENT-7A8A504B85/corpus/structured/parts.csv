@@ -1,0 +1,8 @@
+part_id,name,part_class,revision,spec,unit,supplier_id,unit_price_cny_tax_included,source_id,technical_applicability
+PART-D71A2EEA9A,外机三叶风机叶轮,风机,A,三宽叶，直径450/轮毂60/轴孔12；演示简化非气动认证,个,ENT-7A8A504B85,83,FIVE-H02,仅SKU-A90的标准接口
+PART-638E0ABCCF,干衣循环风机,风机,A,8kg专用风路/滤网压力接口,个,ENT-7A8A504B85,145,FIVE-H02,仅SKU-D8H的标准接口
+PART-A224FB8033,干衣循环风机,风机,A,9kg专用风路/滤网压力接口,个,ENT-7A8A504B85,145,FIVE-H02,仅SKU-D9H的标准接口
+PART-E52B5577E4,干衣循环风机,风机,A,10kg专用风路/滤网压力接口,个,ENT-7A8A504B85,160,FIVE-H02,仅SKU-D10H的标准接口
+PART-84E5CC050E,干衣循环风机,风机,A,12kg专用风路/滤网压力接口,个,ENT-7A8A504B85,163,FIVE-H02,仅SKU-D12H的标准接口
+PART-F500BC5356,干衣循环风机,风机,A,7kg专用风路/滤网压力接口,个,ENT-7A8A504B85,145,FIVE-H02,仅SKU-D7C的标准接口
+PART-CF06FE6644,干衣循环风机,风机,A,9kg专用风路/滤网压力接口,个,ENT-7A8A504B85,160,FIVE-H02,仅SKU-D9C的标准接口

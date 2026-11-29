@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-24B92FF7B5,泽安安装服务模拟有限公司,服务,True,,,,安装/回访/检修
+节点,ENT-24B92FF7B5,常州服务网点_SVC2,,,NODE-C0787A9EEE,服务节点,常州,安装/回访/检修

@@ -1,0 +1,1 @@
+{"version":"enterprise-responsibility-v4","simulation":true,"scope_enterprise_id":"ENT-06F51BA2EC","timezone":"Asia/Shanghai","slots":[{"slot_id":"LOC-F40E2DE739","node_id":"NODE-198463EB8C","name":"成品货位","inventory_state":"可用","owner_id":"ENT-06F51BA2EC"},{"slot_id":"LOC-6888EDF58A","node_id":"NODE-198463EB8C","name":"发运暂存","inventory_state":"已拣待发","owner_id":"ENT-06F51BA2EC"}]}

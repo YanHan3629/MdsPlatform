@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-5264A0E6,合序机械模拟有限公司,机械供应,True,,,,
+节点,ENT-5264A0E6,南京机械工厂,,,NODE-AD64777A,供应工厂,南京,

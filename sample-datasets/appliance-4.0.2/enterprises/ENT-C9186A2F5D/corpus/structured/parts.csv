@@ -1,0 +1,14 @@
+part_id,name,part_class,revision,spec,unit,supplier_id,unit_price_cny_tax_included,source_id,technical_applicability
+PART-1653221B46,双门可换向上铰链,门铰链,A,板68x32x4；3孔/双耳轴套，专用H240,个,ENT-C9186A2F5D,70,FIVE-H02,仅SKU-R240的标准接口
+PART-6110A1FFD8,对开搁架连接支承,安装支架,A,带止挡的双螺钉支承，接口25mm,个,ENT-C9186A2F5D,61,FIVE-H02,仅SKU-R460的标准接口
+PART-C834B49542,十字门中梁铰链支座,门铰链,A,带长槽L支座，70x45x55，轴孔8,个,ENT-C9186A2F5D,52,FIVE-H02,仅SKU-R620的标准接口
+PART-2263E215EC,水平驱动减振支承,减振支承,A,U型支承/双安装孔，90x45x40,个,ENT-C9186A2F5D,57,FIVE-H02,仅SKU-W9F的标准接口
+PART-8B28CEC323,竖桶减速器支承座,安装支架,A,加强十字支承，固定孔距75mm,个,ENT-C9186A2F5D,66,FIVE-H02,仅SKU-W12T的标准接口
+PART-E955D3FFC6,壁挂长挂板,安装支架,A,长板200x50，4槽/卡钩，仅紧凑内机,个,ENT-C9186A2F5D,89,FIVE-H02,仅SKU-A26的标准接口
+PART-513B5A78C8,柜机窄底座固定件,安装支架,A,矩形带定位筋80x45x5，非B1,个,ENT-C9186A2F5D,89,FIVE-H02,仅SKU-A51的标准接口
+PART-65D4883A9C,干衣集水盒导轨,集水导轨,A,150x35x25，双长槽/止挡,个,ENT-C9186A2F5D,107,FIVE-H02,仅SKU-D10H的标准接口
+PART-12051784BC,冷凝干衣圆风道法兰,风道连接,A,外框84x70/圆管Ø44/4孔5,个,ENT-C9186A2F5D,92,FIVE-H02,仅SKU-D7C的标准接口
+PART-B589A2CC4B,冷凝集水泵固定座,安装支架,A,折面座70x50x32，2排水孔,个,ENT-C9186A2F5D,107,FIVE-H02,仅SKU-D9C的标准接口
+PART-05DADFB1C1,台式下翻门锁支承,门锁支承,A,带导向的短支承60x20x15,个,ENT-C9186A2F5D,67,FIVE-H02,仅SKU-Q8T的标准接口
+PART-9C8787858E,洗碗碗篮导轨鞍座,碗篮连接,A,U槽80x30x26，双孔6/挡边,个,ENT-C9186A2F5D,76,FIVE-H02,仅SKU-Q14F的标准接口
+PART-C7C47199B7,嵌入门体叉形铰链连杆,门铰链,A,Y形叉，双销孔8/调节长槽,个,ENT-C9186A2F5D,76,FIVE-H02,仅SKU-Q16B的标准接口

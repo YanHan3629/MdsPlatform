@@ -1,0 +1,11 @@
+part_id,name,part_class,revision,spec,unit,supplier_id,unit_price_cny_tax_included,source_id,technical_applicability
+PART-E6FAE415,制冷控制板,制冷控制板,A,CL-R330专用220V控制接口,个,ENT-37C427FD,80,H03,
+PART-181525A0,制冷控制板,制冷控制板,A,CL-R500专用220V控制接口,个,ENT-37C427FD,85,H03,
+PART-AAD970BF,洗涤控制板,洗涤控制板,A,CL-W10专用220V控制接口,个,ENT-37C427FD,90,H03,
+PART-9340E86A,洗涤控制板,洗涤控制板,A,CL-W8专用220V控制接口,个,ENT-37C427FD,95,H03,
+PART-058BF80E,内机控制板,内机控制板,A,CL-A35专用220V控制接口,个,ENT-37C427FD,100,H03,
+PART-0F9D73C0,内机控制板,内机控制板,A,CL-A72专用220V控制接口,个,ENT-37C427FD,105,H03,
+PART-1B1F0F99B4,洗涤主控板,控制板,A,CL-W9F专用程序/门盖联锁,个,ENT-37C427FD,110,FIVE-H02,仅SKU-W9F的标准接口
+PART-C398F16719,洗涤主控板,控制板,A,CL-W12F专用程序/门盖联锁,个,ENT-37C427FD,125,FIVE-H02,仅SKU-W12F的标准接口
+PART-09C321EDB4,洗涤主控板,控制板,A,CL-W10T专用程序/门盖联锁,个,ENT-37C427FD,125,FIVE-H02,仅SKU-W10T的标准接口
+PART-7455FB3D25,洗涤主控板,控制板,A,CL-W12T专用程序/门盖联锁,个,ENT-37C427FD,119,FIVE-H02,仅SKU-W12T的标准接口

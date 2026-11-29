@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-93C349C0,汇泉驱动模拟有限公司,驱动供应,True,,,,
+节点,ENT-93C349C0,镇江驱动工厂,,,NODE-482A478B,供应工厂,镇江,

@@ -1,0 +1,417 @@
+[
+  {
+    "path": "corpus/documents/CON-0621CB18C0_contract.pdf",
+    "sha256": "1160ce75d4d770df5c12e008c71f70a43e73616ce0544ca2cf1a5feb7536a325",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/CON-2BA8BBCE0F_contract.pdf",
+    "sha256": "462310a138fc5fd03ed719e1eb3ed964d0f57b7a6a2f8e5ed22167abe77de43e",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/CON-3F21EF9748_contract.pdf",
+    "sha256": "4c42be033eb925927383e4dbeb0fc79e3903d10afbdd9cca9f9bad03064c43f8",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/CON-5B7FDCA24A_contract.pdf",
+    "sha256": "9ba9e3b9396729059b1026f27c9bf84dfd3820d03d913fa0fc8db7b18b69a9cb",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/CON-772FD5FA10_contract.pdf",
+    "sha256": "52d9e146c87da34725292c47b8fb838249220ee6c5308988d5c324c55dbaf1b6",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/CON-AC4FE41A77_contract.pdf",
+    "sha256": "39a2fccd3aa755f70bcf4407c36f63942e318e5f8b3dd92ef678bdba89122d46",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/CON-E24FD99DD4_contract.pdf",
+    "sha256": "820eface63843094b8af2cca673b9c6edd280d7908e59fa69d17fede883808a0",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/CON-F997475A25_contract.pdf",
+    "sha256": "240c1d8c09309561ab30ddbb53211361be451983a9473b7d72928b8e053e6afc",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DEL-0D944A82.pdf",
+    "sha256": "982c9e779567107e9acea1b59f1ac276b083a7d9e946ea1551843423f7a4ddb5",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DEL-90A41FE6.pdf",
+    "sha256": "3aa91923535ac392f5c073a007d545770698ee686e64adcc31401221917ccd6a",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-37CA24F9E0_receipt.pdf",
+    "sha256": "337e87e7791adce16954bf8a5b91a75cbffee0ab4bca3d19efb271adb158eef3",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-37CA24F9E0_warehouse_pack.pdf",
+    "sha256": "5016b17e105dabad205fbd8145caaf16aa7dd32702d23993e0a2d5ae72782ed1",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-8A03E572E1_AC_matched_pack.pdf",
+    "sha256": "7334153c20428dab1e54dec804f867f77f7e4a6f27fdd009b07e0eeb35b0ef49",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-8F106662ED_AC_matched_pack.pdf",
+    "sha256": "4deb93022024cc5a0192628a0053e98929a8a0acf1f62bc3e1a6b5ef6a4bbeec",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-8F106662ED_receipt.pdf",
+    "sha256": "d1ba7a30afcfbbb116805d50ffcb09c1246fc316832295afc089c48d2848278d",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-8F106662ED_warehouse_pack.pdf",
+    "sha256": "95b16ea9514fafd634f51c0ff6811da513df035b7d7c2f2a9b97b98e17dd6fce",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-956C93A04B_receipt.pdf",
+    "sha256": "cc76fce9f8fc3c3f674ebbdb7eb1b5d3950d9137089a21b0dc223f6baa1b0a15",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-956C93A04B_warehouse_pack.pdf",
+    "sha256": "753998a1dc43351ba9496f15d0c82153e51977ae8408ffb4f597186ad437a8c8",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-B5C08F1F04_receipt.pdf",
+    "sha256": "e855a00c2db26c8952113156bef815ed5ef66ac8e71acfd47b10c2471ffcd5c5",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-B5C08F1F04_warehouse_pack.pdf",
+    "sha256": "9ee5dfcb01e8c71c033552f4ca8feecc020776a25995cb612031fc4bdd211ba5",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-B91A98CC68_AC_matched_pack.pdf",
+    "sha256": "f427d3843ffef43867b267234d5b12638968a28f1b64074caca3e4bf61ec6e17",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-C0FC4AEA0E_AC_matched_pack.pdf",
+    "sha256": "45b59f5560db2b38074a03392abf243bc4158c81e5890d1bf94db03dba286cf4",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-C0FC4AEA0E_receipt.pdf",
+    "sha256": "9d7ff8824782a28becad817f0543dafc4984c3d429c71c22520bdb7684f5d065",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-C0FC4AEA0E_warehouse_pack.pdf",
+    "sha256": "692a352fc380af52b6dbbdbe177e20824f3b0cbc9cc203e29030df7f76fcadac",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-E451F7FD20_receipt.pdf",
+    "sha256": "1a6daa194a92db05f29296794d074fe24843f338247e9cb160f051f1e2c140d2",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-E451F7FD20_warehouse_pack.pdf",
+    "sha256": "1a3cda6ff5d7b4896904e633b703cdbcc096bdaf4b8a7ce5fb9095684d610a6b",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-E7B745CE9F_receipt.pdf",
+    "sha256": "5771e52effbc8c029e59052d388edf3529164ffc1bc22397f7b04e1597851f77",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-E7B745CE9F_warehouse_pack.pdf",
+    "sha256": "fcbfde46e1f5ccc57ad5d1668221bc18cb496e8235400feb373901cbfc2405f1",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-EAB110A4A3_receipt.pdf",
+    "sha256": "856b4a82abaf5a94933a28a88281b8376b7fc7d3a1be0ec7983d2c00e14bf3b0",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/DL-EAB110A4A3_warehouse_pack.pdf",
+    "sha256": "a76cc735b35650244c31e61bb85271f4d51507133a3a70b4b5b2c2dd831e7d34",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/handover_AC.txt",
+    "sha256": "4f206c065f008e719ed413a93a409df8f10fd80ee5ed96b8a4a38c8cb7d460d5",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/handover_DRY.txt",
+    "sha256": "fa022d31ec701c661ee57548f51339fd1dc2f74e05121fe5fab83a51eddfc96c",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/handover_DW.txt",
+    "sha256": "f058e3190b52cc1e21da2f670a253c4f49ba35d37959891fafa4885da7b25cb9",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/handover_REF.txt",
+    "sha256": "514d2d2f8e9a00016c9839e539d7ae0afbe7cd5a72683c1c0e77e601198bcd96",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/handover_WM.txt",
+    "sha256": "bc7817c9820aaeb7f160e572defb620a415c2848a82e695946abc4e1238df1f6",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/PO-00154B277A_purchase.pdf",
+    "sha256": "6b7cb9b9c2ca2797f1c6fb710bace21e184f0c4ab7747f9a8b0a4de63d10dc34",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/PO-05778A3216_purchase.pdf",
+    "sha256": "6a1ebc24e42deea252a92ea64e4f4f99d8ee8bc3db82d53bbb5abd84d9b2f3e4",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/PO-33763AE2AB_purchase.pdf",
+    "sha256": "8b7b0bc917b4278809165f45a22e5503457fe4ebe249591bc3aad99da2c8b288",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/PO-341A139D22_purchase.pdf",
+    "sha256": "7b21987cb83f38c299efa75f1fcc32352f52f694d44f23ff7580bb3fb9d4d8ac",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/PO-4034441DAC_purchase.pdf",
+    "sha256": "e4a7beb53fd6ff7be092e8b782ebb1e6de6958414205d079298bb2af1529c6de",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/PO-4E835DB08C_purchase.pdf",
+    "sha256": "82ee5d5dfbcd36c6dc82724291162b8bae107e1a1ac036eb5402c3e7eec3a5ca",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/PO-9951CC210E_purchase.pdf",
+    "sha256": "4fdec7a702509eadc4c7953f813de6d4a6854aa1d32408b27f50c057418910ad",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/PO-BF7017AC55_purchase.pdf",
+    "sha256": "bf617e6022c4b9253034e3651f06b9019b4952e15097c72f532700dcdbe2064c",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/PO-C96380F348_purchase.pdf",
+    "sha256": "784b2030db107a99f34079e7346d03e2c4a59dea5630a6feb46f106189d62c72",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/PO-CFEFB1B8AF_purchase.pdf",
+    "sha256": "da06e10df7e0a891df97dec1ef954abffacc300ad44f4bbda404182b0cf2f688",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/PO-DFC1E9145C_purchase.pdf",
+    "sha256": "c51a910d47ef8ef180372d4513984d31335ca295251973141c4aa75e6dc34e17",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/PO-F8B66CE7E6_purchase.pdf",
+    "sha256": "c601f4d73dd69eaf2618430749c96f5380b899225aaaf6eafa7126e99f9ebba9",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/SHIP-02AB222843_loading.pdf",
+    "sha256": "76a01ed374ca083a40a04f05f7536396fe70a0ca8d20327c1eaf384d863c7b4d",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/SHIP-141D2CBEF4_loading.pdf",
+    "sha256": "7fba9a56a7138e60b773164b16b6edabae295cb14ae7e56f7c33f2987e8fa091",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/SHIP-45CC172DD2_loading.pdf",
+    "sha256": "b05c263093d6fdb2bd7f5d5ad64ba9b324b921c1529209dfbc5c8e1840f0d4aa",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/SHIP-588FD624B6_loading.pdf",
+    "sha256": "5a926d9203dda3a961623e4bb53ae9381b60ee9d33d421e37d7a69d1096f3c21",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/SHIP-8259EC15A3_loading.pdf",
+    "sha256": "c9fcb9ecba3490f4c1a83ae84fda9d5ac478879799b48a26572a17cca9907bbd",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/SHIP-8589F62C3E_loading.pdf",
+    "sha256": "b040627f901e8a5d227f3735e30daa97d9f8ebdfcea6734632a125082a18833f",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/SHIP-AB09D1A767_loading.pdf",
+    "sha256": "3c59d543b55faac8bd103ebb79ca6690cd096e3a1e40278bb3a1982cbf2f4218",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/documents/SHIP-CFE86DCD7C_loading.pdf",
+    "sha256": "9bfabfafa9b30d1fdc35d758e6721b56eb3c032d0aec1cf1b43dea121d8ed677",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/images/scene_curve_01.png",
+    "sha256": "d6d9b5e71264ee0807504302e866c5f04b9a4c060679c9287c2d2619c81fe6cd",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/images/scene_curve_02.png",
+    "sha256": "5c221b3a4484d828bf6fa4e1a0348a9c0deea70f11019756385dc0f36ba9b4b7",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/images/scene_incoming_case_Q6T.png",
+    "sha256": "76e0c247b891bd17f363e482defcec45f631f3c8ca503fd8e67e762a7e45c9e2",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/images/scene_warehouse_A51.png",
+    "sha256": "bb97b4097404f6f15ec2bc52de4820066b8e3702e0954bbe66d9a11fa6062cb1",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/images/scene_warehouse_D12H.png",
+    "sha256": "ee79e148fcf8c5ac14922d647bf17ca18a7ebfa8dfb51fa190fe8f598acf055e",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/images/scene_warehouse_Q6T.png",
+    "sha256": "ce6425d06bff495bcf0f7dc844f86607a3595d6fa778d167473af95c623c6e09",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/images/scene_warehouse_R460.png",
+    "sha256": "0bfc0ef07471220b74794e309f2893a6ebd7ed44660afdf79388d27dd7f1f356",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/images/scene_warehouse_W12T.png",
+    "sha256": "2c6c21c60e932f40be48a2386ab26aa09312226412ec8f7f16f4a9550035fefe",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/images/SER-363FBFF8.png",
+    "sha256": "a54d244ef2415c4d4be9a5f31a12251b3535497887cb0f53c0d2a38919ecdc73",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/images/SER-3D8B9045.png",
+    "sha256": "113520ea3bb862765a85c40f4b934538759da49922644ed678e37c3e0d118264",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/images/SER-5B9B4C9E9A_exact_chart.png",
+    "sha256": "3142aa5ff3a3b7b0fd995d9e9f3743c35f3e8d826afcd3524e6d42bff84dfc23",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/images/SER-5C4637D91F_exact_chart.png",
+    "sha256": "a103b47daa127262cfbeaa042cbb4f231e2ceb3109f68e82fbc6752017544056",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/images/SER-7D32751D28_exact_chart.png",
+    "sha256": "cbfff83a8f406a92b7de76cddeee88360702ecfd86cfcf0cb5d168e600ed6c20",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/images/SER-918A74DE1C_exact_chart.png",
+    "sha256": "772498ecd9ebb62c4802015844ac169de6032747b2c64a5c2ab441038fd6fd6f",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/images/SER-C7222701.png",
+    "sha256": "f2d20bd7d653258f3ce338093757eceb07a3fb792f791a6141ea95acb131e709",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/structured/technical_relations.jsonl",
+    "sha256": "ed118af9f5d6e78d87de4c04e8ea6ff035fca9893cb4424f2455dd122ed76b94",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/timeseries/air_conditioner_run.txt",
+    "sha256": "4214420cb245a8f66f3a0613773a0ee576f839cd8af5f6cb9825397a2f9660b0",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/timeseries/assembly_pump_window.csv",
+    "sha256": "92985afa8a014abcce96116d80a553a46d4c0c9d9fceaa715489619b0297c15a",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/timeseries/cargo_environment.csv",
+    "sha256": "abaf2b477702ba9bf409213f5a50220023939068ce3a1a6d9c233ac053b2b2e4",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/timeseries/refrigerator_temperature.csv",
+    "sha256": "1948f71eed25f275ca5cb77f5cae6bec75ce409aead46f694af77d2de5e9f275",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/timeseries/SER-1F80217E01.csv",
+    "sha256": "2a96999b46f7de2b22d6c60175b17b233192b7289fa145c20febca818c617e1f",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/timeseries/SER-5B9B4C9E9A.csv",
+    "sha256": "c36ddc4c903e1bb32e7b69a91b057f8b2fef10112436892473168e07860b43d0",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/timeseries/SER-5C4637D91F.csv",
+    "sha256": "f2a2e5ae85bc851b9e9e2426d41372cfa40a306cdea34f481baf73d2f1376473",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/timeseries/SER-7D32751D28.csv",
+    "sha256": "337fc2071d32991793a278e8d7e9b70810169d70bbac87e89f2b230e17be5363",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/timeseries/SER-918A74DE1C.csv",
+    "sha256": "0496f7ac70e0137f498ce9ae22ee53256ba74561ddc8f401a0311fc9212a10eb",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/timeseries/SER-99E58F9EAF.csv",
+    "sha256": "b3d0f37669fe9271239305fb1db656da0ce7090396a6d1e09c5e463c9a54c836",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/timeseries/SER-9B05CA7795.csv",
+    "sha256": "399f67da2396db5cb8524119d5012d1a3ffeb8ff11c46ba0ce661d6a008627e7",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  },
+  {
+    "path": "corpus/timeseries/SER-ED84CFDA89.csv",
+    "sha256": "aca395cb21ac5d388c7263bb184acdf6ac7cc1ee0b25304a2b0f6f48751665b1",
+    "reason": "不能由现有规则完整判定企业责任；保留原件，跨企业协作须另行授权。"
+  }
+]

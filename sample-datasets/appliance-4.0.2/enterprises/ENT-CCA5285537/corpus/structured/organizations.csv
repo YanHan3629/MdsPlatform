@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-CCA5285537,悦棠商厨模拟有限公司,客户,True,,,,商厨/家居项目采购
+节点,ENT-CCA5285537,常州项目收货点_CUST3,,,NODE-AC5370A5AA,客户节点,常州,商厨/家居项目采购

@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-D4E0265B,青禾公寓模拟有限公司,客户,True,,,,
+节点,ENT-D4E0265B,镇江公寓收货点,,,NODE-0E177E06,客户节点,镇江,

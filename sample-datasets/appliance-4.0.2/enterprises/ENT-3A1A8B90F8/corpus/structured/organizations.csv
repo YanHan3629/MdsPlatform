@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-3A1A8B90F8,锐芯电控模拟有限公司,零件供应,True,,,,专用主控板
+节点,ENT-3A1A8B90F8,常州工厂_CTRL,,,NODE-E20FC9A018,供应工厂,常州,专用主控板

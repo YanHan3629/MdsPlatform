@@ -1,0 +1,4173 @@
+[
+  {
+    "sourcePath": "corpus/documents/assembly_process_sheet.pdf",
+    "sourceSha256": "da1facb86a58de83e48abb0e62f3f914a02911a15926af5429073556c09584f1",
+    "originalPath": "reference-original/corpus/documents/assembly_process_sheet.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CL-A26_spec.pdf",
+    "sourceSha256": "edf3f9425acf65b8c7dc9922c5aab4b137084fa30c0e579f9cea1f3deb6467d6",
+    "originalPath": "reference-original/corpus/documents/CL-A26_spec.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CL-A35_specification.pdf",
+    "sourceSha256": "e085e5d94ff9d51caf00e643670139b6ed85c6e5c685b3b2e4688eefd0c4d89a",
+    "originalPath": "reference-original/corpus/documents/CL-A35_specification.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CL-A50_spec.pdf",
+    "sourceSha256": "7db9e71c8c6322630da1f26490c6b1f56d38d0a4748527a0a16901a25be49e24",
+    "originalPath": "reference-original/corpus/documents/CL-A50_spec.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CL-A51_spec.pdf",
+    "sourceSha256": "67864633ead04094a0f67a2165d147cbb32cf2c55ff214489333bc0677ee7120",
+    "originalPath": "reference-original/corpus/documents/CL-A51_spec.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CL-A72_specification.pdf",
+    "sourceSha256": "2e957a6ab1eaedd7ba28e33832f8b27347f9fb4fbfc191a8fbda5d5ee7233c5b",
+    "originalPath": "reference-original/corpus/documents/CL-A72_specification.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CL-A90_spec.pdf",
+    "sourceSha256": "b95f7348df997cc8f92dc26b3e2d6118a09fad127d4d9ddfeaf4a11cd20c467a",
+    "originalPath": "reference-original/corpus/documents/CL-A90_spec.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CL-R240_spec.pdf",
+    "sourceSha256": "d478e5888d382fd1d0cee07b04550f107adb87e2e908184fb010c86a18805172",
+    "originalPath": "reference-original/corpus/documents/CL-R240_spec.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CL-R330_specification.pdf",
+    "sourceSha256": "bd5bf1bdf2b624415c75103d53a6bb484a5ccedcda93d9be46d8afefb1f81fbb",
+    "originalPath": "reference-original/corpus/documents/CL-R330_specification.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CL-R360_spec.pdf",
+    "sourceSha256": "2e134ebca899530ab1cd4b3deaba29a5afa3a1ffba3e104db58505e8af7b48f5",
+    "originalPath": "reference-original/corpus/documents/CL-R360_spec.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CL-R460_spec.pdf",
+    "sourceSha256": "bf4c5ce6319758aa8cf4a525905676630091cc0962df2c648f4ea080e49176b9",
+    "originalPath": "reference-original/corpus/documents/CL-R460_spec.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CL-R500_specification.pdf",
+    "sourceSha256": "49f5d84cc49f427c53cd9607212c7a065dc81dfd59049e1a7bae6a2cf491ac51",
+    "originalPath": "reference-original/corpus/documents/CL-R500_specification.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CL-R620_spec.pdf",
+    "sourceSha256": "ad1267824bb3268be0b603f77c3cf5442371611865d9977c8dbcbfd476ddfb56",
+    "originalPath": "reference-original/corpus/documents/CL-R620_spec.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CL-W10_specification.pdf",
+    "sourceSha256": "c3c6a1d21abbe380d12aeeaf12194b42849b1f7f078bbb97a1eede40751aacb9",
+    "originalPath": "reference-original/corpus/documents/CL-W10_specification.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CL-W10T_spec.pdf",
+    "sourceSha256": "eab1a0d2fdc85558203f6ed35005ff202fb8dcadb7c736d64c1a78e9a8fe78bf",
+    "originalPath": "reference-original/corpus/documents/CL-W10T_spec.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CL-W12F_spec.pdf",
+    "sourceSha256": "34a6a19f55332c1c1627298716060ed3e15d6da46414575c3789b53724062a74",
+    "originalPath": "reference-original/corpus/documents/CL-W12F_spec.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CL-W12T_spec.pdf",
+    "sourceSha256": "b5c67dc240ebe53054198442f8dc999ab9679b16254a1490183d8d30006c6347",
+    "originalPath": "reference-original/corpus/documents/CL-W12T_spec.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CL-W8_specification.pdf",
+    "sourceSha256": "38edb7fe1916d01088b1054edd37d9d23d9498dafd66cef22904114c7e0e1928",
+    "originalPath": "reference-original/corpus/documents/CL-W8_specification.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CL-W9F_spec.pdf",
+    "sourceSha256": "33b8763f49be921e16f0d1f19371b8941f65429dba9cb31a64efbbd0ef2c0e59",
+    "originalPath": "reference-original/corpus/documents/CL-W9F_spec.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-0621CB18C0_contract.pdf",
+    "sourceSha256": "1160ce75d4d770df5c12e008c71f70a43e73616ce0544ca2cf1a5feb7536a325",
+    "originalPath": "reference-original/corpus/documents/CON-0621CB18C0_contract.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/CON-07CF5BD6D3_contract.pdf",
+    "sourceSha256": "d3b9eb1791f85e5ee6b5ff4fdea8ce081fe13dd8661cf37db6981471e2e400f1",
+    "originalPath": "reference-original/corpus/documents/CON-07CF5BD6D3_contract.pdf",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-09613395CC_contract.pdf",
+    "sourceSha256": "aedf060a6ca7bbfcb7ffabde0e54a7c1af8aadfcb93c68522881cb5709c77888",
+    "originalPath": "reference-original/corpus/documents/CON-09613395CC_contract.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-198D6229EC_contract.pdf",
+    "sourceSha256": "cfbe2865deeb1d0d763cff68b3b06d11b7a40e38a64900acc0620d6c0ff3b63e",
+    "originalPath": "reference-original/corpus/documents/CON-198D6229EC_contract.pdf",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-2BA8BBCE0F_contract.pdf",
+    "sourceSha256": "462310a138fc5fd03ed719e1eb3ed964d0f57b7a6a2f8e5ed22167abe77de43e",
+    "originalPath": "reference-original/corpus/documents/CON-2BA8BBCE0F_contract.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/CON-3F21EF9748_contract.pdf",
+    "sourceSha256": "4c42be033eb925927383e4dbeb0fc79e3903d10afbdd9cca9f9bad03064c43f8",
+    "originalPath": "reference-original/corpus/documents/CON-3F21EF9748_contract.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/CON-4DC9E20AA8_contract.pdf",
+    "sourceSha256": "b77ca31797fe95331cd0741705db82061fa280c2436b0633664c32111d2d0b32",
+    "originalPath": "reference-original/corpus/documents/CON-4DC9E20AA8_contract.pdf",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-538D1BADD8_contract.pdf",
+    "sourceSha256": "9f13c330afe10a2b0d0d2a22802f5fb4266383bcd0ac53ecc8345f8d8b131ef1",
+    "originalPath": "reference-original/corpus/documents/CON-538D1BADD8_contract.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-54CFCE35.pdf",
+    "sourceSha256": "3d9ebbf071abc3c78c3e164a0fee801d103243578aa79b2698f95b5c5bc6082c",
+    "originalPath": "reference-original/corpus/documents/CON-54CFCE35.pdf",
+    "derivedFor": [
+      "ENT-37C427FD",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-54E9D35099_contract.pdf",
+    "sourceSha256": "026b27ff44888a3b981347a648bbf4ffa5329b855d14f7349bd8a921fd07b256",
+    "originalPath": "reference-original/corpus/documents/CON-54E9D35099_contract.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-5A6142190F_contract.pdf",
+    "sourceSha256": "dbed340b161553e3e4549f7e2dc7beeada9d911fdf7661978aeb73a43d6c11a6",
+    "originalPath": "reference-original/corpus/documents/CON-5A6142190F_contract.pdf",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-5B7FDCA24A_contract.pdf",
+    "sourceSha256": "9ba9e3b9396729059b1026f27c9bf84dfd3820d03d913fa0fc8db7b18b69a9cb",
+    "originalPath": "reference-original/corpus/documents/CON-5B7FDCA24A_contract.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/CON-6D2B241B7A_contract.pdf",
+    "sourceSha256": "08ddb52233f8e87aea761e0381d83ad3a70e8c09a14578a73ddaad6a532f1f92",
+    "originalPath": "reference-original/corpus/documents/CON-6D2B241B7A_contract.pdf",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-772FD5FA10_contract.pdf",
+    "sourceSha256": "52d9e146c87da34725292c47b8fb838249220ee6c5308988d5c324c55dbaf1b6",
+    "originalPath": "reference-original/corpus/documents/CON-772FD5FA10_contract.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/CON-77526310CA_contract.pdf",
+    "sourceSha256": "3e8e0c6a28d6a920b7c4f6266d89768762a064a666e0342e8d64c330bc2adb41",
+    "originalPath": "reference-original/corpus/documents/CON-77526310CA_contract.pdf",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-7A3570DD40_contract.pdf",
+    "sourceSha256": "cdb0c25d16bdc480f74f5aff8ef06a3dd0f0916ed40ab415a93e07653074f059",
+    "originalPath": "reference-original/corpus/documents/CON-7A3570DD40_contract.pdf",
+    "derivedFor": [
+      "ENT-24B92FF7B5"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-84EBB9C4.pdf",
+    "sourceSha256": "f91d44a1bf70c1da713ff30f4f08619365fb17a77503026523a2aaebd8cdb40d",
+    "originalPath": "reference-original/corpus/documents/CON-84EBB9C4.pdf",
+    "derivedFor": [
+      "ENT-734C3223",
+      "ENT-D4FDD152"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-84EBB9C4_customer_visit_notes.txt",
+    "sourceSha256": "02d2d664fa99101c49175a225a2fffe2813c1922c309296384046856bd2d4aca",
+    "originalPath": "reference-original/corpus/documents/CON-84EBB9C4_customer_visit_notes.txt",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-868C6E502B_contract.pdf",
+    "sourceSha256": "ebbd98c5019dfe10d34329123dd56b0b9c526b882498fe144146aab9a573be57",
+    "originalPath": "reference-original/corpus/documents/CON-868C6E502B_contract.pdf",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-8B89BE27.pdf",
+    "sourceSha256": "5fed8a7577a954a619a2bd360a51eef65701ade39c3371b82ceb702960e322fc",
+    "originalPath": "reference-original/corpus/documents/CON-8B89BE27.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-8D072E0980_contract.pdf",
+    "sourceSha256": "ab1c87ae5e2ebe2a2a5bb2da138818ba3391124e6b4f19b447f0f3079e51e699",
+    "originalPath": "reference-original/corpus/documents/CON-8D072E0980_contract.pdf",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-96D061E142_contract.pdf",
+    "sourceSha256": "e7c97e41816d424037d0d272c609654f7fe3aa1a3de746227cd79a1abe6d2c76",
+    "originalPath": "reference-original/corpus/documents/CON-96D061E142_contract.pdf",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-9D460283.pdf",
+    "sourceSha256": "d8e542654a1d31dea1f811a5f1ef50bb0ddcaad2b2cf060b13dc04d6ff341af5",
+    "originalPath": "reference-original/corpus/documents/CON-9D460283.pdf",
+    "derivedFor": [
+      "ENT-D4E0265B",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-AA702A2814_contract.pdf",
+    "sourceSha256": "e2b8f4e93ff131ea7ef7851b92a6bedb2061384da429500b0eba350b21566b70",
+    "originalPath": "reference-original/corpus/documents/CON-AA702A2814_contract.pdf",
+    "derivedFor": [
+      "ENT-24B92FF7B5"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-AC4FE41A77_contract.pdf",
+    "sourceSha256": "39a2fccd3aa755f70bcf4407c36f63942e318e5f8b3dd92ef678bdba89122d46",
+    "originalPath": "reference-original/corpus/documents/CON-AC4FE41A77_contract.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/CON-AD426A8317_contract.pdf",
+    "sourceSha256": "0aaa12b3273fe88a5112e49087925d89d3479f3d657475eee2167b4252692620",
+    "originalPath": "reference-original/corpus/documents/CON-AD426A8317_contract.pdf",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-C9E645596E_contract.pdf",
+    "sourceSha256": "4381709047ff42cb7f756851a9eb6b7bb959aed6ca16e8c26ba0bd318a7d1807",
+    "originalPath": "reference-original/corpus/documents/CON-C9E645596E_contract.pdf",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-C9F4F4C5A3_contract.pdf",
+    "sourceSha256": "86b50cce950d8968b5274ae48f2b444079e208f5db8d9aca8a6160a9b777b84d",
+    "originalPath": "reference-original/corpus/documents/CON-C9F4F4C5A3_contract.pdf",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-D0E1A51803_contract.pdf",
+    "sourceSha256": "990507701f51779827dd311e0bb8b1ab1222abb613cdf30632e2992cca3b1d54",
+    "originalPath": "reference-original/corpus/documents/CON-D0E1A51803_contract.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-E24FD99DD4_contract.pdf",
+    "sourceSha256": "820eface63843094b8af2cca673b9c6edd280d7908e59fa69d17fede883808a0",
+    "originalPath": "reference-original/corpus/documents/CON-E24FD99DD4_contract.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/CON-EA37830A07_contract.pdf",
+    "sourceSha256": "b9b32f0a298d8ce58ac6fcb96232a9a98956efe286242b068625639a09d41d1b",
+    "originalPath": "reference-original/corpus/documents/CON-EA37830A07_contract.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-F1C943BFE3_contract.pdf",
+    "sourceSha256": "38ea7b2c96c5405bf94644d5f24b8c0d7c936275ca3fae93748b5ab753f4018a",
+    "originalPath": "reference-original/corpus/documents/CON-F1C943BFE3_contract.pdf",
+    "derivedFor": [
+      "ENT-24B92FF7B5"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-F582D642E9_contract.pdf",
+    "sourceSha256": "6ddbf0d2df069b005c81e22084a671b2fd7d31dcda758d0fb85c89e7936e81b9",
+    "originalPath": "reference-original/corpus/documents/CON-F582D642E9_contract.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-F946931E.pdf",
+    "sourceSha256": "5db2ab2ffbc59c0eaa3c525381a2ca5aee04365a686f76e90ab6a5225102824d",
+    "originalPath": "reference-original/corpus/documents/CON-F946931E.pdf",
+    "derivedFor": [
+      "ENT-734C3223",
+      "ENT-D4E0265B"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-F997475A25_contract.pdf",
+    "sourceSha256": "240c1d8c09309561ab30ddbb53211361be451983a9473b7d72928b8e053e6afc",
+    "originalPath": "reference-original/corpus/documents/CON-F997475A25_contract.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/CON-FA6499E979_contract.pdf",
+    "sourceSha256": "4660f11cc6eb99b4286c99307eb2148dea170a4540423e96743b4d71d5378c59",
+    "originalPath": "reference-original/corpus/documents/CON-FA6499E979_contract.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/CON-FF3DF61B.pdf",
+    "sourceSha256": "d59f4222daefe35c4ed0da275ea4f4559db453aac7ce9333dbcc670776c757b1",
+    "originalPath": "reference-original/corpus/documents/CON-FF3DF61B.pdf",
+    "derivedFor": [
+      "ENT-D4FDD152",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/DEL-0D944A82.pdf",
+    "sourceSha256": "982c9e779567107e9acea1b59f1ac276b083a7d9e946ea1551843423f7a4ddb5",
+    "originalPath": "reference-original/corpus/documents/DEL-0D944A82.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DEL-90A41FE6.pdf",
+    "sourceSha256": "3aa91923535ac392f5c073a007d545770698ee686e64adcc31401221917ccd6a",
+    "originalPath": "reference-original/corpus/documents/DEL-90A41FE6.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-37CA24F9E0_receipt.pdf",
+    "sourceSha256": "337e87e7791adce16954bf8a5b91a75cbffee0ab4bca3d19efb271adb158eef3",
+    "originalPath": "reference-original/corpus/documents/DL-37CA24F9E0_receipt.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-37CA24F9E0_warehouse_pack.pdf",
+    "sourceSha256": "5016b17e105dabad205fbd8145caaf16aa7dd32702d23993e0a2d5ae72782ed1",
+    "originalPath": "reference-original/corpus/documents/DL-37CA24F9E0_warehouse_pack.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-8A03E572E1_AC_matched_pack.pdf",
+    "sourceSha256": "7334153c20428dab1e54dec804f867f77f7e4a6f27fdd009b07e0eeb35b0ef49",
+    "originalPath": "reference-original/corpus/documents/DL-8A03E572E1_AC_matched_pack.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-8F106662ED_AC_matched_pack.pdf",
+    "sourceSha256": "4deb93022024cc5a0192628a0053e98929a8a0acf1f62bc3e1a6b5ef6a4bbeec",
+    "originalPath": "reference-original/corpus/documents/DL-8F106662ED_AC_matched_pack.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-8F106662ED_receipt.pdf",
+    "sourceSha256": "d1ba7a30afcfbbb116805d50ffcb09c1246fc316832295afc089c48d2848278d",
+    "originalPath": "reference-original/corpus/documents/DL-8F106662ED_receipt.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-8F106662ED_warehouse_pack.pdf",
+    "sourceSha256": "95b16ea9514fafd634f51c0ff6811da513df035b7d7c2f2a9b97b98e17dd6fce",
+    "originalPath": "reference-original/corpus/documents/DL-8F106662ED_warehouse_pack.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-956C93A04B_receipt.pdf",
+    "sourceSha256": "cc76fce9f8fc3c3f674ebbdb7eb1b5d3950d9137089a21b0dc223f6baa1b0a15",
+    "originalPath": "reference-original/corpus/documents/DL-956C93A04B_receipt.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-956C93A04B_warehouse_pack.pdf",
+    "sourceSha256": "753998a1dc43351ba9496f15d0c82153e51977ae8408ffb4f597186ad437a8c8",
+    "originalPath": "reference-original/corpus/documents/DL-956C93A04B_warehouse_pack.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-B5C08F1F04_receipt.pdf",
+    "sourceSha256": "e855a00c2db26c8952113156bef815ed5ef66ac8e71acfd47b10c2471ffcd5c5",
+    "originalPath": "reference-original/corpus/documents/DL-B5C08F1F04_receipt.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-B5C08F1F04_warehouse_pack.pdf",
+    "sourceSha256": "9ee5dfcb01e8c71c033552f4ca8feecc020776a25995cb612031fc4bdd211ba5",
+    "originalPath": "reference-original/corpus/documents/DL-B5C08F1F04_warehouse_pack.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-B91A98CC68_AC_matched_pack.pdf",
+    "sourceSha256": "f427d3843ffef43867b267234d5b12638968a28f1b64074caca3e4bf61ec6e17",
+    "originalPath": "reference-original/corpus/documents/DL-B91A98CC68_AC_matched_pack.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-C0FC4AEA0E_AC_matched_pack.pdf",
+    "sourceSha256": "45b59f5560db2b38074a03392abf243bc4158c81e5890d1bf94db03dba286cf4",
+    "originalPath": "reference-original/corpus/documents/DL-C0FC4AEA0E_AC_matched_pack.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-C0FC4AEA0E_receipt.pdf",
+    "sourceSha256": "9d7ff8824782a28becad817f0543dafc4984c3d429c71c22520bdb7684f5d065",
+    "originalPath": "reference-original/corpus/documents/DL-C0FC4AEA0E_receipt.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-C0FC4AEA0E_warehouse_pack.pdf",
+    "sourceSha256": "692a352fc380af52b6dbbdbe177e20824f3b0cbc9cc203e29030df7f76fcadac",
+    "originalPath": "reference-original/corpus/documents/DL-C0FC4AEA0E_warehouse_pack.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-E451F7FD20_receipt.pdf",
+    "sourceSha256": "1a6daa194a92db05f29296794d074fe24843f338247e9cb160f051f1e2c140d2",
+    "originalPath": "reference-original/corpus/documents/DL-E451F7FD20_receipt.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-E451F7FD20_warehouse_pack.pdf",
+    "sourceSha256": "1a3cda6ff5d7b4896904e633b703cdbcc096bdaf4b8a7ce5fb9095684d610a6b",
+    "originalPath": "reference-original/corpus/documents/DL-E451F7FD20_warehouse_pack.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-E7B745CE9F_receipt.pdf",
+    "sourceSha256": "5771e52effbc8c029e59052d388edf3529164ffc1bc22397f7b04e1597851f77",
+    "originalPath": "reference-original/corpus/documents/DL-E7B745CE9F_receipt.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-E7B745CE9F_warehouse_pack.pdf",
+    "sourceSha256": "fcbfde46e1f5ccc57ad5d1668221bc18cb496e8235400feb373901cbfc2405f1",
+    "originalPath": "reference-original/corpus/documents/DL-E7B745CE9F_warehouse_pack.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-EAB110A4A3_receipt.pdf",
+    "sourceSha256": "856b4a82abaf5a94933a28a88281b8376b7fc7d3a1be0ec7983d2c00e14bf3b0",
+    "originalPath": "reference-original/corpus/documents/DL-EAB110A4A3_receipt.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/DL-EAB110A4A3_warehouse_pack.pdf",
+    "sourceSha256": "a76cc735b35650244c31e61bb85271f4d51507133a3a70b4b5b2c2dd831e7d34",
+    "originalPath": "reference-original/corpus/documents/DL-EAB110A4A3_warehouse_pack.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/handover_AC.txt",
+    "sourceSha256": "4f206c065f008e719ed413a93a409df8f10fd80ee5ed96b8a4a38c8cb7d460d5",
+    "originalPath": "reference-original/corpus/documents/handover_AC.txt",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/handover_DRY.txt",
+    "sourceSha256": "fa022d31ec701c661ee57548f51339fd1dc2f74e05121fe5fab83a51eddfc96c",
+    "originalPath": "reference-original/corpus/documents/handover_DRY.txt",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/handover_DW.txt",
+    "sourceSha256": "f058e3190b52cc1e21da2f670a253c4f49ba35d37959891fafa4885da7b25cb9",
+    "originalPath": "reference-original/corpus/documents/handover_DW.txt",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/handover_REF.txt",
+    "sourceSha256": "514d2d2f8e9a00016c9839e539d7ae0afbe7cd5a72683c1c0e77e601198bcd96",
+    "originalPath": "reference-original/corpus/documents/handover_REF.txt",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/handover_WM.txt",
+    "sourceSha256": "bc7817c9820aaeb7f160e572defb620a415c2848a82e695946abc4e1238df1f6",
+    "originalPath": "reference-original/corpus/documents/handover_WM.txt",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/JC-D7C_spec.pdf",
+    "sourceSha256": "34d1fff2cf95f64b18923fe6b3576d9219cae64a25e02c6bdaadd611b71277e2",
+    "originalPath": "reference-original/corpus/documents/JC-D7C_spec.pdf",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/JC-D9C_spec.pdf",
+    "sourceSha256": "6035749d8585eb967569186b263c6b66b5aaa8a2c4d1e62d3d703d675d199fd6",
+    "originalPath": "reference-original/corpus/documents/JC-D9C_spec.pdf",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/JC-Q6T_spec.pdf",
+    "sourceSha256": "d4c7d16b03f1aa60b86e07eb431be6a7b332e6309289e330e9e0bc73a830073f",
+    "originalPath": "reference-original/corpus/documents/JC-Q6T_spec.pdf",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/JC-Q8T_spec.pdf",
+    "sourceSha256": "fc168f4d0c791aa008dd5c9b90104f67c1ea5e13b132b7520c4538715c2a6510",
+    "originalPath": "reference-original/corpus/documents/JC-Q8T_spec.pdf",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/JL-Q12F_spec.pdf",
+    "sourceSha256": "388139cc4fa0bcfbf79a89da64076f85ca0b4a3af7f147281fade4573135b053",
+    "originalPath": "reference-original/corpus/documents/JL-Q12F_spec.pdf",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/JL-Q14B_spec.pdf",
+    "sourceSha256": "7a4316f8445ed0e609c46af0171a924753b810e55e1d86803d46836ff0a0ed2e",
+    "originalPath": "reference-original/corpus/documents/JL-Q14B_spec.pdf",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/JL-Q14F_spec.pdf",
+    "sourceSha256": "5cfe1b7f9d7e8ecdea1593b75f84f83cdfa339cb0519e3ec728bbb50bebc9472",
+    "originalPath": "reference-original/corpus/documents/JL-Q14F_spec.pdf",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/JL-Q16B_spec.pdf",
+    "sourceSha256": "924ede86c7d4231ed25d786b3d16c157caa89ba52f579e4bbcfc618ab2a89c9c",
+    "originalPath": "reference-original/corpus/documents/JL-Q16B_spec.pdf",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/maker_handover_DRY.txt",
+    "sourceSha256": "7cf01d9db8d769f8af85978d3272f209ac2ecae5bfda526345ed7e71f656998a",
+    "originalPath": "reference-original/corpus/documents/maker_handover_DRY.txt",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/maker_handover_DW.txt",
+    "sourceSha256": "8cfe92dd7acc43ec5746cc0da863d4cb120aa4c30bbf4a6f8dfc6cd4bc4e1f41",
+    "originalPath": "reference-original/corpus/documents/maker_handover_DW.txt",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/maker_handover_MIX.txt",
+    "sourceSha256": "cf26b426cb36dd5dd8d5923b6ae79d531eaac3213956f4177076d4e829208d8b",
+    "originalPath": "reference-original/corpus/documents/maker_handover_MIX.txt",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/MB-029543D69B_assembly.pdf",
+    "sourceSha256": "5caa855df17ca1382925b04873e9c5e194dacdddce6c07bbc296fafe3c937d18",
+    "originalPath": "reference-original/corpus/documents/MB-029543D69B_assembly.pdf",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/MB-151901E38B_assembly.pdf",
+    "sourceSha256": "e4e2a72081cfc465ae22ad4cb865bf6f69c734bea81ffc1810ed32613cee218a",
+    "originalPath": "reference-original/corpus/documents/MB-151901E38B_assembly.pdf",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/MB-2EE304D998_assembly.pdf",
+    "sourceSha256": "9a421207b00ab94d9d451a798c1981ff4bdc9287f6a01864c0b89f0875eb003e",
+    "originalPath": "reference-original/corpus/documents/MB-2EE304D998_assembly.pdf",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/MB-4E98158259_assembly.pdf",
+    "sourceSha256": "47726efeff77ba8725881c08ec35a3ed1bd895d9c007f5a202ce1c61496ba46a",
+    "originalPath": "reference-original/corpus/documents/MB-4E98158259_assembly.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/MB-5046E1D6A3_assembly.pdf",
+    "sourceSha256": "af7d18082fe578bd2d0bcc2a8ac8bf8a10a75333917299787350f5d12ea536f7",
+    "originalPath": "reference-original/corpus/documents/MB-5046E1D6A3_assembly.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/MB-5A07B86915_assembly.pdf",
+    "sourceSha256": "0c714b9c767c32d6369bbbc5b8dc128a3b06b68f9d46438c12e0d1af75905c42",
+    "originalPath": "reference-original/corpus/documents/MB-5A07B86915_assembly.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/MB-7C352A72A2_assembly.pdf",
+    "sourceSha256": "b73e92ab7f7479aa8c86b0ef3f41130f4c9deb53eb0051bf72387649c90af9dd",
+    "originalPath": "reference-original/corpus/documents/MB-7C352A72A2_assembly.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/MB-B1895B638D_assembly.pdf",
+    "sourceSha256": "ff8d3af82fb792008b155281abfc313afb6e4a0ea58d52cc05bcf09b4a4db3cf",
+    "originalPath": "reference-original/corpus/documents/MB-B1895B638D_assembly.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/MB-D2C65A8154_assembly.pdf",
+    "sourceSha256": "0bac2c3afcd580779050f11aa046121a771806dc52ad9b3b8106941ecb38dbe3",
+    "originalPath": "reference-original/corpus/documents/MB-D2C65A8154_assembly.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/MB-D8E926B2CB_assembly.pdf",
+    "sourceSha256": "50957218e7f11301173c579b9d29741a855518a80c8803cfa8398dea0ae145b6",
+    "originalPath": "reference-original/corpus/documents/MB-D8E926B2CB_assembly.pdf",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/PART-0B4370A34F_interface.pdf",
+    "sourceSha256": "b3d4192fa4b050f2b580bea19888cda2c5675a49ecd3aba75eb33a5103626b16",
+    "originalPath": "reference-original/corpus/documents/PART-0B4370A34F_interface.pdf",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/PART-12051784BC_interface.pdf",
+    "sourceSha256": "71b0eebfa0c6c89f64aa8dc7025ee23e7d607d1494cb2618553843558ac32c36",
+    "originalPath": "reference-original/corpus/documents/PART-12051784BC_interface.pdf",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/PART-1653221B46_interface.pdf",
+    "sourceSha256": "afe1d06f669f66d5e4680079a19becdd30ca80d29f4df748616e29ef5a2fbdae",
+    "originalPath": "reference-original/corpus/documents/PART-1653221B46_interface.pdf",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/PART-2263E215EC_interface.pdf",
+    "sourceSha256": "f9e50d564f1a414d0b05d1853eb89961c67ad40da16d424052dc6d00a389ccb5",
+    "originalPath": "reference-original/corpus/documents/PART-2263E215EC_interface.pdf",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/PART-65D4883A9C_interface.pdf",
+    "sourceSha256": "a5c1743f2987ce0895927f81669a7a6c89f0ca365322147e1c24b41cb31b0837",
+    "originalPath": "reference-original/corpus/documents/PART-65D4883A9C_interface.pdf",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/PART-95189A0D60_interface.pdf",
+    "sourceSha256": "0c0acf7af3c96d564c2d2bfb35bc34576ea2c633c7a70e71feea4156b0c74c3f",
+    "originalPath": "reference-original/corpus/documents/PART-95189A0D60_interface.pdf",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/PART-9C8787858E_interface.pdf",
+    "sourceSha256": "310d4e850551c094148ccd1e9303dfa7a323660a3c588a928c52e8298061cf0a",
+    "originalPath": "reference-original/corpus/documents/PART-9C8787858E_interface.pdf",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/PART-C7C47199B7_interface.pdf",
+    "sourceSha256": "a490696a7892edac3e12492ccde5681dfd71f17ea4a576b0fd9dcc0c096215a6",
+    "originalPath": "reference-original/corpus/documents/PART-C7C47199B7_interface.pdf",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/PART-C834B49542_interface.pdf",
+    "sourceSha256": "f2216970befb122bf42c5adbd5dc2007d13825467cf117cc338fd3a1db7b381e",
+    "originalPath": "reference-original/corpus/documents/PART-C834B49542_interface.pdf",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/PART-D71A2EEA9A_interface.pdf",
+    "sourceSha256": "588ad80455cd469320ef529952cb2f638375956b5a4fbe11e023a58aea25a172",
+    "originalPath": "reference-original/corpus/documents/PART-D71A2EEA9A_interface.pdf",
+    "derivedFor": [
+      "ENT-7A8A504B85"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/PART-E955D3FFC6_interface.pdf",
+    "sourceSha256": "0f588158050586d04130498008e460d3fcb2006e0e211d7158090ec7da127550",
+    "originalPath": "reference-original/corpus/documents/PART-E955D3FFC6_interface.pdf",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/PART-F2E4A7224C_interface.pdf",
+    "sourceSha256": "9ab913a21ffcd448aeb3320d64307a98a660a69cb22181528ede67ca0839bed7",
+    "originalPath": "reference-original/corpus/documents/PART-F2E4A7224C_interface.pdf",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/PO-00154B277A_purchase.pdf",
+    "sourceSha256": "6b7cb9b9c2ca2797f1c6fb710bace21e184f0c4ab7747f9a8b0a4de63d10dc34",
+    "originalPath": "reference-original/corpus/documents/PO-00154B277A_purchase.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/PO-05778A3216_purchase.pdf",
+    "sourceSha256": "6a1ebc24e42deea252a92ea64e4f4f99d8ee8bc3db82d53bbb5abd84d9b2f3e4",
+    "originalPath": "reference-original/corpus/documents/PO-05778A3216_purchase.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/PO-33763AE2AB_purchase.pdf",
+    "sourceSha256": "8b7b0bc917b4278809165f45a22e5503457fe4ebe249591bc3aad99da2c8b288",
+    "originalPath": "reference-original/corpus/documents/PO-33763AE2AB_purchase.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/PO-341A139D22_purchase.pdf",
+    "sourceSha256": "7b21987cb83f38c299efa75f1fcc32352f52f694d44f23ff7580bb3fb9d4d8ac",
+    "originalPath": "reference-original/corpus/documents/PO-341A139D22_purchase.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/PO-4034441DAC_purchase.pdf",
+    "sourceSha256": "e4a7beb53fd6ff7be092e8b782ebb1e6de6958414205d079298bb2af1529c6de",
+    "originalPath": "reference-original/corpus/documents/PO-4034441DAC_purchase.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/PO-4E835DB08C_purchase.pdf",
+    "sourceSha256": "82ee5d5dfbcd36c6dc82724291162b8bae107e1a1ac036eb5402c3e7eec3a5ca",
+    "originalPath": "reference-original/corpus/documents/PO-4E835DB08C_purchase.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/PO-9951CC210E_purchase.pdf",
+    "sourceSha256": "4fdec7a702509eadc4c7953f813de6d4a6854aa1d32408b27f50c057418910ad",
+    "originalPath": "reference-original/corpus/documents/PO-9951CC210E_purchase.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/PO-BF7017AC55_purchase.pdf",
+    "sourceSha256": "bf617e6022c4b9253034e3651f06b9019b4952e15097c72f532700dcdbe2064c",
+    "originalPath": "reference-original/corpus/documents/PO-BF7017AC55_purchase.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/PO-C96380F348_purchase.pdf",
+    "sourceSha256": "784b2030db107a99f34079e7346d03e2c4a59dea5630a6feb46f106189d62c72",
+    "originalPath": "reference-original/corpus/documents/PO-C96380F348_purchase.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/PO-CFEFB1B8AF_purchase.pdf",
+    "sourceSha256": "da06e10df7e0a891df97dec1ef954abffacc300ad44f4bbda404182b0cf2f688",
+    "originalPath": "reference-original/corpus/documents/PO-CFEFB1B8AF_purchase.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/PO-DFC1E9145C_purchase.pdf",
+    "sourceSha256": "c51a910d47ef8ef180372d4513984d31335ca295251973141c4aa75e6dc34e17",
+    "originalPath": "reference-original/corpus/documents/PO-DFC1E9145C_purchase.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/PO-F8B66CE7E6_purchase.pdf",
+    "sourceSha256": "c601f4d73dd69eaf2618430749c96f5380b899225aaaf6eafa7126e99f9ebba9",
+    "originalPath": "reference-original/corpus/documents/PO-F8B66CE7E6_purchase.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/process_inspection_sheet.pdf",
+    "sourceSha256": "d60f876733d4e3d57907bb0df6043e9962ed3315f6c0bb311f5eee456d7a67a9",
+    "originalPath": "reference-original/corpus/documents/process_inspection_sheet.pdf",
+    "derivedFor": [
+      "ENT-5264A0E6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QC-0FD5F8ABE5_inspection.pdf",
+    "sourceSha256": "48edc8908b707e913c268d999db74887457ecc041627886b321a0fab64865766",
+    "originalPath": "reference-original/corpus/documents/QC-0FD5F8ABE5_inspection.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QC-16215882EA_inspection.pdf",
+    "sourceSha256": "cbd67064417435377e980ec4e9c580182c0cc3a61bc5cc069c1c72d0b212c77f",
+    "originalPath": "reference-original/corpus/documents/QC-16215882EA_inspection.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QC-1CDD2906.pdf",
+    "sourceSha256": "356b49ee34290770c11cbf9139a9b817d6686a46d1286287bc4a91347792875a",
+    "originalPath": "reference-original/corpus/documents/QC-1CDD2906.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QC-245C93E3.pdf",
+    "sourceSha256": "2139ae1fa7ed7bb620a608ac23184132495242da8db016172180b5b9dfcc3e4e",
+    "originalPath": "reference-original/corpus/documents/QC-245C93E3.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QC-3E00FE03.pdf",
+    "sourceSha256": "10da15e4b876aef72009276507f2b24585459a42ea552b3501e0fe0b278ccb4f",
+    "originalPath": "reference-original/corpus/documents/QC-3E00FE03.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QC-555343B003_inspection.pdf",
+    "sourceSha256": "47ce8eb593db6d743bc794250626ac202c8abb852a3682ae3f72f5e948ea7bdd",
+    "originalPath": "reference-original/corpus/documents/QC-555343B003_inspection.pdf",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QC-89099895C1_inspection.pdf",
+    "sourceSha256": "554bb58f76c390635034f37d2dbcdbbb1f94503e3af34f67ee48dde28a6a9fd8",
+    "originalPath": "reference-original/corpus/documents/QC-89099895C1_inspection.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QC-8CFE15F3.pdf",
+    "sourceSha256": "1299cae1ebfeca2b7137a0bb7f54fa40ed4b46fd40a839a7a45d83c669f97393",
+    "originalPath": "reference-original/corpus/documents/QC-8CFE15F3.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QC-933D257D.pdf",
+    "sourceSha256": "bb69b16b345d4b8675ad76739a418f9419c9be7087c44b4b46258521d1322d0d",
+    "originalPath": "reference-original/corpus/documents/QC-933D257D.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QC-BA0AE0C17D_inspection.pdf",
+    "sourceSha256": "bd43acda8dc1251eb872b5a336fa0b3973e4e13a8c6fda060d230958cf664172",
+    "originalPath": "reference-original/corpus/documents/QC-BA0AE0C17D_inspection.pdf",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QC-C4FBCA1C5E_inspection.pdf",
+    "sourceSha256": "91456652a24eb332452c09618efdbb3c950cfd1c74e7ec97f972a12f384ebb4c",
+    "originalPath": "reference-original/corpus/documents/QC-C4FBCA1C5E_inspection.pdf",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QC-D0277D2B.pdf",
+    "sourceSha256": "01dc88116f54394938874251acb4a44eae16685bcc0da3fdef22a9bb790348a8",
+    "originalPath": "reference-original/corpus/documents/QC-D0277D2B.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QC-D615A9457B_inspection.pdf",
+    "sourceSha256": "358b2c0f4bac72891c2ba4569f9d3b9cbfe22a8b03c1ec239847162ceb741582",
+    "originalPath": "reference-original/corpus/documents/QC-D615A9457B_inspection.pdf",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QC-D848598A16_inspection.pdf",
+    "sourceSha256": "0710cb65411a2c53dab5646d1e8c3346602bc69503225a8100e5adb25ed035a1",
+    "originalPath": "reference-original/corpus/documents/QC-D848598A16_inspection.pdf",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QC-EF4C9F1E1D_inspection.pdf",
+    "sourceSha256": "214f43bc38004eeaf867c352fe5cfca7168913255769073b2d75a28f2551d97c",
+    "originalPath": "reference-original/corpus/documents/QC-EF4C9F1E1D_inspection.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QX-D10H_spec.pdf",
+    "sourceSha256": "d3e0bea0f48f13fec0867dd1ffb1e6ebe0017173c0a7daacbe940f3436be54ee",
+    "originalPath": "reference-original/corpus/documents/QX-D10H_spec.pdf",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QX-D12H_spec.pdf",
+    "sourceSha256": "220def4518e7ce7d94d022ccfe966ccfc03f3438f965c31ab77f1e2f651ba88c",
+    "originalPath": "reference-original/corpus/documents/QX-D12H_spec.pdf",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QX-D8H_spec.pdf",
+    "sourceSha256": "6c9d80c83991455ed2298ef6e29aa2236191ad65f5a3633ea6c6e9d26cc81072",
+    "originalPath": "reference-original/corpus/documents/QX-D8H_spec.pdf",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/QX-D9H_spec.pdf",
+    "sourceSha256": "0e62cd5e43dc0a66a888ee43a4fc8e7cfa9843eee9a3cb2e0f7b8194aed86c8a",
+    "originalPath": "reference-original/corpus/documents/QX-D9H_spec.pdf",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/sales_fulfilment_sheet.pdf",
+    "sourceSha256": "553a84abacb3b96f1c2851d91e8d7eda89c4c5558de7bc3f4cb3794e24dc3ab5",
+    "originalPath": "reference-original/corpus/documents/sales_fulfilment_sheet.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SHIP-02AB222843_loading.pdf",
+    "sourceSha256": "76a01ed374ca083a40a04f05f7536396fe70a0ca8d20327c1eaf384d863c7b4d",
+    "originalPath": "reference-original/corpus/documents/SHIP-02AB222843_loading.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/SHIP-02AB222843_waybill.pdf",
+    "sourceSha256": "1230b058135f3922c9c02e2a43f33bc888ea05079b29cccaac384c4ea796cb48",
+    "originalPath": "reference-original/corpus/documents/SHIP-02AB222843_waybill.pdf",
+    "derivedFor": [
+      "ENT-EAE985EA"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SHIP-141D2CBEF4_loading.pdf",
+    "sourceSha256": "7fba9a56a7138e60b773164b16b6edabae295cb14ae7e56f7c33f2987e8fa091",
+    "originalPath": "reference-original/corpus/documents/SHIP-141D2CBEF4_loading.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/SHIP-141D2CBEF4_waybill.pdf",
+    "sourceSha256": "bd53bdc3b2778a0ff129ffb26c902526912ceceb1213b1fd46c4cc21fd298a00",
+    "originalPath": "reference-original/corpus/documents/SHIP-141D2CBEF4_waybill.pdf",
+    "derivedFor": [
+      "ENT-45814C3D08"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SHIP-45CC172DD2_loading.pdf",
+    "sourceSha256": "b05c263093d6fdb2bd7f5d5ad64ba9b324b921c1529209dfbc5c8e1840f0d4aa",
+    "originalPath": "reference-original/corpus/documents/SHIP-45CC172DD2_loading.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/SHIP-45CC172DD2_waybill.pdf",
+    "sourceSha256": "6f5795cc5da65a46e6e28aa160ae5ec989e30e4ba5051d14e653f4e479002cc4",
+    "originalPath": "reference-original/corpus/documents/SHIP-45CC172DD2_waybill.pdf",
+    "derivedFor": [
+      "ENT-EAE985EA"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SHIP-588FD624B6_loading.pdf",
+    "sourceSha256": "5a926d9203dda3a961623e4bb53ae9381b60ee9d33d421e37d7a69d1096f3c21",
+    "originalPath": "reference-original/corpus/documents/SHIP-588FD624B6_loading.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/SHIP-588FD624B6_waybill.pdf",
+    "sourceSha256": "cc82c17b075af40acdc0da246a3ae0ba64e62c3f13c127b83f1e7851c4eeb206",
+    "originalPath": "reference-original/corpus/documents/SHIP-588FD624B6_waybill.pdf",
+    "derivedFor": [
+      "ENT-EAE985EA"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SHIP-5A00F4D255_waybill.pdf",
+    "sourceSha256": "eee81f2e7031e2f503c479a0d153d88179ff5fb31f733448eb45e2d9557340d6",
+    "originalPath": "reference-original/corpus/documents/SHIP-5A00F4D255_waybill.pdf",
+    "derivedFor": [
+      "ENT-45814C3D08"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SHIP-8259EC15A3_loading.pdf",
+    "sourceSha256": "c9fcb9ecba3490f4c1a83ae84fda9d5ac478879799b48a26572a17cca9907bbd",
+    "originalPath": "reference-original/corpus/documents/SHIP-8259EC15A3_loading.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/SHIP-8259EC15A3_waybill.pdf",
+    "sourceSha256": "1b7a9a14ac2372aa2ac14809dafb012fcb1cf8ceefae03431a3735a99b36e08e",
+    "originalPath": "reference-original/corpus/documents/SHIP-8259EC15A3_waybill.pdf",
+    "derivedFor": [
+      "ENT-EAE985EA"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SHIP-8589F62C3E_loading.pdf",
+    "sourceSha256": "b040627f901e8a5d227f3735e30daa97d9f8ebdfcea6734632a125082a18833f",
+    "originalPath": "reference-original/corpus/documents/SHIP-8589F62C3E_loading.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/SHIP-8589F62C3E_waybill.pdf",
+    "sourceSha256": "b65a0c1e292df2c11f7b6a6037775f5a4bf4a0e13170c2f5970201d5ff909e89",
+    "originalPath": "reference-original/corpus/documents/SHIP-8589F62C3E_waybill.pdf",
+    "derivedFor": [
+      "ENT-EAE985EA"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SHIP-AB09D1A767_loading.pdf",
+    "sourceSha256": "3c59d543b55faac8bd103ebb79ca6690cd096e3a1e40278bb3a1982cbf2f4218",
+    "originalPath": "reference-original/corpus/documents/SHIP-AB09D1A767_loading.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/SHIP-AB09D1A767_waybill.pdf",
+    "sourceSha256": "b2d510d371856c9899d464450b975b3aecc7a4f277f080f111041ad9f5dab469",
+    "originalPath": "reference-original/corpus/documents/SHIP-AB09D1A767_waybill.pdf",
+    "derivedFor": [
+      "ENT-EAE985EA"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SHIP-CFE86DCD7C_loading.pdf",
+    "sourceSha256": "9bfabfafa9b30d1fdc35d758e6721b56eb3c032d0aec1cf1b43dea121d8ed677",
+    "originalPath": "reference-original/corpus/documents/SHIP-CFE86DCD7C_loading.pdf",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/documents/SHIP-CFE86DCD7C_waybill.pdf",
+    "sourceSha256": "d0b03b1ee0f5a94c022050f80f326ce4586699b2f0055ec71593ef3a28eab9a7",
+    "originalPath": "reference-original/corpus/documents/SHIP-CFE86DCD7C_waybill.pdf",
+    "derivedFor": [
+      "ENT-D484CDE8C3"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SHIP-F6A549ADBB_waybill.pdf",
+    "sourceSha256": "b7a4fe31513d330169c4fd64f5a23c11d8ec3d9bc7e1bd70e199e2774353b9af",
+    "originalPath": "reference-original/corpus/documents/SHIP-F6A549ADBB_waybill.pdf",
+    "derivedFor": [
+      "ENT-D484CDE8C3"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SO-0A59F48F03_fulfilment.pdf",
+    "sourceSha256": "846795fe68833b2a20b03a5b85f940a061f7a17d26cc516b0af26135249d953d",
+    "originalPath": "reference-original/corpus/documents/SO-0A59F48F03_fulfilment.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SO-499769FD0E_fulfilment.pdf",
+    "sourceSha256": "438e5bfbdac2bad5082afad4ae1afddb473c3ac96c042759162587f9db1db476",
+    "originalPath": "reference-original/corpus/documents/SO-499769FD0E_fulfilment.pdf",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SO-B87131D81B_fulfilment.pdf",
+    "sourceSha256": "3adc1a0a22e66780a27f841fab59ff53669068e947753328d2f1ed2c125f9ef7",
+    "originalPath": "reference-original/corpus/documents/SO-B87131D81B_fulfilment.pdf",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SO-D862B3BEA6_fulfilment.pdf",
+    "sourceSha256": "ed7e687852c2134529ea26c7e46dc779c1dcd2d62e3b3bff09b5af110e619596",
+    "originalPath": "reference-original/corpus/documents/SO-D862B3BEA6_fulfilment.pdf",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SO-E9434C642C_fulfilment.pdf",
+    "sourceSha256": "b76ae5a6872b2567d57bfe3db31ed610544f680b057cef93a331a5e1e441eca6",
+    "originalPath": "reference-original/corpus/documents/SO-E9434C642C_fulfilment.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SO-F9DCBD5E07_fulfilment.pdf",
+    "sourceSha256": "971730506eb8b5943087041df1665563d43ddf0da6a37ad1cd7ca24efd8fc60b",
+    "originalPath": "reference-original/corpus/documents/SO-F9DCBD5E07_fulfilment.pdf",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SO-FC96705ED2_fulfilment.pdf",
+    "sourceSha256": "6a04cef54045d5d9bc4fd408b497c6ed8703cf31870d9e792483820f394039ed",
+    "originalPath": "reference-original/corpus/documents/SO-FC96705ED2_fulfilment.pdf",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/supplier_follow_sheet.pdf",
+    "sourceSha256": "ce76d32dd97715fac053c4954a735d3a58d23f11b1aff6e0b076c0429ef582ea",
+    "originalPath": "reference-original/corpus/documents/supplier_follow_sheet.pdf",
+    "derivedFor": [
+      "ENT-5264A0E6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/supplier_shift_ENT-5264A0E6.txt",
+    "sourceSha256": "a912d957b4d4c67fd0ffc54355a02803168b09404eabaa86c450da44696abbec",
+    "originalPath": "reference-original/corpus/documents/supplier_shift_ENT-5264A0E6.txt",
+    "derivedFor": [
+      "ENT-5264A0E6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/supplier_shift_ENT-56F440A45E.txt",
+    "sourceSha256": "719db93f1179d5277dbdc0808a5784def46ad2cc90d4ea89a424d390aa3027f8",
+    "originalPath": "reference-original/corpus/documents/supplier_shift_ENT-56F440A45E.txt",
+    "derivedFor": [
+      "ENT-56F440A45E"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/supplier_shift_ENT-5A12ACD3A2.txt",
+    "sourceSha256": "bc3675d7fa3b260d863e826c3ecf186db3df82d02da5a6abd9b501a9a8e0c81d",
+    "originalPath": "reference-original/corpus/documents/supplier_shift_ENT-5A12ACD3A2.txt",
+    "derivedFor": [
+      "ENT-5A12ACD3A2"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/supplier_shift_ENT-7A8A504B85.txt",
+    "sourceSha256": "e7485123b375e2da72076a522d9a44ff41619f4548d0681ec64cd438d1fe4379",
+    "originalPath": "reference-original/corpus/documents/supplier_shift_ENT-7A8A504B85.txt",
+    "derivedFor": [
+      "ENT-7A8A504B85"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/supplier_shift_ENT-9030B5D9C6.txt",
+    "sourceSha256": "3b395299d16d35aaaf21e8e1ad19e084585691e59fd30693dfc855916a330e1a",
+    "originalPath": "reference-original/corpus/documents/supplier_shift_ENT-9030B5D9C6.txt",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/supplier_shift_ENT-C9186A2F5D.txt",
+    "sourceSha256": "06f0b0ad04317a009de25c14070e88e0a4b1dc814e611f13b16dde9079da1a87",
+    "originalPath": "reference-original/corpus/documents/supplier_shift_ENT-C9186A2F5D.txt",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-21FD654093_field_note.txt",
+    "sourceSha256": "ab70aa5e41e9ffe369329083d0d073e6755ed08b81dd3b94059025d0486f243e",
+    "originalPath": "reference-original/corpus/documents/SVC-21FD654093_field_note.txt",
+    "derivedFor": [
+      "ENT-24B92FF7B5"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-21FD654093_service.pdf",
+    "sourceSha256": "2345cb71d2b5923984a79d5d1e241d44c4c8907b1d9f004af145a11bafa6ca33",
+    "originalPath": "reference-original/corpus/documents/SVC-21FD654093_service.pdf",
+    "derivedFor": [
+      "ENT-24B92FF7B5"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-233ECF186F_field_note.txt",
+    "sourceSha256": "4887533693bd5249ffdc4f7def9dd0a66e3c4bee551317ea278f2e21f1e216ec",
+    "originalPath": "reference-original/corpus/documents/SVC-233ECF186F_field_note.txt",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-233ECF186F_service.pdf",
+    "sourceSha256": "6047d9822181e90707392209b8e1f7c206adb8d66bbfd1a8c05fe96db2d42718",
+    "originalPath": "reference-original/corpus/documents/SVC-233ECF186F_service.pdf",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-242654EF8D_field_note.txt",
+    "sourceSha256": "f778311bcd9cc309be53b73f770f16084d26de92e3de70fbabbf4188681dc708",
+    "originalPath": "reference-original/corpus/documents/SVC-242654EF8D_field_note.txt",
+    "derivedFor": [
+      "ENT-24B92FF7B5"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-242654EF8D_service.pdf",
+    "sourceSha256": "90f35b03503356dbac01033ba93ffeb853564dc5b5d5e862d687dfd740255e7a",
+    "originalPath": "reference-original/corpus/documents/SVC-242654EF8D_service.pdf",
+    "derivedFor": [
+      "ENT-24B92FF7B5"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-24C88F15ED_field_note.txt",
+    "sourceSha256": "bd7d4031d0980b291f109d6bd5449fb26863a5b786c6ada4353ebd58a62508ad",
+    "originalPath": "reference-original/corpus/documents/SVC-24C88F15ED_field_note.txt",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-24C88F15ED_service.pdf",
+    "sourceSha256": "21e828841b128d8aaccfb3ce446a6cedbd71856ee87bbcce3987d1dbb73102c3",
+    "originalPath": "reference-original/corpus/documents/SVC-24C88F15ED_service.pdf",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-2C7AB5D6D7_field_note.txt",
+    "sourceSha256": "65e1cb28c3157d3abc6a29cbd60776b264f7a1e26c06e4e942de2b6584bba9cc",
+    "originalPath": "reference-original/corpus/documents/SVC-2C7AB5D6D7_field_note.txt",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-2C7AB5D6D7_service.pdf",
+    "sourceSha256": "8f65342ccf6ac4bb1a242f4e4779ce0652f7a494fdefa0bfd91e8f7cbe1557e2",
+    "originalPath": "reference-original/corpus/documents/SVC-2C7AB5D6D7_service.pdf",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-6129E250B2_field_note.txt",
+    "sourceSha256": "a060051322f5206f3a39a7120f91fe9c3e130b499d14803362aa02aec9891088",
+    "originalPath": "reference-original/corpus/documents/SVC-6129E250B2_field_note.txt",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-6129E250B2_service.pdf",
+    "sourceSha256": "48a0da3224207179860c00362dd35c6f4e02bb63ffcd77f340eff8e8de2436b8",
+    "originalPath": "reference-original/corpus/documents/SVC-6129E250B2_service.pdf",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-85FF29C23A_field_note.txt",
+    "sourceSha256": "1b568c250f11f1a60336a1f5487d783b65bb4e1a7b2d83a37d5c2f9ee1ac49fd",
+    "originalPath": "reference-original/corpus/documents/SVC-85FF29C23A_field_note.txt",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-85FF29C23A_service.pdf",
+    "sourceSha256": "e7b284c29830164fc09a42ed3e470f4cc825efbb3168a3cca45b2f53a6ef01b0",
+    "originalPath": "reference-original/corpus/documents/SVC-85FF29C23A_service.pdf",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-8ABE67F510_field_note.txt",
+    "sourceSha256": "8c819a8627da0eaf4309f80ab4d311c5f9aaabfea6538a56a1b793450a633dba",
+    "originalPath": "reference-original/corpus/documents/SVC-8ABE67F510_field_note.txt",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-8ABE67F510_service.pdf",
+    "sourceSha256": "fce7d55afe17bb2b90489f8cd589e4569349e784188be020e7ad259dca7366fe",
+    "originalPath": "reference-original/corpus/documents/SVC-8ABE67F510_service.pdf",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-91B2AC3160_field_note.txt",
+    "sourceSha256": "ef1178349a06d3ce0cedf3dde02f2d6ad3428b8b3184ab0d46a875695864ee6b",
+    "originalPath": "reference-original/corpus/documents/SVC-91B2AC3160_field_note.txt",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-91B2AC3160_service.pdf",
+    "sourceSha256": "04dd0f783c73725ad2e7ae1d5ffaffcbf0490720f3e3c058cc2feb87781dd872",
+    "originalPath": "reference-original/corpus/documents/SVC-91B2AC3160_service.pdf",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-9FFEF14FA5_field_note.txt",
+    "sourceSha256": "4d6b7e33ba46e20fdb86f4d6e1606ab69be6cd4218a35c8f382a3fd9dcf3bd40",
+    "originalPath": "reference-original/corpus/documents/SVC-9FFEF14FA5_field_note.txt",
+    "derivedFor": [
+      "ENT-24B92FF7B5"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-9FFEF14FA5_service.pdf",
+    "sourceSha256": "21a5071c6e4c5b4ad81d2161042cb436f3f96365fd4a8fd0826c5e64998ab78d",
+    "originalPath": "reference-original/corpus/documents/SVC-9FFEF14FA5_service.pdf",
+    "derivedFor": [
+      "ENT-24B92FF7B5"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-A562680A.txt",
+    "sourceSha256": "8765e95c156c20a499ae04fc10756f9230ceb6cc7dda3fc5375e413d364840ee",
+    "originalPath": "reference-original/corpus/documents/SVC-A562680A.txt",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-B001DCAA.txt",
+    "sourceSha256": "897d734d1dcad5b33ae8c1a15ee05c9294179c5e74afec5161ad34886b686e02",
+    "originalPath": "reference-original/corpus/documents/SVC-B001DCAA.txt",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-CE70038F.txt",
+    "sourceSha256": "0d494118ccde862124d524a6eebbe4dc4c54cad4ef2d2a2a30f1cbe4f4c4530d",
+    "originalPath": "reference-original/corpus/documents/SVC-CE70038F.txt",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-F2537E5F63_field_note.txt",
+    "sourceSha256": "ceb6aa9b81d8f7a486c751213091da5679ae5d5881037f1d68be7b417638f0b5",
+    "originalPath": "reference-original/corpus/documents/SVC-F2537E5F63_field_note.txt",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-F2537E5F63_service.pdf",
+    "sourceSha256": "4db13b8dfe3f83c3e7556ab889a3b50b3775a20586090e9b3e0069b94e8ede24",
+    "originalPath": "reference-original/corpus/documents/SVC-F2537E5F63_service.pdf",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-F93A780E1E_field_note.txt",
+    "sourceSha256": "dab9e45c20cef6489452ad0b6d87c7c375fac62011419f8ac423122f108b08b9",
+    "originalPath": "reference-original/corpus/documents/SVC-F93A780E1E_field_note.txt",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SVC-F93A780E1E_service.pdf",
+    "sourceSha256": "13ddfb099901752f50e9ffd326666c384ad7de78c902a6a39c94d2ce410d4892",
+    "originalPath": "reference-original/corpus/documents/SVC-F93A780E1E_service.pdf",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SWO-03F1B02D0A_traveler.pdf",
+    "sourceSha256": "3e1ab33f96adc3c28bd5659cebb0a9f2fc58b048414b938b6f440603a38a5dce",
+    "originalPath": "reference-original/corpus/documents/SWO-03F1B02D0A_traveler.pdf",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SWO-16C97E24C6_traveler.pdf",
+    "sourceSha256": "9d0ee301c33c1ce5f3f736993ced1b0b6ef3a3ffcbd9cd65c64be466dc963b2a",
+    "originalPath": "reference-original/corpus/documents/SWO-16C97E24C6_traveler.pdf",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SWO-55C874A644_traveler.pdf",
+    "sourceSha256": "00e84fa05d84d3f479087b8ed2b01e034965aac2eefb65edde4514de1c6680b8",
+    "originalPath": "reference-original/corpus/documents/SWO-55C874A644_traveler.pdf",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SWO-814DA763FC_traveler.pdf",
+    "sourceSha256": "cbe72f2072b99fdceef6062792f8055c6919c4406bd135e7b0462111d908937b",
+    "originalPath": "reference-original/corpus/documents/SWO-814DA763FC_traveler.pdf",
+    "derivedFor": [
+      "ENT-7A8A504B85"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SWO-C4AE8918EA_traveler.pdf",
+    "sourceSha256": "686b968adf38e223cba5f56940950a4c850b2f7d34daafd67d72cdd1e78a8072",
+    "originalPath": "reference-original/corpus/documents/SWO-C4AE8918EA_traveler.pdf",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SWO-C7A5BAE0AB_traveler.pdf",
+    "sourceSha256": "dd664c6b8dfc51efa18872a1e2506922f2bd2a2f3bf722c03a246294347f7f93",
+    "originalPath": "reference-original/corpus/documents/SWO-C7A5BAE0AB_traveler.pdf",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SWO-CF13ED9453_traveler.pdf",
+    "sourceSha256": "cb102ad17eef6dd7984fcf8276a3e599a4a6edc5fc887ab917fddfde4e45f69f",
+    "originalPath": "reference-original/corpus/documents/SWO-CF13ED9453_traveler.pdf",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SWO-DF364E7814_traveler.pdf",
+    "sourceSha256": "7179945b2e7fafafef07a4cf9d1d9dfa07b68efc71e774205c3720dac625d936",
+    "originalPath": "reference-original/corpus/documents/SWO-DF364E7814_traveler.pdf",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SWO-E6408ED289_traveler.pdf",
+    "sourceSha256": "a1a31fab8021b23e4e9370c42f3b82bd5ae91527f04e08240c884ed2294a5016",
+    "originalPath": "reference-original/corpus/documents/SWO-E6408ED289_traveler.pdf",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/SWO-EEA0A46AA9_traveler.pdf",
+    "sourceSha256": "28677f2d9cfb30e06c345d1254e760fef13ee01f79a30768152e020d3dd09051",
+    "originalPath": "reference-original/corpus/documents/SWO-EEA0A46AA9_traveler.pdf",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/transport_waybills.pdf",
+    "sourceSha256": "6026e6722d66ba903a2e7816572d62bddd86011f194f1eb4b74d519467c52ed1",
+    "originalPath": "reference-original/corpus/documents/transport_waybills.pdf",
+    "derivedFor": [
+      "ENT-EAE985EA"
+    ]
+  },
+  {
+    "sourcePath": "corpus/documents/warehouse_packing_sheet.pdf",
+    "sourceSha256": "64da7da28ee8ec1a95fc1dcf90e4cbd6ff0e188fe3d657b5e12c76ea4640d9a2",
+    "originalPath": "reference-original/corpus/documents/warehouse_packing_sheet.pdf",
+    "derivedFor": [
+      "ENT-ACC079A8"
+    ]
+  },
+  {
+    "sourcePath": "corpus/drawings/PART-0B4370A34F_A.svg",
+    "sourceSha256": "cdcbf86174e7cacebae61be3dce310a94f1d0ced967e7c5b65d41b2a2bc4d195",
+    "originalPath": "reference-original/corpus/drawings/PART-0B4370A34F_A.svg",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/drawings/PART-12051784BC_A.svg",
+    "sourceSha256": "d6cca0d6d2c08140ebde822d6a0c47bae40cbad0277a7d10f242c1c806f1a295",
+    "originalPath": "reference-original/corpus/drawings/PART-12051784BC_A.svg",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/drawings/PART-1653221B46_A.svg",
+    "sourceSha256": "a92b55f354fd23a0583fd462ec05e03bee85e3847f8dd1cc52d43e0a6824ee5d",
+    "originalPath": "reference-original/corpus/drawings/PART-1653221B46_A.svg",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/drawings/PART-2263E215EC_A.svg",
+    "sourceSha256": "c9650ab3011a261056d6611c8181c73bda8cecd14c30c0cef088a85bcffb3e29",
+    "originalPath": "reference-original/corpus/drawings/PART-2263E215EC_A.svg",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/drawings/PART-65D4883A9C_A.svg",
+    "sourceSha256": "9a26f9990de9c347a15f42f1b8148734c6721741e19a377bd184ba7daeac9084",
+    "originalPath": "reference-original/corpus/drawings/PART-65D4883A9C_A.svg",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/drawings/PART-6E832CFA_A.svg",
+    "sourceSha256": "d520b511af1bc4d23ac81b30011258e7f26b7dbb8cf609837268297677776122",
+    "originalPath": "reference-original/corpus/drawings/PART-6E832CFA_A.svg",
+    "derivedFor": [
+      "ENT-5264A0E6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/drawings/PART-732A1F05_A.svg",
+    "sourceSha256": "b9907bb76ef3e01f99f5e1384575fac34bcb32fe4271919cf32340ae776b478d",
+    "originalPath": "reference-original/corpus/drawings/PART-732A1F05_A.svg",
+    "derivedFor": [
+      "ENT-5264A0E6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/drawings/PART-95189A0D60_A.svg",
+    "sourceSha256": "078475dea180056bea85aeb73469f4bddf28a482770cde8884f8229a98d2f735",
+    "originalPath": "reference-original/corpus/drawings/PART-95189A0D60_A.svg",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/drawings/PART-9C8787858E_A.svg",
+    "sourceSha256": "90fe4cfcc2417c6c97be52d1eb8ea246995b7bc63524193ec8c51ab7f3010616",
+    "originalPath": "reference-original/corpus/drawings/PART-9C8787858E_A.svg",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/drawings/PART-C7C47199B7_A.svg",
+    "sourceSha256": "61d6bc91d3c3da346aaef8e507ef753ffe77cdd4189a0cbb19f0eb9eaa0b15ec",
+    "originalPath": "reference-original/corpus/drawings/PART-C7C47199B7_A.svg",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/drawings/PART-C834B49542_A.svg",
+    "sourceSha256": "03e4f469b47eede06a4d83b4aaa29f4be771bd8a6540a2e964f670c11a770f7f",
+    "originalPath": "reference-original/corpus/drawings/PART-C834B49542_A.svg",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/drawings/PART-D71A2EEA9A_A.svg",
+    "sourceSha256": "524bb8240e717137e72148aafd9eeb3d349d8008dd26699fec3710fdab5811ef",
+    "originalPath": "reference-original/corpus/drawings/PART-D71A2EEA9A_A.svg",
+    "derivedFor": [
+      "ENT-7A8A504B85"
+    ]
+  },
+  {
+    "sourcePath": "corpus/drawings/PART-E955D3FFC6_A.svg",
+    "sourceSha256": "e98bb6f87bcd09b0989dfa2282e5d9c662e659ef2f5a71ab94cb2aa241f6a2ba",
+    "originalPath": "reference-original/corpus/drawings/PART-E955D3FFC6_A.svg",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/drawings/PART-F2E4A7224C_A.svg",
+    "sourceSha256": "6f1726c6d1e8db0962f74a911455d084ca61669ff797ca1924ca6d361ece3d5b",
+    "originalPath": "reference-original/corpus/drawings/PART-F2E4A7224C_A.svg",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/drawings/PART-FC46BD0E_A.svg",
+    "sourceSha256": "19eee45403d7d2cc5708eab750d6456d2d975f4a0ced2ccbb69c0758737c67b1",
+    "originalPath": "reference-original/corpus/drawings/PART-FC46BD0E_A.svg",
+    "derivedFor": [
+      "ENT-5264A0E6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/AC_structure_comparison.png",
+    "sourceSha256": "ee33ac185ec55a095d75261073abc1e95f6585e42b90519a96098a076b29050e",
+    "originalPath": "reference-original/corpus/images/AC_structure_comparison.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/inspection_annotation.png",
+    "sourceSha256": "3e4c4692e7638290c61ad69101d9e4de1cbf50b3429865c2052cbbd13accf503",
+    "originalPath": "reference-original/corpus/images/inspection_annotation.png",
+    "derivedFor": [
+      "ENT-5264A0E6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/PART-6E832CFA_A.png",
+    "sourceSha256": "0ebb573015595f4e41d4f1e93f1428b5774a2a1ce4d02f9a56f496ab973983a3",
+    "originalPath": "reference-original/corpus/images/PART-6E832CFA_A.png",
+    "derivedFor": [
+      "ENT-5264A0E6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/PART-732A1F05_A.png",
+    "sourceSha256": "f61cba19adff45a98056195d3410be8fce2aae346dbaa781ca5b3e03ea971ea7",
+    "originalPath": "reference-original/corpus/images/PART-732A1F05_A.png",
+    "derivedFor": [
+      "ENT-5264A0E6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/PART-FC46BD0E_A.png",
+    "sourceSha256": "c7bb42ca125b4ee2beebc2722b122097899e30d69ed754744898b967bd28eea1",
+    "originalPath": "reference-original/corpus/images/PART-FC46BD0E_A.png",
+    "derivedFor": [
+      "ENT-5264A0E6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/part_PART-0B4370A34F_photo.png",
+    "sourceSha256": "584d9d85c30b0e274ed855b2bb70701fad7e25486359b603eccab3c7b7f0b6ca",
+    "originalPath": "reference-original/corpus/images/part_PART-0B4370A34F_photo.png",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/part_PART-12051784BC_photo.png",
+    "sourceSha256": "5e0379130c47553eb7a5f934738b29094d6887d3856f48c6ccae006970f2650d",
+    "originalPath": "reference-original/corpus/images/part_PART-12051784BC_photo.png",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/part_PART-15C568A2D3_photo.png",
+    "sourceSha256": "a2075a9550cb992015f59af2a9cbfcb0280ec738caf01028aae3792e070f84bc",
+    "originalPath": "reference-original/corpus/images/part_PART-15C568A2D3_photo.png",
+    "derivedFor": [
+      "ENT-FB75B39088"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/part_PART-1653221B46_photo.png",
+    "sourceSha256": "236c371cd823f2ff2852cf559b64a4548a2fc53b65d9ed74f32ddc59862f8a08",
+    "originalPath": "reference-original/corpus/images/part_PART-1653221B46_photo.png",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/part_PART-2263E215EC_photo.png",
+    "sourceSha256": "1cce1f414cf6cdcefe467448137e0229ea158ac95814334e89fa2b8e5ac53c7d",
+    "originalPath": "reference-original/corpus/images/part_PART-2263E215EC_photo.png",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/part_PART-65D4883A9C_photo.png",
+    "sourceSha256": "c0d13e2eb01152cb8065ee49ac9d7aa914b444e5efb677718d6f9e35ab7b22e2",
+    "originalPath": "reference-original/corpus/images/part_PART-65D4883A9C_photo.png",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/part_PART-6D1A5D54AA_photo.png",
+    "sourceSha256": "1ff0833c269e05500b08d1733c3c588d63745b0adcfd099f804ab89b585ae797",
+    "originalPath": "reference-original/corpus/images/part_PART-6D1A5D54AA_photo.png",
+    "derivedFor": [
+      "ENT-5A12ACD3A2"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/part_PART-94AE303CF0_photo.png",
+    "sourceSha256": "c0693dedf12725c86eda79d81ab1872e3b9c0afe64db99e9f7f38936d012dd30",
+    "originalPath": "reference-original/corpus/images/part_PART-94AE303CF0_photo.png",
+    "derivedFor": [
+      "ENT-FB75B39088"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/part_PART-95189A0D60_photo.png",
+    "sourceSha256": "d06bce4e26d24b6dc805cf371ca83c330d6877383db027cca336d202c91e85b7",
+    "originalPath": "reference-original/corpus/images/part_PART-95189A0D60_photo.png",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/part_PART-9C8787858E_photo.png",
+    "sourceSha256": "9c1bf6b0bbc28994993a56cf5f862ea4ba47e8c7e51c3ed73bd9fe8d2526f194",
+    "originalPath": "reference-original/corpus/images/part_PART-9C8787858E_photo.png",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/part_PART-C7C47199B7_photo.png",
+    "sourceSha256": "34d37c7414b23ecc5fd6b55582d5fb13e1232f16e717ca31e2aec28f2d9a05f0",
+    "originalPath": "reference-original/corpus/images/part_PART-C7C47199B7_photo.png",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/part_PART-C834B49542_photo.png",
+    "sourceSha256": "9473cd088397f2f9e4eec70188de199790a4b967176dd75f8e1ac7303d46d4d5",
+    "originalPath": "reference-original/corpus/images/part_PART-C834B49542_photo.png",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/part_PART-D71A2EEA9A_photo.png",
+    "sourceSha256": "8ba6eba05d4c409f422ecb24f6b7c16596cf5aa2a4151cf8c0ecd4fa88bd37bd",
+    "originalPath": "reference-original/corpus/images/part_PART-D71A2EEA9A_photo.png",
+    "derivedFor": [
+      "ENT-7A8A504B85"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/part_PART-E955D3FFC6_photo.png",
+    "sourceSha256": "28c373e9dad6bccd32151a2e89fbfc90de563129dfad11ccae81f54798f879c5",
+    "originalPath": "reference-original/corpus/images/part_PART-E955D3FFC6_photo.png",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/part_PART-F2E4A7224C_photo.png",
+    "sourceSha256": "10951cecb11d6f53000edabe4486a222ecf7d5fdb31c27d5b436700904042708",
+    "originalPath": "reference-original/corpus/images/part_PART-F2E4A7224C_photo.png",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/part_PART-FCC50AE34A_photo.png",
+    "sourceSha256": "af928e13d48defe60402fb18917113cc53a5fe49ea37be9111a7ba7c5ddecf3d",
+    "originalPath": "reference-original/corpus/images/part_PART-FCC50AE34A_photo.png",
+    "derivedFor": [
+      "ENT-FB75B39088"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_A26_detail.png",
+    "sourceSha256": "f0693efbd6221a710e392ec75146cd266257a58b234fbbe2dc24742c21483519",
+    "originalPath": "reference-original/corpus/images/product_A26_detail.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_A26_main.jpg",
+    "sourceSha256": "54568ffe806ec636a748ea913a15d9b7b61b817ceb8eb797d6f0580ecdf32efb",
+    "originalPath": "reference-original/corpus/images/product_A26_main.jpg",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_A35_detail.png",
+    "sourceSha256": "215c8f53fcaccb6b4ea94a348f4ad0c6ae18d741712e150f53a22937ad46eb02",
+    "originalPath": "reference-original/corpus/images/product_A35_detail.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_A50_detail.png",
+    "sourceSha256": "5bdf6117a0983d4c75141bbbd3989f33f4bf4e9d56b947f5c38c4389fccbeae2",
+    "originalPath": "reference-original/corpus/images/product_A50_detail.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_A50_main.jpg",
+    "sourceSha256": "cf9571cc6f4e071e8875246cb0f42ee5e536da5c1f758e079371fa114e45437a",
+    "originalPath": "reference-original/corpus/images/product_A50_main.jpg",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_A51_detail.png",
+    "sourceSha256": "427628f172414e4e67f38c942e51ecdb5b96ec6b4848feccca56c7ecf141f7a7",
+    "originalPath": "reference-original/corpus/images/product_A51_detail.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_A51_main.jpg",
+    "sourceSha256": "1a91800724232b9048e1f634d2d6dec8b0a5e3ec320587b2649a6746205b9d88",
+    "originalPath": "reference-original/corpus/images/product_A51_main.jpg",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_A72_detail.png",
+    "sourceSha256": "66ffdce94b05ede6db03152b59bbe98eb118f75fd20a89d917b8b0ae289825c9",
+    "originalPath": "reference-original/corpus/images/product_A72_detail.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_A90_detail.png",
+    "sourceSha256": "411d2cefbdecd5176274dc5d930e2214a3b1a213518cbe11dc0b735b967a9c7a",
+    "originalPath": "reference-original/corpus/images/product_A90_detail.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_A90_main.jpg",
+    "sourceSha256": "2fc41ebaac4f0a1b6a65b230aeed832b0a9049f1ee292d4864e53b9c5b3186f3",
+    "originalPath": "reference-original/corpus/images/product_A90_main.jpg",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_D10H_detail.png",
+    "sourceSha256": "1217dbfdbcf832e23a654168fa1455e57623e6ed0588b0510c2f0ef8a881ce41",
+    "originalPath": "reference-original/corpus/images/product_D10H_detail.png",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_D10H_main.jpg",
+    "sourceSha256": "77832b5971314ee874e57857aa5fe50533f09a02b8131dd02d8a95a6fc835ad9",
+    "originalPath": "reference-original/corpus/images/product_D10H_main.jpg",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_D12H_detail.png",
+    "sourceSha256": "735f79fd0eba85dcba840ddd031c9e41cd7adb947dcd8e4c75a9d826d16be178",
+    "originalPath": "reference-original/corpus/images/product_D12H_detail.png",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_D12H_main.jpg",
+    "sourceSha256": "f7bc5593c11aab7bcb0723def317a84fbd608744f978782b57bc0c1d5490ead1",
+    "originalPath": "reference-original/corpus/images/product_D12H_main.jpg",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_D7C_detail.png",
+    "sourceSha256": "5114fb60f4be7271dbd9723c52eb8e5768975c1a6c9634f5c32ea92d86b4a76e",
+    "originalPath": "reference-original/corpus/images/product_D7C_detail.png",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_D7C_main.jpg",
+    "sourceSha256": "702408719867d630865a3368b91a962d2467c244416ce867079d829ffbad0874",
+    "originalPath": "reference-original/corpus/images/product_D7C_main.jpg",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_D8H_detail.png",
+    "sourceSha256": "65508bb916618f6f2ad66f37a742ea3b694b2a096260d00dcccf99028d4820c2",
+    "originalPath": "reference-original/corpus/images/product_D8H_detail.png",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_D8H_main.jpg",
+    "sourceSha256": "d5dbd710a707d3172b8d9c4cbb6e589388e279d4c30f750abfa68bcc7e5d59ee",
+    "originalPath": "reference-original/corpus/images/product_D8H_main.jpg",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_D9C_detail.png",
+    "sourceSha256": "1b77fb1d06e7d7e11e04e6e21c28a5c4d5e57643b5ffa8742538a02a97ee5fb2",
+    "originalPath": "reference-original/corpus/images/product_D9C_detail.png",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_D9C_main.jpg",
+    "sourceSha256": "eebe122ffc6220fa235b8705dc22c88cc1b24ad6900ede59f84dee4173159eb0",
+    "originalPath": "reference-original/corpus/images/product_D9C_main.jpg",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_D9H_detail.png",
+    "sourceSha256": "1a46cca0479165204ef3c12774a3e01f24d61969235ec68e272ba7f7659c9d91",
+    "originalPath": "reference-original/corpus/images/product_D9H_detail.png",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_D9H_main.jpg",
+    "sourceSha256": "0d46836f641b485b5d09d055696386bcf212448811078157f1db23c4adffec87",
+    "originalPath": "reference-original/corpus/images/product_D9H_main.jpg",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_Q12F_detail.png",
+    "sourceSha256": "7923d097a8ea67f60efc07a8e980d2143a170bebb7a34d317c532d1f0b421e49",
+    "originalPath": "reference-original/corpus/images/product_Q12F_detail.png",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_Q12F_main.jpg",
+    "sourceSha256": "4bf735c3f5271d02c2940f2283685865ad40ebdd9d05d91e4d488c2f14de3f8d",
+    "originalPath": "reference-original/corpus/images/product_Q12F_main.jpg",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_Q14B_detail.png",
+    "sourceSha256": "f18856e6e1cc6a75ed68003de16a5718844e0865cb93a1f40c64bd6fc2d03269",
+    "originalPath": "reference-original/corpus/images/product_Q14B_detail.png",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_Q14B_main.jpg",
+    "sourceSha256": "a19954d800ebaaeaec86ee6b44ff48607aefdd15d620063b799e7da751ba41ba",
+    "originalPath": "reference-original/corpus/images/product_Q14B_main.jpg",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_Q14F_detail.png",
+    "sourceSha256": "29a36868029d01cd71ab4a8a30d397b4bd072eb63f73240abfb7e5733d88c09e",
+    "originalPath": "reference-original/corpus/images/product_Q14F_detail.png",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_Q14F_main.jpg",
+    "sourceSha256": "d7f1f91e1a9a08a209d358517930323ef9f4ab3b93c25a4bf863ab729fc6ce6c",
+    "originalPath": "reference-original/corpus/images/product_Q14F_main.jpg",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_Q16B_detail.png",
+    "sourceSha256": "d9d0baa003b53762625b8fdd0b1c3d734e640f1e5e3843a18065d36f5d75c6ac",
+    "originalPath": "reference-original/corpus/images/product_Q16B_detail.png",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_Q16B_main.jpg",
+    "sourceSha256": "cbda95d0189562f8d74c5248266186b47aedfb57f872bfc577fabc2bcf65da40",
+    "originalPath": "reference-original/corpus/images/product_Q16B_main.jpg",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_Q6T_detail.png",
+    "sourceSha256": "6d340a5691b5e6121857114843d2fa26c1b9a0979a35627bf004dda4b9240b1a",
+    "originalPath": "reference-original/corpus/images/product_Q6T_detail.png",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_Q6T_main.jpg",
+    "sourceSha256": "a15f47a88855337607f1bf26786a803db954fca127fd89a2eda42b86593103e0",
+    "originalPath": "reference-original/corpus/images/product_Q6T_main.jpg",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_Q8T_detail.png",
+    "sourceSha256": "b7d71d43125303b44b1bc3c853b44f1e21f3b941e49f2397a26ec93fcf81cd15",
+    "originalPath": "reference-original/corpus/images/product_Q8T_detail.png",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_Q8T_main.jpg",
+    "sourceSha256": "a213b7dac293e34586bc1acc2fafa1c893147cb0e6b04ec0f6c423d9d713dd6c",
+    "originalPath": "reference-original/corpus/images/product_Q8T_main.jpg",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_R240_detail.png",
+    "sourceSha256": "6cba5f25f571ed1c1c0bf0b65f81eb997da6f9fe305b48d3224da3f8a1220426",
+    "originalPath": "reference-original/corpus/images/product_R240_detail.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_R240_main.jpg",
+    "sourceSha256": "ddad3bf27f285d6ceecca9be41a07ed66e16c677d6c45762bc4dec907b9a20f9",
+    "originalPath": "reference-original/corpus/images/product_R240_main.jpg",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_R330_detail.png",
+    "sourceSha256": "b65f051987afd99c26c21a04d6af40b49a3e395a310c3c55839ccf136719b4c3",
+    "originalPath": "reference-original/corpus/images/product_R330_detail.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_R360_detail.png",
+    "sourceSha256": "2d9070e05e1484c89420ecb977aacbd750bb79f7c4c6c7aa2096096a46380d14",
+    "originalPath": "reference-original/corpus/images/product_R360_detail.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_R360_main.jpg",
+    "sourceSha256": "bc7c6b653945e87d1dd2ee7dd28f8a0e8eb9be54b1d8e735463c7ac5b0d0509a",
+    "originalPath": "reference-original/corpus/images/product_R360_main.jpg",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_R460_detail.png",
+    "sourceSha256": "042d1bc1f94b308f69b4bbe7506bafbef0ed984e2ec6c0d1560e9aa0bdd843ee",
+    "originalPath": "reference-original/corpus/images/product_R460_detail.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_R460_main.jpg",
+    "sourceSha256": "e25f1217f450ad41e05fbbd45a41c448ed7e64a707f15dff3be4e29dda366dd0",
+    "originalPath": "reference-original/corpus/images/product_R460_main.jpg",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_R500_detail.png",
+    "sourceSha256": "c10d419b5fb16754e2161e50165ac896ee9f65c96d6a320294c012098a786956",
+    "originalPath": "reference-original/corpus/images/product_R500_detail.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_R620_detail.png",
+    "sourceSha256": "a5637c39018094a42320e9c7bba8028ea317c148f2dc95038bca70bb538ade04",
+    "originalPath": "reference-original/corpus/images/product_R620_detail.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_R620_main.jpg",
+    "sourceSha256": "46dd4095c6372812f88bc8f2d29c11cf4c8fd85ac5e541a76b0f5b88a7ec4d1d",
+    "originalPath": "reference-original/corpus/images/product_R620_main.jpg",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_W10_detail.png",
+    "sourceSha256": "28ebf7e3f436a310ff2c1e6c2ed892bc6870c67fdf870f8794a661873462ea42",
+    "originalPath": "reference-original/corpus/images/product_W10_detail.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_W10T_detail.png",
+    "sourceSha256": "51c72b9e179057942923565e7073ca1fe5bac568dfb526aaa935ca8098023bcf",
+    "originalPath": "reference-original/corpus/images/product_W10T_detail.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_W10T_main.jpg",
+    "sourceSha256": "fc6e0c91726f63084ced095b28ec0fff8b64bd0114779c2b137e965ff389e3cb",
+    "originalPath": "reference-original/corpus/images/product_W10T_main.jpg",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_W12F_detail.png",
+    "sourceSha256": "77600766d77908eec2ae11fb156c82ea58128c67687b4c341dfb45ab887a61d2",
+    "originalPath": "reference-original/corpus/images/product_W12F_detail.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_W12F_main.jpg",
+    "sourceSha256": "5cfaf33939d137c903e2dd846db6dda691ae1cecf67e6a250a2ca3cc098d58d7",
+    "originalPath": "reference-original/corpus/images/product_W12F_main.jpg",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_W12T_detail.png",
+    "sourceSha256": "1c3af0c445ddaeb0a51681d8356225742e5bfc6fa29a358178cfa680d1bae091",
+    "originalPath": "reference-original/corpus/images/product_W12T_detail.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_W12T_main.jpg",
+    "sourceSha256": "c3fd92da5c840c4aa5fc9d1fb7e7e20a1dd6720116a8dffb70519548c8c8af92",
+    "originalPath": "reference-original/corpus/images/product_W12T_main.jpg",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_W8_detail.png",
+    "sourceSha256": "7289cdd1ad455c5dd8fa09259b2846c3008ac4ccd71606c28ab827043fae26c4",
+    "originalPath": "reference-original/corpus/images/product_W8_detail.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_W9F_detail.png",
+    "sourceSha256": "f971df89113491f5651631e2f61e04dc74c700d34d1814155dd03282276c457c",
+    "originalPath": "reference-original/corpus/images/product_W9F_detail.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/product_W9F_main.jpg",
+    "sourceSha256": "375ed12645855c72e57cf651fbb14a462201007a11bb2878c8ac7fbcde02b4a4",
+    "originalPath": "reference-original/corpus/images/product_W9F_main.jpg",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scan_01.png",
+    "sourceSha256": "63a0ce2783b4f59e8e89e580c18b7b7b5852ddaa7dfd9cd52e75b4489ee8db0d",
+    "originalPath": "reference-original/corpus/images/scan_01.png",
+    "derivedFor": [
+      "ENT-D4E0265B",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scan_02.png",
+    "sourceSha256": "2dd4f55c28db05eb76aac8f116afc44a210fc35741a9cd209b3c85f7ff9ab5ce",
+    "originalPath": "reference-original/corpus/images/scan_02.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_01.png",
+    "sourceSha256": "3a3149bd2ff5fb0a13e35780251267d3e49bf2df1200a1d508ad2fd8a43d508f",
+    "originalPath": "reference-original/corpus/images/scene_01.png",
+    "derivedFor": [
+      "ENT-5264A0E6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_02.png",
+    "sourceSha256": "1ca5847c0d3b8ee3cf62a171871e4ef2259733a037b5302860b48bfd5eeb4e78",
+    "originalPath": "reference-original/corpus/images/scene_02.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_03.png",
+    "sourceSha256": "4be434cde5d5798e64bd4be4c39033b0c169e5ae80fa2c154232c3c835f6d2ba",
+    "originalPath": "reference-original/corpus/images/scene_03.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_04.png",
+    "sourceSha256": "31d4df93dd0459d72c7cdd993b2d4a6d73e9108d08e3ed9008c7d1b2d1221a69",
+    "originalPath": "reference-original/corpus/images/scene_04.png",
+    "derivedFor": [
+      "ENT-ACC079A8"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_05.png",
+    "sourceSha256": "16d214e20f11def212affb3879aabbf979d1cb18b12110d56bb7edbaba4285dd",
+    "originalPath": "reference-original/corpus/images/scene_05.png",
+    "derivedFor": [
+      "ENT-EAE985EA"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_06.png",
+    "sourceSha256": "ef59dfcee13e5954d4737475d1bacaaf593082c584ca1897420da08af4216f1b",
+    "originalPath": "reference-original/corpus/images/scene_06.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_assembly_A26.png",
+    "sourceSha256": "2202c1145c30e5ad1a4d840e59af43dcfea7ca1c870f36b9ae7dbbaeac114a06",
+    "originalPath": "reference-original/corpus/images/scene_assembly_A26.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_assembly_D10H.png",
+    "sourceSha256": "97ce8ce3819d297d5db60acdd66a106c0d920ca99f18c38f2ff187b4fb45fb17",
+    "originalPath": "reference-original/corpus/images/scene_assembly_D10H.png",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_assembly_Q14F.png",
+    "sourceSha256": "f0eb848dcde2b8aa91e7e8eeab90094357b6c2110022b3315fba370dbaa77764",
+    "originalPath": "reference-original/corpus/images/scene_assembly_Q14F.png",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_assembly_R620.png",
+    "sourceSha256": "1924173cf2cdadc9a7b1469f7a38d1f9e7a4fd15517a363a6a77a200050958da",
+    "originalPath": "reference-original/corpus/images/scene_assembly_R620.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_assembly_W12F.png",
+    "sourceSha256": "ffffc13009199e78364ba7c78d9caaac3ed92150654ac36767c3ed9b6c0a5c91",
+    "originalPath": "reference-original/corpus/images/scene_assembly_W12F.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_curve_01.png",
+    "sourceSha256": "d6d9b5e71264ee0807504302e866c5f04b9a4c060679c9287c2d2619c81fe6cd",
+    "originalPath": "reference-original/corpus/images/scene_curve_01.png",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/images/scene_curve_02.png",
+    "sourceSha256": "5c221b3a4484d828bf6fa4e1a0348a9c0deea70f11019756385dc0f36ba9b4b7",
+    "originalPath": "reference-original/corpus/images/scene_curve_02.png",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/images/scene_incoming_case_Q6T.png",
+    "sourceSha256": "76e0c247b891bd17f363e482defcec45f631f3c8ca503fd8e67e762a7e45c9e2",
+    "originalPath": "reference-original/corpus/images/scene_incoming_case_Q6T.png",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/images/scene_packing_case_R620.png",
+    "sourceSha256": "de2eb9f111ccdbaa1eba9d2e9a37c20104bc513473b21830111f0202179d98e5",
+    "originalPath": "reference-original/corpus/images/scene_packing_case_R620.png",
+    "derivedFor": [
+      "ENT-ACC079A8"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_service_A50.jpg",
+    "sourceSha256": "e85d321c90137e296c9423bb88703180f9254ca23ea638968d6d579a828487f7",
+    "originalPath": "reference-original/corpus/images/scene_service_A50.jpg",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_service_D12H.png",
+    "sourceSha256": "7b5afe95866493ea96d2596ec88cec7f629434964c979a17d2299d478ca870ec",
+    "originalPath": "reference-original/corpus/images/scene_service_D12H.png",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_service_Q14B.png",
+    "sourceSha256": "583a2c042dad2df46725f0166ca09cfa04c021ed0b9cc8656dc69a02ae73a9f5",
+    "originalPath": "reference-original/corpus/images/scene_service_Q14B.png",
+    "derivedFor": [
+      "ENT-24B92FF7B5"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_service_R240.jpg",
+    "sourceSha256": "9f2f719fb237e8705213fc4c4bdc5e34e7c12f6d9dc8b5bd31299864ec5349b2",
+    "originalPath": "reference-original/corpus/images/scene_service_R240.jpg",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_service_W10T.jpg",
+    "sourceSha256": "734bdbf60b88fb6ad7dff16d34ee2a44640324a65803449dd99dc95658d5ad45",
+    "originalPath": "reference-original/corpus/images/scene_service_W10T.jpg",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_supplier_A90.png",
+    "sourceSha256": "108d79f9f09d65a7f69b5933eb965e7fdb37a1f5b70e8ed30654a19782e9043a",
+    "originalPath": "reference-original/corpus/images/scene_supplier_A90.png",
+    "derivedFor": [
+      "ENT-7A8A504B85"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_supplier_D8H.png",
+    "sourceSha256": "35f54a2fcfd8fb4c36134fbfdab2cf03fd997e27fa42cf497ff99fca8a44b2b5",
+    "originalPath": "reference-original/corpus/images/scene_supplier_D8H.png",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_supplier_Q6T.png",
+    "sourceSha256": "0014b62aa7fef49b046d3f97652e2edbc18c4de62e88e632f2b11e4201a654e5",
+    "originalPath": "reference-original/corpus/images/scene_supplier_Q6T.png",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_supplier_R240.png",
+    "sourceSha256": "ccdd2fbad008d0febc296c828f5dc8f60993e90297fd934e7a7db8ff2cad6d7c",
+    "originalPath": "reference-original/corpus/images/scene_supplier_R240.png",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_supplier_W10T.png",
+    "sourceSha256": "2d1bdeca3d6e75469bb1336fa869fe8d5ebe9428c0f018cb0c89908d09bbb437",
+    "originalPath": "reference-original/corpus/images/scene_supplier_W10T.png",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_transport_A50.jpg",
+    "sourceSha256": "fb95a39804b78fbdb58bcfaf5c85fb21860d501a2b43237daae58b1f18d5acdc",
+    "originalPath": "reference-original/corpus/images/scene_transport_A50.jpg",
+    "derivedFor": [
+      "ENT-EAE985EA"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_transport_D9C.jpg",
+    "sourceSha256": "3c2d29881937c6d1747bf7ab15b52c873bec3f9a5d76ecd778d781259061fe80",
+    "originalPath": "reference-original/corpus/images/scene_transport_D9C.jpg",
+    "derivedFor": [
+      "ENT-D484CDE8C3"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_transport_Q8T.jpg",
+    "sourceSha256": "5d7ad85ffe0efdd4a50ea9504b138c778d6330b84e6b0a23e9e713299443f56a",
+    "originalPath": "reference-original/corpus/images/scene_transport_Q8T.jpg",
+    "derivedFor": [
+      "ENT-D484CDE8C3"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_transport_R240.jpg",
+    "sourceSha256": "d9b6b10d25ff55c04db6413884102054faf1aaa3d582af8d9fed709931cdbd27",
+    "originalPath": "reference-original/corpus/images/scene_transport_R240.jpg",
+    "derivedFor": [
+      "ENT-EAE985EA"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_transport_W10T.jpg",
+    "sourceSha256": "076b133e13f64a17c459ed849ea2b6e4f7f304f5f113e981bc27ab95fb055118",
+    "originalPath": "reference-original/corpus/images/scene_transport_W10T.jpg",
+    "derivedFor": [
+      "ENT-EAE985EA"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/scene_warehouse_A51.png",
+    "sourceSha256": "bb97b4097404f6f15ec2bc52de4820066b8e3702e0954bbe66d9a11fa6062cb1",
+    "originalPath": "reference-original/corpus/images/scene_warehouse_A51.png",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/images/scene_warehouse_D12H.png",
+    "sourceSha256": "ee79e148fcf8c5ac14922d647bf17ca18a7ebfa8dfb51fa190fe8f598acf055e",
+    "originalPath": "reference-original/corpus/images/scene_warehouse_D12H.png",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/images/scene_warehouse_Q6T.png",
+    "sourceSha256": "ce6425d06bff495bcf0f7dc844f86607a3595d6fa778d167473af95c623c6e09",
+    "originalPath": "reference-original/corpus/images/scene_warehouse_Q6T.png",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/images/scene_warehouse_R460.png",
+    "sourceSha256": "0bfc0ef07471220b74794e309f2893a6ebd7ed44660afdf79388d27dd7f1f356",
+    "originalPath": "reference-original/corpus/images/scene_warehouse_R460.png",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/images/scene_warehouse_W12T.png",
+    "sourceSha256": "2c6c21c60e932f40be48a2386ab26aa09312226412ec8f7f16f4a9550035fefe",
+    "originalPath": "reference-original/corpus/images/scene_warehouse_W12T.png",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/images/SER-27FDADC489_exact_chart.png",
+    "sourceSha256": "4796e796358a896333ef985f8e323e0a5e04ea2d3929588184f11bbc5dc54ea4",
+    "originalPath": "reference-original/corpus/images/SER-27FDADC489_exact_chart.png",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/SER-363FBFF8.png",
+    "sourceSha256": "a54d244ef2415c4d4be9a5f31a12251b3535497887cb0f53c0d2a38919ecdc73",
+    "originalPath": "reference-original/corpus/images/SER-363FBFF8.png",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/images/SER-3D8B9045.png",
+    "sourceSha256": "113520ea3bb862765a85c40f4b934538759da49922644ed678e37c3e0d118264",
+    "originalPath": "reference-original/corpus/images/SER-3D8B9045.png",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/images/SER-3DAE180AC1_exact_chart.png",
+    "sourceSha256": "aa672366362e2db8371dd16d5191c096548137ce7352cf5188c5d54d68e894a3",
+    "originalPath": "reference-original/corpus/images/SER-3DAE180AC1_exact_chart.png",
+    "derivedFor": [
+      "ENT-24B92FF7B5"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/SER-5B9B4C9E9A_exact_chart.png",
+    "sourceSha256": "3142aa5ff3a3b7b0fd995d9e9f3743c35f3e8d826afcd3524e6d42bff84dfc23",
+    "originalPath": "reference-original/corpus/images/SER-5B9B4C9E9A_exact_chart.png",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/images/SER-5C4637D91F_exact_chart.png",
+    "sourceSha256": "a103b47daa127262cfbeaa042cbb4f231e2ceb3109f68e82fbc6752017544056",
+    "originalPath": "reference-original/corpus/images/SER-5C4637D91F_exact_chart.png",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/images/SER-6BD1CBE7AD_exact_chart.png",
+    "sourceSha256": "47dedda274e18a36a64f43d0e581f2c410693e2b978ab5fa50ead75e54184249",
+    "originalPath": "reference-original/corpus/images/SER-6BD1CBE7AD_exact_chart.png",
+    "derivedFor": [
+      "ENT-24B92FF7B5"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/SER-7D32751D28_exact_chart.png",
+    "sourceSha256": "cbfff83a8f406a92b7de76cddeee88360702ecfd86cfcf0cb5d168e600ed6c20",
+    "originalPath": "reference-original/corpus/images/SER-7D32751D28_exact_chart.png",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/images/SER-8E14495589_exact_chart.png",
+    "sourceSha256": "29feb65d08f0e41d5728760b40d98781a65a7b9c24f542422d4b17f6169de45d",
+    "originalPath": "reference-original/corpus/images/SER-8E14495589_exact_chart.png",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/SER-918A74DE1C_exact_chart.png",
+    "sourceSha256": "772498ecd9ebb62c4802015844ac169de6032747b2c64a5c2ab441038fd6fd6f",
+    "originalPath": "reference-original/corpus/images/SER-918A74DE1C_exact_chart.png",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/images/SER-C7222701.png",
+    "sourceSha256": "f2d20bd7d653258f3ce338093757eceb07a3fb792f791a6141ea95acb131e709",
+    "originalPath": "reference-original/corpus/images/SER-C7222701.png",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/images/SER-FB81C6E025_exact_chart.png",
+    "sourceSha256": "7ec3a6bc1006b7cc4c05558db3bf29270567d546a111f3aba68aa5c277557628",
+    "originalPath": "reference-original/corpus/images/SER-FB81C6E025_exact_chart.png",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/set_pairing.png",
+    "sourceSha256": "aa2eb8f1ad94df865f8bd44e59963e40aba8b295713a4d0e393dba4f4dd57be6",
+    "originalPath": "reference-original/corpus/images/set_pairing.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/SHIP-588FD624B6_waybill_photo.png",
+    "sourceSha256": "98f4759ba6ac6a0b519a5d1277cec322995793a248b1beafc3326bd1b5800568",
+    "originalPath": "reference-original/corpus/images/SHIP-588FD624B6_waybill_photo.png",
+    "derivedFor": [
+      "ENT-EAE985EA"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/V_CL-A35.jpg",
+    "sourceSha256": "2b8f11d1281ed608e3eedf65c5b50ed5b052ce7804aae7ed3977928ff1f157e3",
+    "originalPath": "reference-original/corpus/images/V_CL-A35.jpg",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/V_CL-A72.jpg",
+    "sourceSha256": "82158a77a388b32f82e9519cff424f7ea0f12fe9728655813ff54f5ab21cfee0",
+    "originalPath": "reference-original/corpus/images/V_CL-A72.jpg",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/V_CL-R330.jpg",
+    "sourceSha256": "00a2e29bb35d09c9784057a7edbaf11a31b471e028a314b59bbf7f169b7c4576",
+    "originalPath": "reference-original/corpus/images/V_CL-R330.jpg",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/V_CL-R500.jpg",
+    "sourceSha256": "aef000e7e8bd5a12416e7a93546f909a6a7200ec29c3e179e00edee4ecc4e26b",
+    "originalPath": "reference-original/corpus/images/V_CL-R500.jpg",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/V_CL-W10.jpg",
+    "sourceSha256": "2ffbac6ade0bf280ad485e79de61b5c3f9215c78630945599131c1a0e842a4af",
+    "originalPath": "reference-original/corpus/images/V_CL-W10.jpg",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/V_CL-W8.jpg",
+    "sourceSha256": "dd0b0ce46f370346ed1c680e2683b0c6b4bdf715a5145c3201c634323ec749fa",
+    "originalPath": "reference-original/corpus/images/V_CL-W8.jpg",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/images/WM_structure_comparison.png",
+    "sourceSha256": "1d603ca0a4738becffeebc237937a307765fcf18904f1dba679d191af5ebc358",
+    "originalPath": "reference-original/corpus/images/WM_structure_comparison.png",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-0B4370A34F_A.obj",
+    "sourceSha256": "e6920a13de83d3adb6fa9a4d8cfa3eddbbf29f9049ea054e0b78c9d0e7f49241",
+    "originalPath": "reference-original/corpus/models/PART-0B4370A34F_A.obj",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-0B4370A34F_A.STEP",
+    "sourceSha256": "bf04cca5b653aeec819103353969e768dc3dfb8baabe52f48d2fa33e19e40ac9",
+    "originalPath": "reference-original/corpus/models/PART-0B4370A34F_A.STEP",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-12051784BC_A.obj",
+    "sourceSha256": "5e3043a5b2b559cf0bc8a7c242e5c557984a971afa198804e72588927cf5ff1b",
+    "originalPath": "reference-original/corpus/models/PART-12051784BC_A.obj",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-12051784BC_A.STEP",
+    "sourceSha256": "6c43755cdfddea91b9fc66601814fafee12ecfdbc561587f87a0390a69f5129c",
+    "originalPath": "reference-original/corpus/models/PART-12051784BC_A.STEP",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-1653221B46_A.obj",
+    "sourceSha256": "680498198ed071579dd792a36908be554924e172ae35883cfee8819637526fc5",
+    "originalPath": "reference-original/corpus/models/PART-1653221B46_A.obj",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-1653221B46_A.STEP",
+    "sourceSha256": "e1a68a19d740ccd5f6c25aeedcfe8755f25e0be1a84860f867ca59892d109743",
+    "originalPath": "reference-original/corpus/models/PART-1653221B46_A.STEP",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-2263E215EC_A.obj",
+    "sourceSha256": "c302c7aab7838b9580620a7b202237e267a3619c9a66b212dc19be19660029aa",
+    "originalPath": "reference-original/corpus/models/PART-2263E215EC_A.obj",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-2263E215EC_A.STEP",
+    "sourceSha256": "b6df6481cc666e8e23d69347ca62c84f3790291a261351166728b8be5dfac148",
+    "originalPath": "reference-original/corpus/models/PART-2263E215EC_A.STEP",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-65D4883A9C_A.obj",
+    "sourceSha256": "734c8091c76a8dfeabc59fe3ccd4cff6b9f5dbbda2de3787c2dce0bf7c9d563e",
+    "originalPath": "reference-original/corpus/models/PART-65D4883A9C_A.obj",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-65D4883A9C_A.STEP",
+    "sourceSha256": "d50e3bdff81f344e53dd03aecf00d8ac9086f1d87b9a72d6af6869ac7e3d0ec7",
+    "originalPath": "reference-original/corpus/models/PART-65D4883A9C_A.STEP",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-6E832CFA_A.obj",
+    "sourceSha256": "fa736815114ba2e08a8fc43aab8ac1c968f7e05bb91beb5ee9637ad4564a7984",
+    "originalPath": "reference-original/corpus/models/PART-6E832CFA_A.obj",
+    "derivedFor": [
+      "ENT-5264A0E6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-6E832CFA_A.STEP",
+    "sourceSha256": "7142501f6b19bff19b39882969357e4a4247bd5df18fdeb054a3bd08496cb9ff",
+    "originalPath": "reference-original/corpus/models/PART-6E832CFA_A.STEP",
+    "derivedFor": [
+      "ENT-5264A0E6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-732A1F05_A.obj",
+    "sourceSha256": "e28a2bb1086b94239973ee7675eca3254fe96fcc203573ef370f778bd86bb809",
+    "originalPath": "reference-original/corpus/models/PART-732A1F05_A.obj",
+    "derivedFor": [
+      "ENT-5264A0E6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-732A1F05_A.STEP",
+    "sourceSha256": "a26334a13252a71abd315a032c2150ac29732aae9f9e21ab22e506e1acee7e7d",
+    "originalPath": "reference-original/corpus/models/PART-732A1F05_A.STEP",
+    "derivedFor": [
+      "ENT-5264A0E6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-95189A0D60_A.obj",
+    "sourceSha256": "1d16bf04e6ec770e6c35ccd4c70544a156cbab5d4f6bcd9f263e9497b178ac08",
+    "originalPath": "reference-original/corpus/models/PART-95189A0D60_A.obj",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-95189A0D60_A.STEP",
+    "sourceSha256": "427a0f26311dab833b1c9eeb8c0fa3faed6d4362feb07484650d24d0ad1b3ef2",
+    "originalPath": "reference-original/corpus/models/PART-95189A0D60_A.STEP",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-9C8787858E_A.obj",
+    "sourceSha256": "11d6f280dd997173d397f49347254a732b397b7ee9636c0e748ea4e0d5306866",
+    "originalPath": "reference-original/corpus/models/PART-9C8787858E_A.obj",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-9C8787858E_A.STEP",
+    "sourceSha256": "7905e6cb9dd6b54e1812349f7df986e31cf6945f5b276552bcf5fc10dcf2e09f",
+    "originalPath": "reference-original/corpus/models/PART-9C8787858E_A.STEP",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-C7C47199B7_A.obj",
+    "sourceSha256": "52c0cb11b520f91b2a3fe6e20bfc9afc0c647018292e1edf6ce7f7d2e106a818",
+    "originalPath": "reference-original/corpus/models/PART-C7C47199B7_A.obj",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-C7C47199B7_A.STEP",
+    "sourceSha256": "7fe3542574e988c842cf7f800c5109ee6b8998d771fba78b5ab54251a68c32ec",
+    "originalPath": "reference-original/corpus/models/PART-C7C47199B7_A.STEP",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-C834B49542_A.obj",
+    "sourceSha256": "847a9e3ae55f0aab39b7d84bc3ab475a1def8698e5f1373264cbc0de523a6de3",
+    "originalPath": "reference-original/corpus/models/PART-C834B49542_A.obj",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-C834B49542_A.STEP",
+    "sourceSha256": "3cdd6c1b253a21e9a9cdbdaa7eb1123d24e6c07ae952f687fb801519224ba184",
+    "originalPath": "reference-original/corpus/models/PART-C834B49542_A.STEP",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-D71A2EEA9A_A.obj",
+    "sourceSha256": "55e5edaccfd1edd7410633e7c57136d04af8eae356248c1f211942c3313a6cdc",
+    "originalPath": "reference-original/corpus/models/PART-D71A2EEA9A_A.obj",
+    "derivedFor": [
+      "ENT-7A8A504B85"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-D71A2EEA9A_A.STEP",
+    "sourceSha256": "e90d9f2e3dfb245417f4a1e8d153009d40b5d66cf63abf3c2d597cd3d2abcf86",
+    "originalPath": "reference-original/corpus/models/PART-D71A2EEA9A_A.STEP",
+    "derivedFor": [
+      "ENT-7A8A504B85"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-E955D3FFC6_A.obj",
+    "sourceSha256": "2ff48fcc9dbe852bf2c402e15f7fcad06c2adb22a9ec11f46d3392fc5d1f71ca",
+    "originalPath": "reference-original/corpus/models/PART-E955D3FFC6_A.obj",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-E955D3FFC6_A.STEP",
+    "sourceSha256": "b42bbe6d24edcb9a8df2122ae1698d15044f639ce7828badb603e301b2af2cbe",
+    "originalPath": "reference-original/corpus/models/PART-E955D3FFC6_A.STEP",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-F2E4A7224C_A.obj",
+    "sourceSha256": "ad72a4b9b387cdc058fba90af4a91826f7dfe7b19abc8d7acb36c4abf1a076ca",
+    "originalPath": "reference-original/corpus/models/PART-F2E4A7224C_A.obj",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-F2E4A7224C_A.STEP",
+    "sourceSha256": "eae8268cc46aa2a3f2c3cb87d00dbd8a43d378b5eb9b63e493cdea721d33d552",
+    "originalPath": "reference-original/corpus/models/PART-F2E4A7224C_A.STEP",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-FC46BD0E_A.obj",
+    "sourceSha256": "85e3c46e4e4ff2058397fde385772947cb5b997a2e8f85a6e0928a39daa516ea",
+    "originalPath": "reference-original/corpus/models/PART-FC46BD0E_A.obj",
+    "derivedFor": [
+      "ENT-5264A0E6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/models/PART-FC46BD0E_A.STEP",
+    "sourceSha256": "09e084ea6ba397112b9011df7d022379902e54ba7f162a2a2fede6cab121ac14",
+    "originalPath": "reference-original/corpus/models/PART-FC46BD0E_A.STEP",
+    "derivedFor": [
+      "ENT-5264A0E6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/AC_architecture_1.json",
+    "sourceSha256": "9fab5e7c83718f0e7bd99f804d85ef184fc20f48417ca1db9ac867127323b13c",
+    "originalPath": "reference-original/corpus/structured/AC_architecture_1.json",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/AC_architecture_2.json",
+    "sourceSha256": "52d31b5568b8e8f49ea3c718dc6035801a55546b1b4b6ec4cb304e18c7a35db3",
+    "originalPath": "reference-original/corpus/structured/AC_architecture_2.json",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/AC_configuration.json",
+    "sourceSha256": "b3c96ee5d8d5d94bb64a7539c95cb1610eee2033b789f6ded2044491b2ca9306",
+    "originalPath": "reference-original/corpus/structured/AC_configuration.json",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/allocations.csv",
+    "sourceSha256": "4c4b0189f46a18e4dd7eb5bdbfa1f766ff2903be1999e0884644bfa0dc47bd96",
+    "originalPath": "reference-original/corpus/structured/allocations.csv",
+    "derivedFor": [
+      "ENT-2747B4D515",
+      "ENT-33E6D80C93",
+      "ENT-7CE2992E45",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/assembly_operations.csv",
+    "sourceSha256": "c1b25459f583eb02ed8368da09d9eb354df00e22795dbf0e7ca9c0e7127dd80d",
+    "originalPath": "reference-original/corpus/structured/assembly_operations.csv",
+    "derivedFor": [
+      "ENT-2747B4D515",
+      "ENT-33E6D80C93",
+      "ENT-7CE2992E45",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/bom.csv",
+    "sourceSha256": "156ab762686b23b23064e781f8b9d9533a7bb388a2048bb83907f2c2d3c75612",
+    "originalPath": "reference-original/corpus/structured/bom.csv",
+    "derivedFor": [
+      "ENT-2747B4D515",
+      "ENT-33E6D80C93",
+      "ENT-7CE2992E45",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/business_ledger.xlsx",
+    "sourceSha256": "7b752b6df6dfa1d79cafdeef228230444acc80a7eadd47c712dd6ebe311330ed",
+    "originalPath": "reference-original/corpus/structured/business_ledger.xlsx",
+    "derivedFor": [
+      "ENT-37C427FD",
+      "ENT-5264A0E6",
+      "ENT-93C349C0",
+      "ENT-D4E0265B",
+      "ENT-D4FDD152",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/carriage_ledger_CAR1.csv",
+    "sourceSha256": "43ff08e8345e9563de4ae4ce05d7cd29c73c2846b65f8f6f62c685276f1dedb2",
+    "originalPath": "reference-original/corpus/structured/carriage_ledger_CAR1.csv",
+    "derivedFor": [
+      "ENT-EAE985EA"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/carriage_ledger_CAR2.csv",
+    "sourceSha256": "f704dcffb334f87ac5e8dc2698efe8edc0fbce9a49ecbbcdb74a22ed917dbba5",
+    "originalPath": "reference-original/corpus/structured/carriage_ledger_CAR2.csv",
+    "derivedFor": [
+      "ENT-45814C3D08"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/carriage_ledger_CAR3.csv",
+    "sourceSha256": "399c297522418f74497f83dcbddbc7c238a3becf0a2ea4c8124eb2a507977dea",
+    "originalPath": "reference-original/corpus/structured/carriage_ledger_CAR3.csv",
+    "derivedFor": [
+      "ENT-D484CDE8C3"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/carrier_event_feedback_CAR1.jsonl",
+    "sourceSha256": "bf581f2ca13d1327f714f4a572c54dc2757ff9e51317cb5664b1e57ee2f431f9",
+    "originalPath": "reference-original/corpus/structured/carrier_event_feedback_CAR1.jsonl",
+    "derivedFor": [
+      "ENT-EAE985EA"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/carrier_event_feedback_CAR2.jsonl",
+    "sourceSha256": "7807c9d18aa7520073ea15f0d8fa8e06560c7c813ca0805dc43c4c6b3b535c8f",
+    "originalPath": "reference-original/corpus/structured/carrier_event_feedback_CAR2.jsonl",
+    "derivedFor": [
+      "ENT-45814C3D08"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/carrier_event_feedback_CAR3.jsonl",
+    "sourceSha256": "409cab4e35854b4d24e2dbebe3ba1fdc6ee3910e45c7d535e6347fb2a777426d",
+    "originalPath": "reference-original/corpus/structured/carrier_event_feedback_CAR3.jsonl",
+    "derivedFor": [
+      "ENT-D484CDE8C3"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/carrier_manifest_CAR1.xlsx",
+    "sourceSha256": "f250a4380fd6e3353278bc32bf9e2013486af318bd615a4e411fd1bfda766868",
+    "originalPath": "reference-original/corpus/structured/carrier_manifest_CAR1.xlsx",
+    "derivedFor": [
+      "ENT-EAE985EA"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/carrier_manifest_CAR2.xlsx",
+    "sourceSha256": "89cb7f6886633595114ab9d19631c7743a52f2d53276d2ff1f55384c98a60d98",
+    "originalPath": "reference-original/corpus/structured/carrier_manifest_CAR2.xlsx",
+    "derivedFor": [
+      "ENT-45814C3D08"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/carrier_manifest_CAR3.xlsx",
+    "sourceSha256": "300cb6674f92048f2e8331dafe4125a9fabed3ac8868273971d80dc69a801134",
+    "originalPath": "reference-original/corpus/structured/carrier_manifest_CAR3.xlsx",
+    "derivedFor": [
+      "ENT-D484CDE8C3"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/consumption.csv",
+    "sourceSha256": "29190a9fbaa4e741b314160caa6ea56a58b822273cdd4703e42e68db0ec0bcef",
+    "originalPath": "reference-original/corpus/structured/consumption.csv",
+    "derivedFor": [
+      "ENT-2747B4D515",
+      "ENT-33E6D80C93",
+      "ENT-7CE2992E45",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/contracts.csv",
+    "sourceSha256": "78db7a8a7dd773702478996cd2e0756518006376ab5186601baa6b9bac87480b",
+    "originalPath": "reference-original/corpus/structured/contracts.csv",
+    "derivedFor": [
+      "ENT-24B92FF7B5",
+      "ENT-2747B4D515",
+      "ENT-2CC48BE6D4",
+      "ENT-33E6D80C93",
+      "ENT-37C427FD",
+      "ENT-3A1A8B90F8",
+      "ENT-5264A0E6",
+      "ENT-56F440A45E",
+      "ENT-5A12ACD3A2",
+      "ENT-734C3223",
+      "ENT-7A8A504B85",
+      "ENT-7CE2992E45",
+      "ENT-9030B5D9C6",
+      "ENT-93C349C0",
+      "ENT-9D2A1E67E8",
+      "ENT-C9186A2F5D",
+      "ENT-CCA5285537",
+      "ENT-D4E0265B",
+      "ENT-D4FDD152",
+      "ENT-E28DB6875A",
+      "ENT-FB75B39088",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/customer_fulfilment_CUST3.xlsx",
+    "sourceSha256": "b0737d0e13926ebc85d13397d49bdedf01014746d5334c3076b92ce0fc048d15",
+    "originalPath": "reference-original/corpus/structured/customer_fulfilment_CUST3.xlsx",
+    "derivedFor": [
+      "ENT-2747B4D515",
+      "ENT-33E6D80C93",
+      "ENT-CCA5285537",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/customer_fulfilment_CUST4.xlsx",
+    "sourceSha256": "8752d9d863ded9046b384b7d659a769dbc6172e449cd8c93655ac1b198d8c85f",
+    "originalPath": "reference-original/corpus/structured/customer_fulfilment_CUST4.xlsx",
+    "derivedFor": [
+      "ENT-2747B4D515",
+      "ENT-33E6D80C93",
+      "ENT-7CE2992E45",
+      "ENT-9D2A1E67E8"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/customer_ledger_CUST1.csv",
+    "sourceSha256": "f9f1d7fc8dd368d4acae80e74f784fc370ab1ec43dccea001605975c9c87586a",
+    "originalPath": "reference-original/corpus/structured/customer_ledger_CUST1.csv",
+    "derivedFor": [
+      "ENT-D4E0265B"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/customer_ledger_CUST2.csv",
+    "sourceSha256": "dd41d23cb562e81408405793b871d64d249b6acad5a11e7554be29b6d9510cbd",
+    "originalPath": "reference-original/corpus/structured/customer_ledger_CUST2.csv",
+    "derivedFor": [
+      "ENT-D4FDD152"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/customer_ledger_CUST3.csv",
+    "sourceSha256": "0add271654350ec357032f14fcacc32f7e9e4e92b3349673c50f910ac1eea94e",
+    "originalPath": "reference-original/corpus/structured/customer_ledger_CUST3.csv",
+    "derivedFor": [
+      "ENT-CCA5285537"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/customer_ledger_CUST4.csv",
+    "sourceSha256": "c4bed1d280068709084f588074c37e9fd98ec35ce0348073ee1ef62cb8c4a43c",
+    "originalPath": "reference-original/corpus/structured/customer_ledger_CUST4.csv",
+    "derivedFor": [
+      "ENT-9D2A1E67E8"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/deliveries.csv",
+    "sourceSha256": "41d630e6c73910925f7555f2514b2f24eb5517488b7d8239aebdc04c0de63e1e",
+    "originalPath": "reference-original/corpus/structured/deliveries.csv",
+    "derivedFor": [
+      "ENT-2747B4D515",
+      "ENT-33E6D80C93",
+      "ENT-7CE2992E45",
+      "ENT-9D2A1E67E8",
+      "ENT-CCA5285537",
+      "ENT-D4E0265B",
+      "ENT-D4FDD152",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/DRY_architecture_1.json",
+    "sourceSha256": "24e6cf217817e44a3fb4838b5cbdad6f129d06ea56daba3f82c57aa01d3eba29",
+    "originalPath": "reference-original/corpus/structured/DRY_architecture_1.json",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/DRY_architecture_2.json",
+    "sourceSha256": "0400f0beed8e1d74395ae843752ab465eb1c9781bfe0b510511264ad61677420",
+    "originalPath": "reference-original/corpus/structured/DRY_architecture_2.json",
+    "derivedFor": [
+      "ENT-33E6D80C93",
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/DW_architecture_1.json",
+    "sourceSha256": "e3b2af608d3c7da43b80b033a14878859be2973104b8d71e5cecf7ffccc9a116",
+    "originalPath": "reference-original/corpus/structured/DW_architecture_1.json",
+    "derivedFor": [
+      "ENT-2747B4D515",
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/DW_architecture_2.json",
+    "sourceSha256": "68e960d22e0f22d4018584c69d61305e5e7fd1812fd5dcac13b1edf532915d89",
+    "originalPath": "reference-original/corpus/structured/DW_architecture_2.json",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/events.jsonl",
+    "sourceSha256": "74e16a59d2592decd44a081d628153ac3bb9cf58d2c50b5dafc585e9c63feed8",
+    "originalPath": "reference-original/corpus/structured/events.jsonl",
+    "derivedFor": [
+      "ENT-24B92FF7B5",
+      "ENT-2747B4D515",
+      "ENT-2CC48BE6D4",
+      "ENT-33E6D80C93",
+      "ENT-37C427FD",
+      "ENT-3A1A8B90F8",
+      "ENT-5264A0E6",
+      "ENT-56F440A45E",
+      "ENT-5A12ACD3A2",
+      "ENT-734C3223",
+      "ENT-7A8A504B85",
+      "ENT-7CE2992E45",
+      "ENT-9030B5D9C6",
+      "ENT-93C349C0",
+      "ENT-C9186A2F5D",
+      "ENT-E28DB6875A",
+      "ENT-FB75B39088",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/maker_completion_DRY.jsonl",
+    "sourceSha256": "c4cfae9496459194488bf91846c8cdf380c7c766893349b4deaabf34050467b3",
+    "originalPath": "reference-original/corpus/structured/maker_completion_DRY.jsonl",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/maker_completion_DW.jsonl",
+    "sourceSha256": "585ebd1d615b327d8b52a5d0884f8a09c1a5ddc618a9bd406b2bcbe54b8b4815",
+    "originalPath": "reference-original/corpus/structured/maker_completion_DW.jsonl",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/maker_completion_MAIN.jsonl",
+    "sourceSha256": "a93192dca04941143f7bcbe0480ebad1343219fc086cce5a6ebd862cb2d6d956",
+    "originalPath": "reference-original/corpus/structured/maker_completion_MAIN.jsonl",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/maker_completion_MIX.jsonl",
+    "sourceSha256": "003d6f7eb7626b688038f7374cdaa3e4242869e3933438215df8fcce39898955",
+    "originalPath": "reference-original/corpus/structured/maker_completion_MIX.jsonl",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/measurement_ledger.xlsx",
+    "sourceSha256": "935f2f8e33abcc33acaa1f8c8b76a65059f0bc14953d0cec244d27311eb756c0",
+    "originalPath": "reference-original/corpus/structured/measurement_ledger.xlsx",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/organizations.csv",
+    "sourceSha256": "d311713c9741debebfa050bf936dbd163f54dda8bf9d80a5879ab83bb18cfd7c",
+    "originalPath": "reference-original/corpus/structured/organizations.csv",
+    "derivedFor": [
+      "ENT-06F51BA2EC",
+      "ENT-24B92FF7B5",
+      "ENT-2747B4D515",
+      "ENT-2CC48BE6D4",
+      "ENT-33E6D80C93",
+      "ENT-37C427FD",
+      "ENT-3A1A8B90F8",
+      "ENT-45814C3D08",
+      "ENT-5264A0E6",
+      "ENT-56F440A45E",
+      "ENT-5A12ACD3A2",
+      "ENT-69AB9D53BE",
+      "ENT-734C3223",
+      "ENT-7A8A504B85",
+      "ENT-7CE2992E45",
+      "ENT-9030B5D9C6",
+      "ENT-93C349C0",
+      "ENT-9D2A1E67E8",
+      "ENT-ACC079A8",
+      "ENT-C9186A2F5D",
+      "ENT-CCA5285537",
+      "ENT-D484CDE8C3",
+      "ENT-D4E0265B",
+      "ENT-D4FDD152",
+      "ENT-E28DB6875A",
+      "ENT-EAE985EA",
+      "ENT-FB75B39088",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/packaging.csv",
+    "sourceSha256": "371d7e91221a20ee422026df7f008f0a66ad6e117cf1c2d8b49949ebf83867ca",
+    "originalPath": "reference-original/corpus/structured/packaging.csv",
+    "derivedFor": [
+      "ENT-06F51BA2EC",
+      "ENT-69AB9D53BE",
+      "ENT-ACC079A8"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/pairings.csv",
+    "sourceSha256": "32a540fbc9cffccde6dcd2e0edf6e62f9a1b8d583ba0b1a5dd853eec157fcc0e",
+    "originalPath": "reference-original/corpus/structured/pairings.csv",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/parts.csv",
+    "sourceSha256": "99dac69b076c888fa89615e382c67790854f0bb156d26ef0924581de2f55efc6",
+    "originalPath": "reference-original/corpus/structured/parts.csv",
+    "derivedFor": [
+      "ENT-2CC48BE6D4",
+      "ENT-37C427FD",
+      "ENT-3A1A8B90F8",
+      "ENT-5264A0E6",
+      "ENT-56F440A45E",
+      "ENT-5A12ACD3A2",
+      "ENT-7A8A504B85",
+      "ENT-9030B5D9C6",
+      "ENT-93C349C0",
+      "ENT-C9186A2F5D",
+      "ENT-E28DB6875A",
+      "ENT-FB75B39088"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/procurement_ledger_DRY.csv",
+    "sourceSha256": "4360d3b39d1f22c13c475a9451171154a01977eecc39d21605d6ff23014afd9b",
+    "originalPath": "reference-original/corpus/structured/procurement_ledger_DRY.csv",
+    "derivedFor": [
+      "ENT-33E6D80C93"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/procurement_ledger_DW.csv",
+    "sourceSha256": "c7a9b3680003f6f11729cfdfcea76c3784c88cf63a1eceb30b44466fcedbacc2",
+    "originalPath": "reference-original/corpus/structured/procurement_ledger_DW.csv",
+    "derivedFor": [
+      "ENT-2747B4D515"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/procurement_ledger_MAIN.csv",
+    "sourceSha256": "25e5397c6b80bdaad1289ca29a5bb1ac14e80472c0695a3211ec19f9674267ec",
+    "originalPath": "reference-original/corpus/structured/procurement_ledger_MAIN.csv",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/procurement_ledger_MIX.csv",
+    "sourceSha256": "ad0866b5ee5a5951490db8831cbd621964fbff808384834487542559c7f8537c",
+    "originalPath": "reference-original/corpus/structured/procurement_ledger_MIX.csv",
+    "derivedFor": [
+      "ENT-7CE2992E45"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/procurement_production_DRY.xlsx",
+    "sourceSha256": "bbf7e9460202bc18302b52b1b226b07caf37b220b81b49c67ae654e568c4852c",
+    "originalPath": "reference-original/corpus/structured/procurement_production_DRY.xlsx",
+    "derivedFor": [
+      "ENT-33E6D80C93",
+      "ENT-56F440A45E",
+      "ENT-7A8A504B85",
+      "ENT-9030B5D9C6",
+      "ENT-C9186A2F5D",
+      "ENT-E28DB6875A",
+      "ENT-FB75B39088"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/procurement_production_DW.xlsx",
+    "sourceSha256": "675af23d20764d77e4699e6372459ccc94b8a45338deddd9fc06efca18b03616",
+    "originalPath": "reference-original/corpus/structured/procurement_production_DW.xlsx",
+    "derivedFor": [
+      "ENT-2747B4D515",
+      "ENT-3A1A8B90F8",
+      "ENT-5A12ACD3A2",
+      "ENT-9030B5D9C6",
+      "ENT-C9186A2F5D",
+      "ENT-FB75B39088"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/procurement_production_MAIN.xlsx",
+    "sourceSha256": "70a375e917806db8b90d05e807e2c37e137d21bc2832c04f1ebd42b9f5ae85a5",
+    "originalPath": "reference-original/corpus/structured/procurement_production_MAIN.xlsx",
+    "derivedFor": [
+      "ENT-2CC48BE6D4",
+      "ENT-37C427FD",
+      "ENT-3A1A8B90F8",
+      "ENT-5264A0E6",
+      "ENT-56F440A45E",
+      "ENT-5A12ACD3A2",
+      "ENT-7A8A504B85",
+      "ENT-9030B5D9C6",
+      "ENT-93C349C0",
+      "ENT-C9186A2F5D",
+      "ENT-FB75B39088",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/procurement_production_MIX.xlsx",
+    "sourceSha256": "ff75ed575eca71e33d8a0149459eaa5c1bccb385341d77c86eaa1d01d2e43a04",
+    "originalPath": "reference-original/corpus/structured/procurement_production_MIX.xlsx",
+    "derivedFor": [
+      "ENT-3A1A8B90F8",
+      "ENT-5A12ACD3A2",
+      "ENT-7A8A504B85",
+      "ENT-7CE2992E45",
+      "ENT-9030B5D9C6",
+      "ENT-C9186A2F5D",
+      "ENT-E28DB6875A",
+      "ENT-FB75B39088"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/production.csv",
+    "sourceSha256": "b29e9e8b8179d242460dfbfba9babbfeead42f3cdf44552c29bf3c2e0d208e23",
+    "originalPath": "reference-original/corpus/structured/production.csv",
+    "derivedFor": [
+      "ENT-2747B4D515",
+      "ENT-33E6D80C93",
+      "ENT-7CE2992E45",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/products.csv",
+    "sourceSha256": "ba333086978532430969fb0274a46c60774f3286402e036ee1ea5f100a7e6749",
+    "originalPath": "reference-original/corpus/structured/products.csv",
+    "derivedFor": [
+      "ENT-2747B4D515",
+      "ENT-33E6D80C93",
+      "ENT-7CE2992E45",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/purchases.csv",
+    "sourceSha256": "82672a182b203ffdfd7e252126abed4b99561990af107ea261fa2cde4ab9d6c2",
+    "originalPath": "reference-original/corpus/structured/purchases.csv",
+    "derivedFor": [
+      "ENT-2747B4D515",
+      "ENT-2CC48BE6D4",
+      "ENT-33E6D80C93",
+      "ENT-37C427FD",
+      "ENT-3A1A8B90F8",
+      "ENT-5264A0E6",
+      "ENT-56F440A45E",
+      "ENT-5A12ACD3A2",
+      "ENT-7A8A504B85",
+      "ENT-7CE2992E45",
+      "ENT-9030B5D9C6",
+      "ENT-93C349C0",
+      "ENT-C9186A2F5D",
+      "ENT-E28DB6875A",
+      "ENT-FB75B39088",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/quality.csv",
+    "sourceSha256": "46854e469a1267bea7e40dcfc7d71c22675cbb4fea0f3c3cf99c2fb43757e95d",
+    "originalPath": "reference-original/corpus/structured/quality.csv",
+    "derivedFor": [
+      "ENT-2747B4D515",
+      "ENT-33E6D80C93",
+      "ENT-7CE2992E45",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/quality_packing_disposition.jsonl",
+    "sourceSha256": "0e73cac51025111bd7f1c67808287732876b088e6e3d2c6df5ee62b96ee4f803",
+    "originalPath": "reference-original/corpus/structured/quality_packing_disposition.jsonl",
+    "derivedFor": [
+      "ENT-7CE2992E45",
+      "ENT-ACC079A8"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/REF_architecture_1.json",
+    "sourceSha256": "e3c1bb2a2e2038f0668aad5d48c5db62b913b25604c6e67ec2a94a37cf8fe07b",
+    "originalPath": "reference-original/corpus/structured/REF_architecture_1.json",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/REF_architecture_2.json",
+    "sourceSha256": "da4cd672fc06e1dacc6425bc9e6f6e76211101c70df8fda9b3fe0003b3c7e667",
+    "originalPath": "reference-original/corpus/structured/REF_architecture_2.json",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/REF_configuration.json",
+    "sourceSha256": "12fe681994a9cb1af625d872845399cf44bc27fead8389b16db7fb07b8938acc",
+    "originalPath": "reference-original/corpus/structured/REF_configuration.json",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/resources_expansion.json",
+    "sourceSha256": "75901272411b926e616f0efc34cd7cded86037ea029c0a15577821b66ad71fca",
+    "originalPath": "reference-original/corpus/structured/resources_expansion.json",
+    "derivedFor": [
+      "ENT-06F51BA2EC",
+      "ENT-24B92FF7B5",
+      "ENT-2747B4D515",
+      "ENT-33E6D80C93",
+      "ENT-45814C3D08",
+      "ENT-5264A0E6",
+      "ENT-56F440A45E",
+      "ENT-5A12ACD3A2",
+      "ENT-69AB9D53BE",
+      "ENT-734C3223",
+      "ENT-7A8A504B85",
+      "ENT-7CE2992E45",
+      "ENT-9030B5D9C6",
+      "ENT-9D2A1E67E8",
+      "ENT-ACC079A8",
+      "ENT-C9186A2F5D",
+      "ENT-CCA5285537",
+      "ENT-D484CDE8C3",
+      "ENT-D4E0265B",
+      "ENT-D4FDD152",
+      "ENT-EAE985EA",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/sales.csv",
+    "sourceSha256": "53b8cff90d306653a801566a54bb52f29c2f2b3e9249cb1df434f9dda8c49c5f",
+    "originalPath": "reference-original/corpus/structured/sales.csv",
+    "derivedFor": [
+      "ENT-2747B4D515",
+      "ENT-33E6D80C93",
+      "ENT-7CE2992E45",
+      "ENT-9D2A1E67E8",
+      "ENT-CCA5285537",
+      "ENT-D4E0265B",
+      "ENT-D4FDD152",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/sales_fulfilment.csv",
+    "sourceSha256": "2b9a61e3b04e086533bc6882cf8917539d1b326a7b01ed2cfe4fc046ea1acb62",
+    "originalPath": "reference-original/corpus/structured/sales_fulfilment.csv",
+    "derivedFor": [
+      "ENT-2747B4D515",
+      "ENT-33E6D80C93",
+      "ENT-7CE2992E45",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/scene_ledger.xlsx",
+    "sourceSha256": "775248120c13b96d57a99dc53e82f843ecdaa3c895c2ebdc480b4ce2eaa303f6",
+    "originalPath": "reference-original/corpus/structured/scene_ledger.xlsx",
+    "derivedFor": [
+      "ENT-5264A0E6",
+      "ENT-ACC079A8",
+      "ENT-EAE985EA",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/scene_resources.json",
+    "sourceSha256": "9d33fdc4c5fc2a2359d151f2540445b288dd116101e96c12ef45005e3971c1d3",
+    "originalPath": "reference-original/corpus/structured/scene_resources.json",
+    "derivedFor": [
+      "ENT-5264A0E6",
+      "ENT-ACC079A8",
+      "ENT-EAE985EA",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/serials.csv",
+    "sourceSha256": "add6e3936344bb563b3e51485d6fe4603c919805025352bdede695e6306703ae",
+    "originalPath": "reference-original/corpus/structured/serials.csv",
+    "derivedFor": [
+      "ENT-2747B4D515",
+      "ENT-33E6D80C93",
+      "ENT-7CE2992E45",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/service_close_feedback.jsonl",
+    "sourceSha256": "8df99242deef5082562895feb585386512816a836852488b8d2a5ed2fa65e72a",
+    "originalPath": "reference-original/corpus/structured/service_close_feedback.jsonl",
+    "derivedFor": [
+      "ENT-24B92FF7B5",
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/services.csv",
+    "sourceSha256": "08c8a98fb9d4360feb4a28bee8ee2e6ef2d426f660b573e35dfab051d0eed137",
+    "originalPath": "reference-original/corpus/structured/services.csv",
+    "derivedFor": [
+      "ENT-24B92FF7B5",
+      "ENT-734C3223",
+      "ENT-9D2A1E67E8",
+      "ENT-CCA5285537",
+      "ENT-D4E0265B",
+      "ENT-D4FDD152"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/shipment_lines.csv",
+    "sourceSha256": "9019ff04e10dbf738e1a63515ecb21f92920baf930be3bf015671430066b07c0",
+    "originalPath": "reference-original/corpus/structured/shipment_lines.csv",
+    "derivedFor": [
+      "ENT-45814C3D08",
+      "ENT-D484CDE8C3",
+      "ENT-EAE985EA"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/shipments.csv",
+    "sourceSha256": "bd1d010f55cd74065d3a27fe241589b23edecfadf0730b0731823ef47459dbac",
+    "originalPath": "reference-original/corpus/structured/shipments.csv",
+    "derivedFor": [
+      "ENT-45814C3D08",
+      "ENT-D484CDE8C3",
+      "ENT-EAE985EA"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/stock_ledger_WH1.csv",
+    "sourceSha256": "71ebab0dfc813429fca156e05717376a0f96755d74f21e4c77220bfd6b7cf188",
+    "originalPath": "reference-original/corpus/structured/stock_ledger_WH1.csv",
+    "derivedFor": [
+      "ENT-ACC079A8"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/stock_ledger_WH2.csv",
+    "sourceSha256": "e7b9a2f1499953e7601a237a00e9f22fba033310a8496df8f6fad4a705271e1d",
+    "originalPath": "reference-original/corpus/structured/stock_ledger_WH2.csv",
+    "derivedFor": [
+      "ENT-06F51BA2EC"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/stock_ledger_WH3.csv",
+    "sourceSha256": "d2c7041a409fa76c0d722a5e916d3b25c677b2d212a9d159426a7fa46908fdab",
+    "originalPath": "reference-original/corpus/structured/stock_ledger_WH3.csv",
+    "derivedFor": [
+      "ENT-69AB9D53BE"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/supplier_batches.csv",
+    "sourceSha256": "04ed600644a55eb63e6fdaa5c647ef3a32f655f5732487ea9f138731ae03f723",
+    "originalPath": "reference-original/corpus/structured/supplier_batches.csv",
+    "derivedFor": [
+      "ENT-2CC48BE6D4",
+      "ENT-37C427FD",
+      "ENT-3A1A8B90F8",
+      "ENT-5264A0E6",
+      "ENT-56F440A45E",
+      "ENT-5A12ACD3A2",
+      "ENT-7A8A504B85",
+      "ENT-9030B5D9C6",
+      "ENT-93C349C0",
+      "ENT-C9186A2F5D",
+      "ENT-E28DB6875A",
+      "ENT-FB75B39088"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/supplier_operations.csv",
+    "sourceSha256": "05c7dac6cef630bdaad5bc7d96ce0991c54259da92aea6746b8e52faf9be0c23",
+    "originalPath": "reference-original/corpus/structured/supplier_operations.csv",
+    "derivedFor": [
+      "ENT-5264A0E6",
+      "ENT-56F440A45E",
+      "ENT-5A12ACD3A2",
+      "ENT-7A8A504B85",
+      "ENT-9030B5D9C6",
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/supplier_work_orders.csv",
+    "sourceSha256": "342024675fba1290c860393a22f4b01bbde72483ed562bfd5f93fb1440b73a41",
+    "originalPath": "reference-original/corpus/structured/supplier_work_orders.csv",
+    "derivedFor": [
+      "ENT-5264A0E6",
+      "ENT-56F440A45E",
+      "ENT-5A12ACD3A2",
+      "ENT-7A8A504B85",
+      "ENT-9030B5D9C6",
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/supply_ledger_ENT-2CC48BE6D4.csv",
+    "sourceSha256": "02d3ad69832261413a3958bcfe2ff82bcd29af7903ef83917af7cff2ecc2975e",
+    "originalPath": "reference-original/corpus/structured/supply_ledger_ENT-2CC48BE6D4.csv",
+    "derivedFor": [
+      "ENT-2CC48BE6D4"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/supply_ledger_ENT-37C427FD.csv",
+    "sourceSha256": "ba9fb05f3df0690866b9275d55be3b0539dc45389a6f78131570c76067d44c48",
+    "originalPath": "reference-original/corpus/structured/supply_ledger_ENT-37C427FD.csv",
+    "derivedFor": [
+      "ENT-37C427FD"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/supply_ledger_ENT-3A1A8B90F8.csv",
+    "sourceSha256": "09eec2ba5601ea9685aa10e1cf4af399f1bbd447418d419d11ac1299db93b348",
+    "originalPath": "reference-original/corpus/structured/supply_ledger_ENT-3A1A8B90F8.csv",
+    "derivedFor": [
+      "ENT-3A1A8B90F8"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/supply_ledger_ENT-5264A0E6.csv",
+    "sourceSha256": "a9ab98e1d9528db51af54279647df47aa452b2d18abb98350cfb69228db4b715",
+    "originalPath": "reference-original/corpus/structured/supply_ledger_ENT-5264A0E6.csv",
+    "derivedFor": [
+      "ENT-5264A0E6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/supply_ledger_ENT-56F440A45E.csv",
+    "sourceSha256": "0f4080a0394b7431ffc4f7864d6d8b8be7decd2fd0a317e42b9fefd296c6bd00",
+    "originalPath": "reference-original/corpus/structured/supply_ledger_ENT-56F440A45E.csv",
+    "derivedFor": [
+      "ENT-56F440A45E"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/supply_ledger_ENT-5A12ACD3A2.csv",
+    "sourceSha256": "7b0d5323d0863fd2c9c22ca259c80b4d49580097833eaa8aebe65ead4c5cc854",
+    "originalPath": "reference-original/corpus/structured/supply_ledger_ENT-5A12ACD3A2.csv",
+    "derivedFor": [
+      "ENT-5A12ACD3A2"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/supply_ledger_ENT-7A8A504B85.csv",
+    "sourceSha256": "4ad009ab18305bf3c1d99fd7d50694c55968edc3d7860600763f2201f93c516a",
+    "originalPath": "reference-original/corpus/structured/supply_ledger_ENT-7A8A504B85.csv",
+    "derivedFor": [
+      "ENT-7A8A504B85"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/supply_ledger_ENT-9030B5D9C6.csv",
+    "sourceSha256": "ba59874c559c3a6bcd8c98832b0479f737600aee00a83b8c57876b209cd54fde",
+    "originalPath": "reference-original/corpus/structured/supply_ledger_ENT-9030B5D9C6.csv",
+    "derivedFor": [
+      "ENT-9030B5D9C6"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/supply_ledger_ENT-93C349C0.csv",
+    "sourceSha256": "09bdcd6c2724b8c1ea9dbe8f95f53e961d327872b9933f5fe3e34738bb2dd008",
+    "originalPath": "reference-original/corpus/structured/supply_ledger_ENT-93C349C0.csv",
+    "derivedFor": [
+      "ENT-93C349C0"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/supply_ledger_ENT-C9186A2F5D.csv",
+    "sourceSha256": "4d48e3f96a21d6cc65718af55fd9f452e66ff76a2b63fef20904679cda816818",
+    "originalPath": "reference-original/corpus/structured/supply_ledger_ENT-C9186A2F5D.csv",
+    "derivedFor": [
+      "ENT-C9186A2F5D"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/supply_ledger_ENT-E28DB6875A.csv",
+    "sourceSha256": "a21dddae87a922bec67b2651fc672b916a31854a0ae2443fe448d95f39964fb1",
+    "originalPath": "reference-original/corpus/structured/supply_ledger_ENT-E28DB6875A.csv",
+    "derivedFor": [
+      "ENT-E28DB6875A"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/supply_ledger_ENT-FB75B39088.csv",
+    "sourceSha256": "f2eec3677620a340a27f1a8e3da54ad17539d190d238a86f679f6b398442d286",
+    "originalPath": "reference-original/corpus/structured/supply_ledger_ENT-FB75B39088.csv",
+    "derivedFor": [
+      "ENT-FB75B39088"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/technical_relations.jsonl",
+    "sourceSha256": "ed118af9f5d6e78d87de4c04e8ea6ff035fca9893cb4424f2455dd122ed76b94",
+    "originalPath": "reference-original/corpus/structured/technical_relations.jsonl",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/structured/transport_events.jsonl",
+    "sourceSha256": "59a728340962ebcf1caa295a91772d489bd4e5b71b20ae02eb4e5d625580fa92",
+    "originalPath": "reference-original/corpus/structured/transport_events.jsonl",
+    "derivedFor": [
+      "ENT-45814C3D08",
+      "ENT-D484CDE8C3",
+      "ENT-EAE985EA"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/warehouse_movements.csv",
+    "sourceSha256": "50876cb917cf4a4bf3e7309c7f410d3476f2ab2521786c69afe3d29f2a2c456d",
+    "originalPath": "reference-original/corpus/structured/warehouse_movements.csv",
+    "derivedFor": [
+      "ENT-06F51BA2EC",
+      "ENT-2747B4D515",
+      "ENT-33E6D80C93",
+      "ENT-69AB9D53BE",
+      "ENT-7CE2992E45",
+      "ENT-ACC079A8",
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/warehouse_stock_WH1.xlsx",
+    "sourceSha256": "ff5d23588353d06bcbb16a2aec68da46d2f795b4f003ac9bf77e570c601adfef",
+    "originalPath": "reference-original/corpus/structured/warehouse_stock_WH1.xlsx",
+    "derivedFor": [
+      "ENT-ACC079A8"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/warehouse_stock_WH2.xlsx",
+    "sourceSha256": "777b544844b41912e3012956bf61ddda0c7ba08ced55bc0f7f00c5a72b0a6c0c",
+    "originalPath": "reference-original/corpus/structured/warehouse_stock_WH2.xlsx",
+    "derivedFor": [
+      "ENT-06F51BA2EC"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/warehouse_stock_WH3.xlsx",
+    "sourceSha256": "9238773ce040e754a52744706a113b77746037a98c54bec35ed061ec1185c917",
+    "originalPath": "reference-original/corpus/structured/warehouse_stock_WH3.xlsx",
+    "derivedFor": [
+      "ENT-69AB9D53BE"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/WM_architecture_1.json",
+    "sourceSha256": "e4e05022b0fda16a4a6e08d8ac65f737c3d2f8804c2994e1a4ff5d009e6fa411",
+    "originalPath": "reference-original/corpus/structured/WM_architecture_1.json",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/WM_architecture_2.json",
+    "sourceSha256": "70e3b1780cecbd2318c871992bbb1acfe1f3152fc4c9e1c767868e0d2b1cadf1",
+    "originalPath": "reference-original/corpus/structured/WM_architecture_2.json",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/structured/WM_configuration.json",
+    "sourceSha256": "864205e917a2bc41e17fd2a4d25fa1ab8bef9e951f20ba22ba0fce1a2f0349d3",
+    "originalPath": "reference-original/corpus/structured/WM_configuration.json",
+    "derivedFor": [
+      "ENT-FF29F425"
+    ]
+  },
+  {
+    "sourcePath": "corpus/timeseries/air_conditioner_run.txt",
+    "sourceSha256": "4214420cb245a8f66f3a0613773a0ee576f839cd8af5f6cb9825397a2f9660b0",
+    "originalPath": "reference-original/corpus/timeseries/air_conditioner_run.txt",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/timeseries/assembly_pump_window.csv",
+    "sourceSha256": "92985afa8a014abcce96116d80a553a46d4c0c9d9fceaa715489619b0297c15a",
+    "originalPath": "reference-original/corpus/timeseries/assembly_pump_window.csv",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/timeseries/cargo_environment.csv",
+    "sourceSha256": "abaf2b477702ba9bf409213f5a50220023939068ce3a1a6d9c233ac053b2b2e4",
+    "originalPath": "reference-original/corpus/timeseries/cargo_environment.csv",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/timeseries/refrigerator_temperature.csv",
+    "sourceSha256": "1948f71eed25f275ca5cb77f5cae6bec75ce409aead46f694af77d2de5e9f275",
+    "originalPath": "reference-original/corpus/timeseries/refrigerator_temperature.csv",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/timeseries/SER-0076296474.csv",
+    "sourceSha256": "09b82be99eb9f17d2a933833054dfa9c6972dadf6f0565eb89b287723fb16be3",
+    "originalPath": "reference-original/corpus/timeseries/SER-0076296474.csv",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/timeseries/SER-1F80217E01.csv",
+    "sourceSha256": "2a96999b46f7de2b22d6c60175b17b233192b7289fa145c20febca818c617e1f",
+    "originalPath": "reference-original/corpus/timeseries/SER-1F80217E01.csv",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/timeseries/SER-27FDADC489.csv",
+    "sourceSha256": "022494f1c6a1df39dbf0d5648c22805a913a166b4c52fce49212195482f5b9ea",
+    "originalPath": "reference-original/corpus/timeseries/SER-27FDADC489.csv",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/timeseries/SER-3DAE180AC1.csv",
+    "sourceSha256": "dc2380fcf26b6aee658de740d578279e90e47954d0d88fcf4f4476bb43f8b7f3",
+    "originalPath": "reference-original/corpus/timeseries/SER-3DAE180AC1.csv",
+    "derivedFor": [
+      "ENT-24B92FF7B5"
+    ]
+  },
+  {
+    "sourcePath": "corpus/timeseries/SER-5B9B4C9E9A.csv",
+    "sourceSha256": "c36ddc4c903e1bb32e7b69a91b057f8b2fef10112436892473168e07860b43d0",
+    "originalPath": "reference-original/corpus/timeseries/SER-5B9B4C9E9A.csv",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/timeseries/SER-5C4637D91F.csv",
+    "sourceSha256": "f2a2e5ae85bc851b9e9e2426d41372cfa40a306cdea34f481baf73d2f1376473",
+    "originalPath": "reference-original/corpus/timeseries/SER-5C4637D91F.csv",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/timeseries/SER-6BD1CBE7AD.csv",
+    "sourceSha256": "ee8aa8554c07f5ec3f46878302ff4e3056dbafd4396d2bc00dd053ec56776f5f",
+    "originalPath": "reference-original/corpus/timeseries/SER-6BD1CBE7AD.csv",
+    "derivedFor": [
+      "ENT-24B92FF7B5"
+    ]
+  },
+  {
+    "sourcePath": "corpus/timeseries/SER-7D32751D28.csv",
+    "sourceSha256": "337fc2071d32991793a278e8d7e9b70810169d70bbac87e89f2b230e17be5363",
+    "originalPath": "reference-original/corpus/timeseries/SER-7D32751D28.csv",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/timeseries/SER-8E14495589.csv",
+    "sourceSha256": "6dc39f3b273c56b610e120ea4cfc79815b939c0c14fa7b457d2079f309ba569a",
+    "originalPath": "reference-original/corpus/timeseries/SER-8E14495589.csv",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/timeseries/SER-918A74DE1C.csv",
+    "sourceSha256": "0496f7ac70e0137f498ce9ae22ee53256ba74561ddc8f401a0311fc9212a10eb",
+    "originalPath": "reference-original/corpus/timeseries/SER-918A74DE1C.csv",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/timeseries/SER-99E58F9EAF.csv",
+    "sourceSha256": "b3d0f37669fe9271239305fb1db656da0ce7090396a6d1e09c5e463c9a54c836",
+    "originalPath": "reference-original/corpus/timeseries/SER-99E58F9EAF.csv",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/timeseries/SER-9B05CA7795.csv",
+    "sourceSha256": "399f67da2396db5cb8524119d5012d1a3ffeb8ff11c46ba0ce661d6a008627e7",
+    "originalPath": "reference-original/corpus/timeseries/SER-9B05CA7795.csv",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/timeseries/SER-A20073A94F.csv",
+    "sourceSha256": "aae5ee4157f869589c26f5590e0abd03381184f5bb381dac0182c9e4395c98ac",
+    "originalPath": "reference-original/corpus/timeseries/SER-A20073A94F.csv",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/timeseries/SER-BC5163F9B9.csv",
+    "sourceSha256": "041d0dbcf331f0bf5616d7ba5013185646486a6a075d667975adb66a3abdeadc",
+    "originalPath": "reference-original/corpus/timeseries/SER-BC5163F9B9.csv",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/timeseries/SER-ED84CFDA89.csv",
+    "sourceSha256": "aca395cb21ac5d388c7263bb184acdf6ac7cc1ee0b25304a2b0f6f48751665b1",
+    "originalPath": "reference-original/corpus/timeseries/SER-ED84CFDA89.csv",
+    "derivedFor": []
+  },
+  {
+    "sourcePath": "corpus/timeseries/SER-F1AF2FDA1B.csv",
+    "sourceSha256": "acf48db4bc356bbfcfe59a22f120d31f8f29aafb45e18400dbd4254c62f159bf",
+    "originalPath": "reference-original/corpus/timeseries/SER-F1AF2FDA1B.csv",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  },
+  {
+    "sourcePath": "corpus/timeseries/SER-FB81C6E025.csv",
+    "sourceSha256": "428c339ffc669daef5010e7c6c3ef5cc7e0beb36e7a0a6862de2ceb655d0e9e1",
+    "originalPath": "reference-original/corpus/timeseries/SER-FB81C6E025.csv",
+    "derivedFor": [
+      "ENT-734C3223"
+    ]
+  }
+]

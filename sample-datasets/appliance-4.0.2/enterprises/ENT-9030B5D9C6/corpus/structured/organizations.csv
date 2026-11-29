@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-9030B5D9C6,致衡塑胶模拟有限公司,零件供应,True,,,,滤网框/水路塑件
+节点,ENT-9030B5D9C6,江阴工厂_PLASTIC,,,NODE-230C57E894,供应工厂,江阴,滤网框/水路塑件

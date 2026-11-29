@@ -89,10 +89,10 @@ def maintenance_run_path(job,workspace_root=None):
 
 def describe_job(job,workspace_root=None):
  require(job.isdigit(),'INVALID_JOB_ID')
- lines=subprocess.check_output(['squeue','-h','-j',job,'-o','%i|%u|%T|%P'],universal_newlines=True,timeout=20).strip().splitlines()
+ lines=subprocess.check_output(['squeue','-h','-j',job,'-o','%i|%u|%T|%b'],universal_newlines=True,timeout=20).strip().splitlines()
  require(len(lines)==1,'RUNNING_OWNED_CPU_JOB_REQUIRED')
  fields=lines[0].split('|')
- require(fields[0]==job and fields[1]==pwd.getpwuid(os.getuid()).pw_name and fields[2]=='RUNNING' and fields[3] in ['amd','intel','fata'],'RUNNING_OWNED_CPU_JOB_REQUIRED')
+ require(len(fields)==4 and fields[0]==job and fields[1]==pwd.getpwuid(os.getuid()).pw_name and fields[2]=='RUNNING' and fields[3].strip().lower() in ['n/a','(null)','none',''],'RUNNING_OWNED_CPU_JOB_REQUIRED')
  run=maintenance_run_path(job,workspace_root)
  value=json.loads(private_path(run/'identity-maintenance-binding.json').read_text())
  require(value.get('jobId')==job,'BINDING_JOB_MISMATCH')

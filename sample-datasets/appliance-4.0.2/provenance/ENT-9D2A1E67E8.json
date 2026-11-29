@@ -1,0 +1,368 @@
+{
+  "enterpriseId": "ENT-9D2A1E67E8",
+  "ruleVersion": "enterprise-responsibility-v4",
+  "files": [
+    {
+      "path": "corpus/structured/contracts.csv",
+      "sha256": "6cd462b3bc545882436288d2c423cd01bf0827f94b9ea1253105c68506c7b7bf",
+      "kind": "ROW_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/contracts.csv",
+      "sourceFileId": "5d12325e-1c0e-53fa-a8a6-f932a29916f6",
+      "sourceSha256": "78db7a8a7dd773702478996cd2e0756518006376ab5186601baa6b9bac87480b",
+      "locations": [
+        {
+          "recordId": "CON-5A6142190F",
+          "source": {
+            "row": 13
+          },
+          "view": {
+            "row": 2
+          },
+          "locator": "row 2"
+        },
+        {
+          "recordId": "CON-198D6229EC",
+          "source": {
+            "row": 16
+          },
+          "view": {
+            "row": 3
+          },
+          "locator": "row 3"
+        },
+        {
+          "recordId": "CON-4DC9E20AA8",
+          "source": {
+            "row": 19
+          },
+          "view": {
+            "row": 4
+          },
+          "locator": "row 4"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/customer_fulfilment_CUST4.xlsx",
+      "sha256": "3035f1b143d54e48119534dd71878f9318077f6437e7805ba415500bf50fe3e3",
+      "kind": "XLSX_VISIBLE_TYPED_CELL_REBUILD",
+      "formulaProjectionRule": "AUTHORIZED_RANGE_AGGREGATES_V1",
+      "sourcePath": "corpus/structured/customer_fulfilment_CUST4.xlsx",
+      "sourceFileId": "e71759ae-7e3a-5944-821a-075bf4904462",
+      "sourceSha256": "8752d9d863ded9046b384b7d659a769dbc6172e449cd8c93655ac1b198d8c85f",
+      "locations": [
+        {
+          "recordId": "SL-3E8A71625E",
+          "source": {
+            "sheet": "订单履约",
+            "row": 8
+          },
+          "view": {
+            "sheet": "订单履约",
+            "row": 2
+          },
+          "locator": "订单履约!A2"
+        },
+        {
+          "recordId": "SL-1C34757968",
+          "source": {
+            "sheet": "订单履约",
+            "row": 9
+          },
+          "view": {
+            "sheet": "订单履约",
+            "row": 3
+          },
+          "locator": "订单履约!A3"
+        },
+        {
+          "recordId": "SL-03F30F35A5",
+          "source": {
+            "sheet": "订单履约",
+            "row": 10
+          },
+          "view": {
+            "sheet": "订单履约",
+            "row": 4
+          },
+          "locator": "订单履约!A4"
+        },
+        {
+          "recordId": "DL-0806E8115A",
+          "source": {
+            "sheet": "签收明细",
+            "row": 8
+          },
+          "view": {
+            "sheet": "签收明细",
+            "row": 2
+          },
+          "locator": "签收明细!A2"
+        },
+        {
+          "recordId": "DL-E451F7FD20",
+          "source": {
+            "sheet": "签收明细",
+            "row": 9
+          },
+          "view": {
+            "sheet": "签收明细",
+            "row": 3
+          },
+          "locator": "签收明细!A3"
+        },
+        {
+          "recordId": "DL-DC1AAF39AA",
+          "source": {
+            "sheet": "签收明细",
+            "row": 10
+          },
+          "view": {
+            "sheet": "签收明细",
+            "row": 4
+          },
+          "locator": "签收明细!A4"
+        },
+        {
+          "recordId": "DL-3215A6B8A8",
+          "source": {
+            "sheet": "签收明细",
+            "row": 11
+          },
+          "view": {
+            "sheet": "签收明细",
+            "row": 5
+          },
+          "locator": "签收明细!A5"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/customer_ledger_CUST4.csv",
+      "sha256": "801aa6dbc11ba3a9c610b0042d0f4687d29481c8c48a1138ac6d18b5a58121a1",
+      "kind": "ROW_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/customer_ledger_CUST4.csv",
+      "sourceFileId": "467c1ebe-3312-5309-ac5b-afb7d4d0fbbf",
+      "sourceSha256": "c4bed1d280068709084f588074c37e9fd98ec35ce0348073ee1ef62cb8c4a43c",
+      "locations": [
+        {
+          "recordId": "SL-3E8A71625E",
+          "source": {
+            "row": 2
+          },
+          "view": {
+            "row": 2
+          },
+          "locator": "row 2"
+        },
+        {
+          "recordId": "SL-1C34757968",
+          "source": {
+            "row": 3
+          },
+          "view": {
+            "row": 3
+          },
+          "locator": "row 3"
+        },
+        {
+          "recordId": "SL-03F30F35A5",
+          "source": {
+            "row": 4
+          },
+          "view": {
+            "row": 4
+          },
+          "locator": "row 4"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/organizations.csv",
+      "sha256": "d7feec7b7534b514f2558603e8e7359b401badb2ef61173091ce01ee3e052c78",
+      "kind": "ROW_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/organizations.csv",
+      "sourceFileId": "8fda23a6-2114-5480-9f4d-5bb8946cbd46",
+      "sourceSha256": "d311713c9741debebfa050bf936dbd163f54dda8bf9d80a5879ab83bb18cfd7c",
+      "locations": [
+        {
+          "recordId": "ENT-9D2A1E67E8",
+          "source": {
+            "row": 51
+          },
+          "view": {
+            "row": 2
+          },
+          "locator": "row 2"
+        },
+        {
+          "recordId": "NODE-481EEAE181",
+          "source": {
+            "row": 52
+          },
+          "view": {
+            "row": 3
+          },
+          "locator": "row 3"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/resources_expansion.json",
+      "sha256": "bbc0d99df27baf25fd4486b738c5b5c593e39b2fa1999938c82464f724d413cd",
+      "kind": "JSON_POINTER_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/resources_expansion.json",
+      "sourceFileId": "e76f833a-e12e-58e1-a8d9-c660ef96baa8",
+      "sourceSha256": "75901272411b926e616f0efc34cd7cded86037ea029c0a15577821b66ad71fca",
+      "locations": [
+        {
+          "recordId": "SENSOR-25082C3B96",
+          "source": {
+            "jsonPointer": "/equipment/73"
+          },
+          "view": {
+            "jsonPointer": "/equipment/0"
+          },
+          "locator": "/equipment/0"
+        },
+        {
+          "recordId": "SENSOR-25082C3B96",
+          "source": {
+            "jsonPointer": "/measurement_series/13"
+          },
+          "view": {
+            "jsonPointer": "/measurement_series/0"
+          },
+          "locator": "/measurement_series/0"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/party_sales.csv",
+      "sha256": "6c3609d8375bff52ac5c7abb54d9a146feaca626160b31f23423a5e17acc5d49",
+      "kind": "EXPLICIT_PARTY_COLUMN_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/sales.csv",
+      "sourceFileId": "89c96ac3-6ae5-553c-9897-2863e8bb17d2",
+      "sourceSha256": "53b8cff90d306653a801566a54bb52f29c2f2b3e9249cb1df434f9dda8c49c5f",
+      "locations": [
+        {
+          "recordId": "SL-3E8A71625E",
+          "source": {
+            "row": 25
+          },
+          "view": {
+            "row": 2
+          },
+          "locator": "row 2"
+        },
+        {
+          "recordId": "SL-1C34757968",
+          "source": {
+            "row": 28
+          },
+          "view": {
+            "row": 3
+          },
+          "locator": "row 3"
+        },
+        {
+          "recordId": "SL-03F30F35A5",
+          "source": {
+            "row": 31
+          },
+          "view": {
+            "row": 4
+          },
+          "locator": "row 4"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/party_deliveries.csv",
+      "sha256": "2cfd133c1ab6a84aa98de2c99e4afea2c7e2212ab4c1df513e0adc65164476c2",
+      "kind": "EXPLICIT_PARTY_COLUMN_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/deliveries.csv",
+      "sourceFileId": "82180197-9702-52ff-9741-c0b9d8232a81",
+      "sourceSha256": "41d630e6c73910925f7555f2514b2f24eb5517488b7d8239aebdc04c0de63e1e",
+      "locations": [
+        {
+          "recordId": "DL-0806E8115A",
+          "source": {
+            "row": 31
+          },
+          "view": {
+            "row": 2
+          },
+          "locator": "row 2"
+        },
+        {
+          "recordId": "DL-E451F7FD20",
+          "source": {
+            "row": 34
+          },
+          "view": {
+            "row": 3
+          },
+          "locator": "row 3"
+        },
+        {
+          "recordId": "DL-DC1AAF39AA",
+          "source": {
+            "row": 37
+          },
+          "view": {
+            "row": 4
+          },
+          "locator": "row 4"
+        },
+        {
+          "recordId": "DL-3215A6B8A8",
+          "source": {
+            "row": 38
+          },
+          "view": {
+            "row": 5
+          },
+          "locator": "row 5"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/party_services.csv",
+      "sha256": "162a1d871f154a8d79de2472c1fc95b317caffe808ae625823be0a810f0fbe5b",
+      "kind": "EXPLICIT_PARTY_COLUMN_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/services.csv",
+      "sourceFileId": "1a238d54-fbfa-576d-8679-ac27e84862ed",
+      "sourceSha256": "08c8a98fb9d4360feb4a28bee8ee2e6ef2d426f660b573e35dfab051d0eed137",
+      "locations": [
+        {
+          "recordId": "SVC-6129E250B2",
+          "source": {
+            "row": 13
+          },
+          "view": {
+            "row": 2
+          },
+          "locator": "row 2"
+        },
+        {
+          "recordId": "SVC-9FFEF14FA5",
+          "source": {
+            "row": 16
+          },
+          "view": {
+            "row": 3
+          },
+          "locator": "row 3"
+        }
+      ]
+    }
+  ]
+}

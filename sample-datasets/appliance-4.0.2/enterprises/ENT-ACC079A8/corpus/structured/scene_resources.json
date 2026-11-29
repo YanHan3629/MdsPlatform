@@ -1,0 +1,1 @@
+{"version":"enterprise-responsibility-v4","simulation":true,"scope_enterprise_id":"ENT-ACC079A8","timezone":"Asia/Shanghai","slots":[{"slot_id":"LOC-170AFF56","node_id":"NODE-038C3604","name":"中央仓成品位","status":"可用"},{"slot_id":"LOC-268BFBE8","node_id":"NODE-038C3604","name":"中央仓发运暂存位","status":"已拣待发"}]}

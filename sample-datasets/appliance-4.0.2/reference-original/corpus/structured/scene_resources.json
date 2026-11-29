@@ -1,0 +1,432 @@
+{
+  "version": "4.0.2",
+  "simulation": true,
+  "timezone": "Asia/Shanghai",
+  "trace_links": [
+    {
+      "link_id": "LINK-F6C4C486",
+      "temporary_unit_id": "TEMP-4AED8494",
+      "temporary_created_at": "2026-09-09T08:08:00+08:00",
+      "manufacturing_batch_id": "MB-9EEBDDEB",
+      "sku_id": "SKU-W10",
+      "serial_id": "SN-DF0D64FD",
+      "serial_created_at": "2026-09-09T12:00:00+08:00",
+      "linked_at": "2026-09-09T12:00:00+08:00",
+      "mapping_nature": "装配完成后建立追溯映射；先前工位未扫描成品序列号"
+    }
+  ],
+  "stations": [
+    {
+      "station_id": "STN-074513E8",
+      "node_id": "NODE-AD64777A",
+      "owner_id": "ENT-5264A0E6",
+      "name": "门铰链专用精修单元 CL-R330",
+      "equipment_id": "EQ-5E1E6654",
+      "equipment_name": "工位工具组：加工设备/量具；不表示单一通用机器",
+      "scene": "零件生产"
+    },
+    {
+      "station_id": "STN-1345EFBF",
+      "node_id": "NODE-AD64777A",
+      "owner_id": "ENT-5264A0E6",
+      "name": "门铰链专用精修单元 CL-R500",
+      "equipment_id": "EQ-0F1EC97D",
+      "equipment_name": "工位工具组：加工设备/量具；不表示单一通用机器",
+      "scene": "零件生产"
+    },
+    {
+      "station_id": "STN-735B7513",
+      "node_id": "NODE-AD64777A",
+      "owner_id": "ENT-5264A0E6",
+      "name": "排水叶轮专用精修单元 CL-W10",
+      "equipment_id": "EQ-19DF2628",
+      "equipment_name": "工位工具组：加工设备/量具；不表示单一通用机器",
+      "scene": "零件生产"
+    },
+    {
+      "station_id": "STN-5B067E1B",
+      "node_id": "NODE-AD64777A",
+      "owner_id": "ENT-5264A0E6",
+      "name": "排水阀专用精修单元 CL-W8",
+      "equipment_id": "EQ-AB95802A",
+      "equipment_name": "工位工具组：加工设备/量具；不表示单一通用机器",
+      "scene": "零件生产"
+    },
+    {
+      "station_id": "STN-3661AB36",
+      "node_id": "NODE-AD64777A",
+      "owner_id": "ENT-5264A0E6",
+      "name": "安装支架专用精修单元 CL-A35",
+      "equipment_id": "EQ-021B75A8",
+      "equipment_name": "工位工具组：加工设备/量具；不表示单一通用机器",
+      "scene": "零件生产"
+    },
+    {
+      "station_id": "STN-065018BD",
+      "node_id": "NODE-AD64777A",
+      "owner_id": "ENT-5264A0E6",
+      "name": "安装支架专用精修单元 CL-A72",
+      "equipment_id": "EQ-255E098C",
+      "equipment_name": "工位工具组：加工设备/量具；不表示单一通用机器",
+      "scene": "零件生产"
+    },
+    {
+      "station_id": "STN-17F858AA",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "三门风冷组装工位",
+      "equipment_id": "EQ-4F62D3CA",
+      "equipment_name": "专用装配工装与检测台",
+      "scene": "整机组装",
+      "timing_basis": "原创模拟小批组装窗口，非标准节拍；工序1准备12分钟+批量×14分钟/台或套；工序2准备12分钟+批量×24分钟/台或套；工序3准备10分钟+批量×12分钟/台或套；开工后12分钟开始选定工序，两次交接间隔10、8分钟；选定工序外为其他装配/等待及最终交接，全部在原12:00装配完成前结束。"
+    },
+    {
+      "station_id": "STN-7AD344D3",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "十字门变频风冷组装工位",
+      "equipment_id": "EQ-C0F5135F",
+      "equipment_name": "专用装配工装与检测台",
+      "scene": "整机组装",
+      "timing_basis": "原创模拟小批组装窗口，非标准节拍；工序1准备12分钟+批量×12分钟/台或套；工序2准备10分钟+批量×14分钟/台或套；工序3准备12分钟+批量×14分钟/台或套；开工后18分钟开始选定工序，两次交接间隔8、6分钟；选定工序外为其他装配/等待及最终交接，全部在原12:00装配完成前结束。"
+    },
+    {
+      "station_id": "STN-BC509CC7",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "前开门滚筒组装工位",
+      "equipment_id": "EQ-93024C4B",
+      "equipment_name": "专用装配工装与检测台",
+      "scene": "整机组装",
+      "timing_basis": "原创模拟小批组装窗口，非标准节拍；首工序56分钟含安装准备18分钟、首批代表单元08:30至09:00功能窗口及末段复核8分钟；工序2准备12分钟+批量×20分钟/台或套；工序3准备10分钟+批量×11分钟/台或套；开工后12分钟开始选定工序，两次交接间隔9、8分钟；选定工序外为其他装配/等待及最终交接，全部在原12:00装配完成前结束。"
+    },
+    {
+      "station_id": "STN-8E54FFC7",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "顶开门波轮组装工位",
+      "equipment_id": "EQ-4CFF9885",
+      "equipment_name": "专用装配工装与检测台",
+      "scene": "整机组装",
+      "timing_basis": "原创模拟小批组装窗口，非标准节拍；工序1准备10分钟+批量×9分钟/台或套；工序2准备14分钟+批量×15分钟/台或套；工序3准备10分钟+批量×8分钟/台或套；开工后10分钟开始选定工序，两次交接间隔8、7分钟；选定工序外为其他装配/等待及最终交接，全部在原12:00装配完成前结束。"
+    },
+    {
+      "station_id": "STN-D148EBCB",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "壁挂分体组装工位",
+      "equipment_id": "EQ-BEE96239",
+      "equipment_name": "专用装配工装与检测台",
+      "scene": "整机组装",
+      "timing_basis": "原创模拟小批组装窗口，非标准节拍；工序1准备10分钟+批量×18分钟/台或套；工序2准备8分钟+批量×12分钟/台或套；工序3准备4分钟+批量×3分钟/台或套；开工后15分钟开始选定工序，两次交接间隔8、6分钟；选定工序外为其他装配/等待及最终交接，全部在原12:00装配完成前结束。"
+    },
+    {
+      "station_id": "STN-CF4DA6FE",
+      "node_id": "NODE-06C58EBF",
+      "owner_id": "ENT-FF29F425",
+      "name": "立式柜式分体组装工位",
+      "equipment_id": "EQ-A4A0CFC5",
+      "equipment_name": "专用装配工装与检测台",
+      "scene": "整机组装",
+      "timing_basis": "原创模拟小批组装窗口，非标准节拍；工序1准备10分钟+批量×20分钟/台或套；工序2准备12分钟+批量×15分钟/台或套；工序3准备4分钟+批量×2分钟/台或套；开工后20分钟开始选定工序，两次交接间隔8、5分钟；选定工序外为其他装配/等待及最终交接，全部在原12:00装配完成前结束。"
+    }
+  ],
+  "process_routes": [
+    {
+      "process_id": "PROC-3AF6C39F",
+      "revision": "A",
+      "part_id": "PART-732A1F05",
+      "sku_id": "SKU-R330",
+      "operations": [
+        "板件孔加工与去毛刺",
+        "轴套压装/连接",
+        "通止规与孔位检验"
+      ],
+      "scope": [
+        "合格板/轴套半成品套件；板80x30x4",
+        "轴套外径12/内径6，定位于(72,15)",
+        "2安装孔/轴套口；演示检验"
+      ],
+      "timing_basis": "原创模拟小批窗口，非行业标准工时；工序1准备/设定10分钟+4件×3分钟=22分钟；工序2准备/设定6分钟+4件×2分钟=14分钟；工序3准备/设定8分钟+4件×1分钟=12分钟；两次转序分别4、3分钟；末工序含量具准备、首件测量和全批清点。",
+      "source_ids": [
+        "EXP-S01",
+        "EXP-S02",
+        "EXP-S03"
+      ],
+      "assumption_id": "EXP-H01"
+    },
+    {
+      "process_id": "PROC-A0229C94",
+      "revision": "A",
+      "part_id": "PART-B7AE1420",
+      "sku_id": "SKU-R500",
+      "operations": [
+        "H2厚板接口精修",
+        "专用门连接件配合加工",
+        "定位距与表面检验"
+      ],
+      "scope": [
+        "板95x35x5，与H1不同",
+        "四门型号选定左上接口，其他铰链不展开",
+        "独立接口，禁止与R330替换"
+      ],
+      "timing_basis": "原创模拟小批窗口，非行业标准工时；工序1准备/设定12分钟+4件×4分钟=28分钟；工序2准备/设定8分钟+4件×3分钟=20分钟；工序3准备/设定8分钟+4件×2分钟=16分钟；两次转序分别5、4分钟；末工序含量具准备、首件测量和全批清点。",
+      "source_ids": [
+        "EXP-S01",
+        "EXP-S02",
+        "EXP-S03"
+      ],
+      "assumption_id": "EXP-H01"
+    },
+    {
+      "process_id": "PROC-F8ADB279",
+      "revision": "A",
+      "part_id": "PART-6E832CFA",
+      "sku_id": "SKU-W10",
+      "operations": [
+        "POM注塑毛坯清理浇口",
+        "轴孔精修与清洁",
+        "轴孔/6叶片检验"
+      ],
+      "scope": [
+        "外购合格毛坯，注塑上游不展开",
+        "底盘48x3，轮毂16/6，避免过切",
+        "本工单仅合格补货4件；异常原2件不在加工展开范围"
+      ],
+      "timing_basis": "原创模拟小批窗口，非行业标准工时；工序1准备/设定5分钟+4件×1.5分钟=11分钟；工序2准备/设定10分钟+4件×2分钟=18分钟；工序3准备/设定6分钟+4件×1.5分钟=12分钟；两次转序分别3、3分钟；末工序含量具准备、首件测量和全批清点。",
+      "source_ids": [
+        "EXP-S01",
+        "EXP-S02",
+        "EXP-S03"
+      ],
+      "assumption_id": "EXP-H01"
+    },
+    {
+      "process_id": "PROC-1DDCA8AF",
+      "revision": "A",
+      "part_id": "PART-4563572E",
+      "sku_id": "SKU-W8",
+      "operations": [
+        "阀体毛坯接口整修",
+        "阀芯密封配合处理",
+        "重力阀出口/密封检验"
+      ],
+      "scope": [
+        "外购阀体/阀芯套件；不是W10叶轮",
+        "竖桶重力排水接口",
+        "出口30mm，低压模拟注水检验"
+      ],
+      "timing_basis": "原创模拟小批窗口，非行业标准工时；工序1准备/设定8分钟+4件×2分钟=16分钟；工序2准备/设定6分钟+4件×3分钟=18分钟；工序3准备/设定8分钟+4件×2分钟=16分钟；两次转序分别4、5分钟；末工序含量具准备、首件测量和全批清点。",
+      "source_ids": [
+        "EXP-S01",
+        "EXP-S02",
+        "EXP-S03"
+      ],
+      "assumption_id": "EXP-H01"
+    },
+    {
+      "process_id": "PROC-3843E61C",
+      "revision": "A",
+      "part_id": "PART-FC46BD0E",
+      "sku_id": "SKU-A35",
+      "operations": [
+        "预成形L毛坯4孔精加工",
+        "孔口去毛刺与表面整理",
+        "90度接口及孔径检验"
+      ],
+      "scope": [
+        "外购预折弯L半成品，80x40x60x4；弯曲半径不展开",
+        "底孔2/壁孔2；定位配件，不是外机承重件",
+        "CAD尖角为工程简化，未据此指定零弯曲半径工艺"
+      ],
+      "timing_basis": "原创模拟小批窗口，非行业标准工时；工序1准备/设定12分钟+8件×2分钟=28分钟；工序2准备/设定4分钟+8件×1分钟=12分钟；工序3准备/设定8分钟+8件×1分钟=16分钟；两次转序分别5、4分钟；末工序含量具准备、首件测量和全批清点。",
+      "source_ids": [
+        "EXP-S01",
+        "EXP-S02",
+        "EXP-S03"
+      ],
+      "assumption_id": "EXP-H01"
+    },
+    {
+      "process_id": "PROC-21AFB8A9",
+      "revision": "A",
+      "part_id": "PART-F25D1000",
+      "sku_id": "SKU-A72",
+      "operations": [
+        "地脚板毛坯边缘精修",
+        "专用固定接口加工",
+        "板厚与外形接口复核"
+      ],
+      "scope": [
+        "板100x60x5，柜机落地固定配件",
+        "不同于壁挂机L定位支架",
+        "仅精修工艺示例，不新增模型"
+      ],
+      "timing_basis": "原创模拟小批窗口，非行业标准工时；工序1准备/设定8分钟+4件×2分钟=16分钟；工序2准备/设定12分钟+4件×3分钟=24分钟；工序3准备/设定6分钟+4件×2分钟=14分钟；两次转序分别5、4分钟；末工序含量具准备、首件测量和全批清点。",
+      "source_ids": [
+        "EXP-S01",
+        "EXP-S02",
+        "EXP-S03"
+      ],
+      "assumption_id": "EXP-H01"
+    }
+  ],
+  "input_lots": [
+    {
+      "input_lot_id": "INPUT-D54DD80B",
+      "sku_id": "SKU-R330",
+      "work_order_id": "SWO-32170A4E",
+      "available_at": "2026-09-04T12:50:00+08:00",
+      "opening_quantity": 4,
+      "unit": "个",
+      "source": "外购合格半成品期初假设；上游交易不展开"
+    },
+    {
+      "input_lot_id": "INPUT-49505691",
+      "sku_id": "SKU-R500",
+      "work_order_id": "SWO-12A94B9A",
+      "available_at": "2026-09-04T13:05:00+08:00",
+      "opening_quantity": 4,
+      "unit": "个",
+      "source": "外购合格半成品期初假设；上游交易不展开"
+    },
+    {
+      "input_lot_id": "INPUT-D8276902",
+      "sku_id": "SKU-W10",
+      "work_order_id": "SWO-1D99C12B",
+      "available_at": "2026-09-06T13:45:00+08:00",
+      "opening_quantity": 4,
+      "unit": "个",
+      "source": "外购合格半成品期初假设；上游交易不展开"
+    },
+    {
+      "input_lot_id": "INPUT-6089285C",
+      "sku_id": "SKU-W8",
+      "work_order_id": "SWO-68C5748B",
+      "available_at": "2026-09-04T13:20:00+08:00",
+      "opening_quantity": 4,
+      "unit": "个",
+      "source": "外购合格半成品期初假设；上游交易不展开"
+    },
+    {
+      "input_lot_id": "INPUT-F8D101B8",
+      "sku_id": "SKU-A35",
+      "work_order_id": "SWO-6DE2DFFA",
+      "available_at": "2026-09-04T12:55:00+08:00",
+      "opening_quantity": 8,
+      "unit": "个",
+      "source": "外购合格半成品期初假设；上游交易不展开"
+    },
+    {
+      "input_lot_id": "INPUT-6A35F583",
+      "sku_id": "SKU-A72",
+      "work_order_id": "SWO-5D73CB61",
+      "available_at": "2026-09-04T13:50:00+08:00",
+      "opening_quantity": 4,
+      "unit": "个",
+      "source": "外购合格半成品期初假设；上游交易不展开"
+    }
+  ],
+  "slots": [
+    {
+      "slot_id": "LOC-A9ECE26A",
+      "node_id": "NODE-06C58EBF",
+      "name": "工厂待检收货位",
+      "status": "待检"
+    },
+    {
+      "slot_id": "LOC-DC57E3B5",
+      "node_id": "NODE-06C58EBF",
+      "name": "工厂合格关键件位",
+      "status": "可用"
+    },
+    {
+      "slot_id": "LOC-2563AF57",
+      "node_id": "NODE-06C58EBF",
+      "name": "工厂异常隔离位",
+      "status": "隔离"
+    },
+    {
+      "slot_id": "LOC-170AFF56",
+      "node_id": "NODE-038C3604",
+      "name": "中央仓成品位",
+      "status": "可用"
+    },
+    {
+      "slot_id": "LOC-268BFBE8",
+      "node_id": "NODE-038C3604",
+      "name": "中央仓发运暂存位",
+      "status": "已拣待发"
+    }
+  ],
+  "vehicles": [
+    {
+      "vehicle_id": "VEH-05EAA90F",
+      "owner_id": "ENT-EAE985EA",
+      "name": "南京线路封闭厢式运输车",
+      "payload_kg": 2000,
+      "volume_m3": 30,
+      "scope": "模拟整机小批运输，非冷链"
+    },
+    {
+      "vehicle_id": "VEH-FE519183",
+      "owner_id": "ENT-EAE985EA",
+      "name": "镇江线路封闭厢式运输车",
+      "payload_kg": 2000,
+      "volume_m3": 30,
+      "scope": "模拟整机小批运输，非冷链"
+    }
+  ],
+  "inventory_scope": {
+    "scope_start": "2026-09-05T10:00:00+08:00",
+    "scope_end": "2026-09-17T12:00:00+08:00",
+    "opening_quantity": 0,
+    "tracked_supplier_batch_ids": [
+      "SB-1E3B8B03",
+      "SB-85CE4AB0",
+      "SB-31C03925",
+      "SB-AA0D1F9E",
+      "SB-5C6B0FDE",
+      "SB-7B035726",
+      "SB-7119EEBF"
+    ],
+    "tracked_finished_batch_ids": [
+      "FG-F41CF236",
+      "FG-85D9A9E0",
+      "FG-41EBDDA0",
+      "FG-9924DA8F",
+      "FG-8A818FE7",
+      "FG-A560D05C",
+      "FG-F2FE5230",
+      "FG-7429EAC5"
+    ],
+    "excluded_part_ids": [
+      "PART-E6FAE415",
+      "PART-7F5DA46C",
+      "PART-181525A0",
+      "PART-E08AB3DA",
+      "PART-AAD970BF",
+      "PART-0F417DE6",
+      "PART-9340E86A",
+      "PART-11B378F3",
+      "PART-058BF80E",
+      "PART-CF542753",
+      "PART-0F9D73C0",
+      "PART-C567E239"
+    ],
+    "description": "选定关键件来料/隔离/领用和全部成品；其余12料号沿用原业务，不宣称本表覆盖全厂库存"
+  },
+  "sensors": [
+    {
+      "sensor_id": "SENSOR-7B51EF9E",
+      "name": "车厢空气温湿度模拟测点",
+      "shipment_id": "SHIP-0F1113E1",
+      "owner_id": "ENT-EAE985EA",
+      "measurement_units": {
+        "cargo_air_c": "°C",
+        "relative_humidity_pct": "%"
+      },
+      "scope": "只表示车厢，不表示GPS或产品内部"
+    }
+  ]
+}

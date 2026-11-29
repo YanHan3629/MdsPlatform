@@ -1,0 +1,320 @@
+{
+  "sources": [
+    {
+      "source_id": "S01",
+      "publisher": "海尔集团技术资料",
+      "url": "https://www.haier.com/group/tech/news/20240315_236340.shtml",
+      "accessed_date": "2026-10-07",
+      "supports": "三门无霜结构先例；330L与600x650x1850均为独立设计假设",
+      "reuse": "仅自写简短摘要，未下载原图/全文",
+      "source_type": "公开参考"
+    },
+    {
+      "source_id": "S02",
+      "publisher": "海尔型号规格",
+      "url": "https://www.haier.com/cooling/20230912_214163.shtml",
+      "accessed_date": "2026-10-07",
+      "supports": "501L十字门变频结构范围；模拟选500L",
+      "reuse": "仅自写简短摘要，未下载原图/全文",
+      "source_type": "公开参考"
+    },
+    {
+      "source_id": "S03",
+      "publisher": "Haier Australia",
+      "url": "https://www.haier.com.au/laundry/washing-machines/10kg-500-series-front-loader-washing-machine-ultra-fresh-air-hwf10dw2-62390.html",
+      "accessed_date": "2026-10-07",
+      "supports": "前开门10kg/1400rpm及595x850mm量级；深度610为模拟设计",
+      "reuse": "仅自写简短摘要，未下载原图/全文",
+      "source_type": "公开参考"
+    },
+    {
+      "source_id": "S04",
+      "publisher": "Haier Australia",
+      "url": "https://www.haier.com.au/laundry/washing-machines/8kg-500-series-top-loader-washing-machine-hwt08an1-62348.html",
+      "accessed_date": "2026-10-07",
+      "supports": "顶开门8kg/750rpm/580x590x1015；无中央搅拌柱",
+      "reuse": "仅自写简短摘要，未下载原图/全文",
+      "source_type": "公开参考"
+    },
+    {
+      "source_id": "S05",
+      "publisher": "海尔壁挂空调规格",
+      "url": "https://www.haier.com/air_conditioners/20221220_204079.shtml",
+      "accessed_date": "2026-10-07",
+      "supports": "3500W能力/840W输入，910x195x300内机量级",
+      "reuse": "仅自写简短摘要，未下载原图/全文",
+      "source_type": "公开参考"
+    },
+    {
+      "source_id": "S06",
+      "publisher": "海尔柜式空调规格",
+      "url": "https://www.haier.com/air_conditioners/20130717_99759.shtml",
+      "accessed_date": "2026-10-07",
+      "supports": "7200W柜机/530x310x1810量级；模拟R32与2100W输入独立假设",
+      "reuse": "仅自写简短摘要，未下载原图/全文",
+      "source_type": "公开参考"
+    },
+    {
+      "source_id": "S07",
+      "publisher": "AEG官方备件",
+      "url": "https://shop.aeg.co.uk/laundry/washing-machines/motors-pumps/askoll-washing-machine-drain-pump/p/1240180065",
+      "accessed_date": "2026-10-07",
+      "supports": "洗衣机排水泵220/240V、50Hz与兼容性检查原则；不支持本叶轮精确尺寸",
+      "reuse": "仅自写简短摘要，未下载原图/全文",
+      "source_type": "公开参考"
+    },
+    {
+      "source_id": "S08",
+      "publisher": "Haier官方安装资料",
+      "url": "https://www.haierappliances.com/content/downloads/ductless/MRV-S-Series/Haier-MRV-S-Slim-Duct-Service-Manual-1018.pdf",
+      "accessed_date": "2026-10-07",
+      "supports": "排水下坡和注水验证原理；风管机资料只支持一般原理，壁挂机25mm/m与300mL为模拟设计",
+      "reuse": "仅自写简短摘要，未下载原图/全文",
+      "source_type": "公开参考"
+    },
+    {
+      "source_id": "S09",
+      "publisher": "CadQuery官方文档",
+      "url": "https://cadquery.readthedocs.io/en/stable/importexport.html",
+      "accessed_date": "2026-10-07",
+      "supports": "STEP导出、重导入与默认毫米坐标方法",
+      "reuse": "仅自写简短摘要，未下载原图/全文",
+      "source_type": "公开参考"
+    },
+    {
+      "source_id": "EXP-S01",
+      "publisher": "Protolabs",
+      "url": "https://www.protolabs.com/services/sheet-metal-fabrication/design-guidelines/",
+      "accessed_date": "2026-10-09",
+      "supports": "孔、板厚、折弯与接口需分别检查的一般方法；不支持本模拟零件精确工艺",
+      "source_type": "公开制造参考"
+    },
+    {
+      "source_id": "EXP-S02",
+      "publisher": "Sandvik Coromant",
+      "url": "https://videos.sandvik.coromant.com/chip-formation-in-indexable",
+      "accessed_date": "2026-10-09",
+      "supports": "孔加工切屑控制与孔质量的一般关系；不指定本零件切削参数",
+      "source_type": "公开制造参考"
+    },
+    {
+      "source_id": "EXP-S03",
+      "publisher": "BASF",
+      "url": "https://plastics-rubber.basf.com/emea/en/performance_polymers/industries/pp_medical_technology/products/ultraform",
+      "accessed_date": "2026-10-09",
+      "supports": "POM为工程塑料，适用机械部件；叶轮选POM是原创假设，无品牌牌号声明",
+      "source_type": "公开制造参考"
+    }
+  ],
+  "assumptions": [
+    {
+      "assumption_id": "H01",
+      "description": "全部企业/业务/测量为原创模拟；2026年9月1-21日Asia/Shanghai；不声称经营事实",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "H02",
+      "description": "检验限值、抽样全数及时序扰动为演示设定，不冒称国家标准或认证。各限值在quality.csv逐行明示",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "H03",
+      "description": "所有零件精确尺寸/接口/单价为原创工程设计；仅关键3项/SKU，无完整成本与毛利；18料号不互换",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "H04",
+      "description": "金额为CNY含税，每行数量乘单价ROUND_HALF_UP至0.01元，容差0.005元；无税额拆分、折扣、运费",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "H05",
+      "description": "25或85km的3小时运输时长仅指实际发车至到达；新场景运次为08:00至11:00。装车07:10至07:35、卸货/交接至11:35、签收等待至12:00分别记录，不计入transport_hours；普通家电/零件常温运输，非冷链。",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "H06",
+      "description": "空调一套一内一外，两个箱；只追踪每SKU一个成品序列号，其他同批产品按数量管理",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "H07",
+      "description": "铰链为带轴套板件，叶轮为直叶片简化设计，支架为直角定位支架；不做生产强度/流体/安全放行。OBJ与STEP均毫米、右手Z向上、比例1",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "H08",
+      "description": "18幅JPG/PNG为摄影风格模拟图：整机、零件与对照场景由AI生成，3幅曲线和2幅文件页为AI纸面背景与原始内容无损合成；非真实拍摄。未建完整装配CAD；A35使用2个B1定位支架，仅示例接口。图片的可见材质和表面细节不构成材料或认证证据。",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "H09",
+      "description": "XLSX账本仅对产品/订单/采购/交付/检验采用完整同源视图；第二册含3类检验与W10完整时序，以及R330前12点同源摘录",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "H10",
+      "description": "售后安装原因只由倒坡检查与整改后注水验证支持；送回风曲线不作为根因证明",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "H11",
+      "description": "28条检验记录均保留逐件模拟测量，sample_measurements_json为有效JSON数组字符串；actual_value为逐件均值，合否按含端点上下限逐件判断，数量单位来料为个、成品为台或套。样件标识是批内检验位置，不额外创建成品序列号。",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "H12",
+      "description": "洗衣排水85秒来自独立人工秒表10:15:00至10:16:25；10秒水位采样仅定位在80至90秒，120秒程序排水阶段还含35秒稳定等待。空调10:25至10:55连续观察30分钟，20秒采样含端点共91个复测点，目视无滴水和盘面积水记录是两个关联证据。",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "H13",
+      "description": "冰箱中心空气温度采用带小幅热负荷变化与测点滞后的演示状态模型；上一分钟控制读数4.8°C启动/3.6°C停止，开停至少间隔3分钟；开门40分钟，105至112分钟定时除霜暂停压缩机。并非真实热工仿真或设备性能证明。",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "EXP-H01",
+      "description": "六个精修加工窗口从外购合格半成品开始；工艺、阈值、工位设置为原创模拟，不是生产放行规范。未展开原W10不合格2件上游，只保留原隔离退回事实",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "EXP-H02",
+      "description": "新增WMS只追踪6料号/7批和全部8成品批，期初/期末均0；其余12料号另有原来料和领用证据。状态与库位转换配对，不新增库存",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "EXP-H03",
+      "description": "包装ID为包装组，同组箱数明确；每箱一台，空调内外包装组配对，附件在内机组；未声称全部单箱/整机逐件码",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "EXP-H04",
+      "description": "新增包装尺寸、模拟称重值及2t/30m³运输能力为原始设计假设；路线同原25/85km和3h，不生成GPS；不新增收付款",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "EXP-H05",
+      "description": "临时装配身份在开工后生成，完工12:00后才映射成品序列号；新泵曲线不是旧独立85秒计时的证明",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "EXP-H06",
+      "description": "工位领料在8:00，具体安装和附件齐套后续发生；支架是随附安装配件，不全部内部装入；不同型号工序独立",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "EXP-H07",
+      "description": "AI照片仅表现实际所绑定对象/工序；不能据图片证明精确尺寸、批次数量或质量合格。程序标签源于统一事实；图表核心区原像素嵌入背景，外部逐像素核验",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "EXP-H08",
+      "description": "供方及组装时间按型号、工序性质、批量和准备/交接分别模拟，依据写入process_routes/stations的timing_basis；不是实测标准工时或整线节拍。供方末工序含量具准备、首件测量与全批清点，非每个零件均做全部特性测量。组装仅展开选定工序，其他作业及交接在原08:00至12:00窗口内；同型号同批量可用相同工时，避免按行号递增伪造差异。W10首批泵曲线和临时身份时间不变。",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "EXP-H09",
+      "description": "record_metadata.event_time_start/end仅表示记录本身的实际主事件；event_time_semantics明确点事件、工序或生命周期。context_times保留计划、记账、有效期及其他关联时点，不扩大实际事件窗口。旧工作簿元数据按实际数据行定位。运输曲线的测量产生方和提供方沿用承运商，derived_asset_creator_ids仅表示制造商制作派生图。",
+      "scope": "基线3.0.1保留对象及其当时统计；不是4.0.0全量范围"
+    },
+    {
+      "assumption_id": "FIVE-H01",
+      "description": "产品规格为原创模拟。原SKU规格/价格/品牌/ID与BOM冻结，新增型号至少容量/尺寸/接口/工况两项差异；新品牌归属实际新制造方",
+      "scope": "4.0.0扩充业务与技术设计；基线3.0.1冻结事实仍沿用其原始假设"
+    },
+    {
+      "assumption_id": "FIVE-H02",
+      "description": "新增72专用料号的精确接口/材料/价格及新12CAD均为工程假设；每SKU展开选定关键件，其他关键件明确外购",
+      "scope": "4.0.0扩充业务与技术设计；基线3.0.1冻结事实仍沿用其原始假设"
+    },
+    {
+      "assumption_id": "FIVE-H03",
+      "description": "5组跨型号共用件按一致低风险接口适配，独立料号5个，不按BOM复用次数重复计数；不同压缩机/主控/专用支架不互换",
+      "scope": "4.0.0扩充业务与技术设计；基线3.0.1冻结事实仍沿用其原始假设"
+    },
+    {
+      "assumption_id": "FIVE-H04",
+      "description": "关键BOM只覆盖选定组件，原BOM不可追加改变历史耗用；不计算完整整机成本/利润；货币CNY含税逐行ROUND_HALF_UP至分",
+      "scope": "4.0.0扩充业务与技术设计；基线3.0.1冻结事实仍沿用其原始假设"
+    },
+    {
+      "assumption_id": "FIVE-H05",
+      "description": "全部公司/业务角色与ERP/MES/WMS/TMS为虚构模拟。不同制造品牌和提供方对应其实际订单/工厂，不声称真实连接/权属/认证",
+      "scope": "4.0.0扩充业务与技术设计；基线3.0.1冻结事实仍沿用其原始假设"
+    },
+    {
+      "assumption_id": "FIVE-H06",
+      "description": "新增工序/测量时段使用自身时间；计划、有效期和其他放行/完成时间另存context_times，JSON bool先于数值识别",
+      "scope": "4.0.0扩充业务与技术设计；基线3.0.1冻结事实仍沿用其原始假设"
+    },
+    {
+      "assumption_id": "FIVE-H07",
+      "description": "新9月采购按当期订单和10月补货预测备料，后续销售使用先检验入库的库存；不声称采购时已知道未来交易结果",
+      "scope": "4.0.0扩充业务与技术设计；基线3.0.1冻结事实仍沿用其原始假设"
+    },
+    {
+      "assumption_id": "FIVE-H08",
+      "description": "逐件QC值按明确限值/物理测点模拟；新Q6T起动力异常经去毛刺/清洁复检，不改变孔径或件数；工序工时由准备+批量/接口复杂度决定",
+      "scope": "4.0.0扩充业务与技术设计；基线3.0.1冻结事实仍沿用其原始假设"
+    },
+    {
+      "assumption_id": "FIVE-H10",
+      "description": "新增首用/服务与测量为原创模拟。D12H背80mm/侧40mm及Q14B开口是演示安装设计，不引用真实国家标准；水温无水时为空；货厢曲线由承运方产生且非产品内部故障证据",
+      "scope": "4.0.0扩充业务与技术设计；基线3.0.1冻结事实仍沿用其原始假设"
+    }
+  ],
+  "simulation_notice": "本数据集中的企业、业务、检验、测量、图像和工程设计均为原创模拟记录或模拟资料，不代表真实交易、工业认证或真实厂商结论。公开来源仅校准一般知识和结构，不构成所列交易、检验或测量的真实证据。图像含AI生成摄影主体及来源确定的准确字幕/图表/文档区域，不是真实业务拍摄；没有真实人员签名、厂商印章或认证。各记录的业务方法、规则身份、局部适用范围和例外仍以相应字段及资产范围说明为准。",
+  "dataset_version": "4.0.2",
+  "version": "4.0.2",
+  "expansion_public_references": [
+    {
+      "source_id": "FIVE-S01",
+      "publisher": "Haier Australia",
+      "url": "https://www.haier.com.au/laundry/dryers/8kg-300-series-heat-pump-dryer-hdhps80kw1-61451.html",
+      "accessed_date": "2026-10-10",
+      "supports": "热泵8kg干衣机独立滚筒、低温循环、集水配置及约595x586x845mm量级；精确模拟型号不是海尔商品"
+    },
+    {
+      "source_id": "FIVE-S02",
+      "publisher": "Haier Australia",
+      "url": "https://haier.com.au/on/demandware.static/-/Sites-haier-master-catalog/default/dw4ee4f472/technical-content/laundry/dryer/HDHP80E1__User_Guide_0180500972_2019.4.pdf",
+      "accessed_date": "2026-10-10",
+      "supports": "干衣集水盒/外接排水、满水暂停及滤网维护原理；不支持本模拟批次认证"
+    },
+    {
+      "source_id": "FIVE-S03",
+      "publisher": "Bosch Home",
+      "url": "https://www.bosch-home.com/ne/products/dishwashers/small-dishwashers",
+      "accessed_date": "2026-10-10",
+      "supports": "台式洗碗机6套餐具约551x500x450mm，安装形态与常见6-10套餐具容量量级"
+    },
+    {
+      "source_id": "FIVE-S04",
+      "publisher": "Haier Australia",
+      "url": "https://www.haier.com.au/on/demandware.static/-/Sites-haier-master-catalog/default/dwec88f59b/DesignPlanning-HaierAU/Haier-SpecificationGuide-en-HDW13F0PS1-FreestandingDishwasher-0-90003697B-AU-NZ.pdf",
+      "accessed_date": "2026-10-10",
+      "supports": "独立式洗碗机约597x600x850mm、碗篮/喷淋/三层过滤及13套餐具量级；不照搬安装认证"
+    },
+    {
+      "source_id": "FIVE-S05",
+      "publisher": "Bosch Home",
+      "url": "https://www.bosch-home.com/gh/en/products/washers-dryers/tumble-dryers/buying-guide",
+      "accessed_date": "2026-10-10",
+      "supports": "热泵与冷凝干衣类型区别、7kg容量量级；新模拟冷凝电热输入与工况由工程假设定义"
+    },
+    {
+      "source_id": "FIVE-S06",
+      "publisher": "Haier Europe",
+      "url": "https://www.haier-europe.com/en_IE/dishwasher/32002581/xf-4a4m4pda-80/",
+      "accessed_date": "2026-10-10",
+      "supports": "14套餐具独立洗碗机约597x598x835mm与多程序；喷淋/水温阶段属于原创仿真"
+    }
+  ],
+  "expansion_assumptions": [
+    "全部企业/业务/测量/摄影均原创模拟；公开资料仅校准一般结构，非认证。",
+    "同源文档、台账、JSONL消息、图表、照片不增加核心事实数量。",
+    "独立拍摄原图逐对象生成；精确字符确定性附加，图表/文档核心RGB无损合成；JPEG正常有损编码。",
+    "安装照片不证明精确净空、质量或全批数量；单台观察不替代全批QC。",
+    "体积按最终文件正常编码实测，允许自然超出容量规划范围。"
+  ]
+}

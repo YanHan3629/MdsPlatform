@@ -1,0 +1,7 @@
+part_id,name,part_class,revision,spec,unit,supplier_id,unit_price_cny_tax_included,source_id,technical_applicability
+PART-372491D951,热泵换热模块,换热模块,A,热泵闭式循环；输入750W量级,个,ENT-E28DB6875A,430,FIVE-H02,仅SKU-D8H的标准接口
+PART-FCBCBC3925,热泵换热模块,换热模块,A,热泵闭式循环；输入850W量级,个,ENT-E28DB6875A,430,FIVE-H02,仅SKU-D9H的标准接口
+PART-B69119F47D,热泵换热模块,换热模块,A,双换热回路热泵；输入980W量级,个,ENT-E28DB6875A,445,FIVE-H02,仅SKU-D10H的标准接口
+PART-27A82D7955,热泵换热模块,换热模块,A,大流量热泵回路；输入1300W量级,个,ENT-E28DB6875A,448,FIVE-H02,仅SKU-D12H的标准接口
+PART-416D45B41D,冷凝电热换热模块,换热模块,A,电热/风冷凝结；输入2100W量级,个,ENT-E28DB6875A,430,FIVE-H02,仅SKU-D7C的标准接口
+PART-DC436497F0,冷凝电热换热模块,换热模块,A,电热/双风道冷凝；输入2400W量级,个,ENT-E28DB6875A,445,FIVE-H02,仅SKU-D9C的标准接口

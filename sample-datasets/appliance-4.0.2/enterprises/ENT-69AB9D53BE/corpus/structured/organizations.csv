@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-69AB9D53BE,常澄仓储模拟有限公司,仓储,True,,,,厨电/霁辰成品仓
+节点,ENT-69AB9D53BE,常州成品仓_WH3,,,NODE-46A9E1EE99,仓库,常州,厨电/霁辰成品仓

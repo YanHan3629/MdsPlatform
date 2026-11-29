@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-ACC079A8,江宁储运模拟有限公司,仓储,True,,,,
+节点,ENT-ACC079A8,江宁中央仓,,,NODE-038C3604,仓库,南京,

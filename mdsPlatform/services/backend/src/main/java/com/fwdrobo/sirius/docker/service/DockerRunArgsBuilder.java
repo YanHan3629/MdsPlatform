@@ -41,6 +41,14 @@ public final class DockerRunArgsBuilder {
         }
 
         // ===== network =====
+        String deploymentNetwork = System.getenv("APP_DOCKER_JOB_NETWORK");
+        if (spec.network == null && deploymentNetwork != null && !deploymentNetwork.isBlank()) {
+            if (!deploymentNetwork.matches("[A-Za-z0-9][A-Za-z0-9_.-]{0,127}")) {
+                throw new IllegalArgumentException("invalid deployment job network");
+            }
+            args.add("--network");
+            args.add(deploymentNetwork);
+        }
         if (spec.network != null) {
             String net = spec.network.toLowerCase(Locale.ROOT);
             if (!ALLOWED_NETWORK.contains(net)) {

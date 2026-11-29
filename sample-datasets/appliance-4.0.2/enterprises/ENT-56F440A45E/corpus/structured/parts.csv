@@ -1,0 +1,3 @@
+part_id,name,part_class,revision,spec,unit,supplier_id,unit_price_cny_tax_included,source_id,technical_applicability
+PART-731629F7A9,三门门封组件,密封件,A,三腔门封，截面8x12；角接头专用,个,ENT-56F440A45E,58,FIVE-H02,仅SKU-R360的标准接口
+PART-B2D966F402,热泵干衣门封,密封件,A,耐温门封，专用9kg开口450mm,个,ENT-56F440A45E,92,FIVE-H02,仅SKU-D9H的标准接口

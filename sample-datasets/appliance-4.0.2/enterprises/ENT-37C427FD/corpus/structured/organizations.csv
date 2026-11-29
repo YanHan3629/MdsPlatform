@@ -1,0 +1,3 @@
+record_type,company_id,name,role,fictional,node_id,node_type,city,operating_scope
+企业,ENT-37C427FD,星衡电子模拟有限公司,电子供应,True,,,,
+节点,ENT-37C427FD,南京电子工厂,,,NODE-7B6D1D95,供应工厂,南京,

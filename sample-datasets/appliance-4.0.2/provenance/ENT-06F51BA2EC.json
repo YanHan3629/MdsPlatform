@@ -1,0 +1,908 @@
+{
+  "enterpriseId": "ENT-06F51BA2EC",
+  "ruleVersion": "enterprise-responsibility-v4",
+  "files": [
+    {
+      "path": "corpus/structured/organizations.csv",
+      "sha256": "addf09c527524e872fd4730a89cc4a48253619e22c50b769aa6ba967b6cd5935",
+      "kind": "ROW_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/organizations.csv",
+      "sourceFileId": "8fda23a6-2114-5480-9f4d-5bb8946cbd46",
+      "sourceSha256": "d311713c9741debebfa050bf936dbd163f54dda8bf9d80a5879ab83bb18cfd7c",
+      "locations": [
+        {
+          "recordId": "ENT-06F51BA2EC",
+          "source": {
+            "row": 43
+          },
+          "view": {
+            "row": 2
+          },
+          "locator": "row 2"
+        },
+        {
+          "recordId": "NODE-198463EB8C",
+          "source": {
+            "row": 44
+          },
+          "view": {
+            "row": 3
+          },
+          "locator": "row 3"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/packaging.csv",
+      "sha256": "78124988ce525f8776421ca83bfefe465943a7bc728284941f41794364a8c44a",
+      "kind": "ROW_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/packaging.csv",
+      "sourceFileId": "8a8bd405-48f8-5588-973e-52e71f22b8bb",
+      "sourceSha256": "371d7e91221a20ee422026df7f008f0a66ad6e117cf1c2d8b49949ebf83867ca",
+      "locations": [
+        {
+          "recordId": "PACK-85DE08027E",
+          "source": {
+            "row": 33
+          },
+          "view": {
+            "row": 2
+          },
+          "locator": "row 2"
+        },
+        {
+          "recordId": "PACK-B0AA9419EB",
+          "source": {
+            "row": 34
+          },
+          "view": {
+            "row": 3
+          },
+          "locator": "row 3"
+        },
+        {
+          "recordId": "PACK-A56F81EE40",
+          "source": {
+            "row": 35
+          },
+          "view": {
+            "row": 4
+          },
+          "locator": "row 4"
+        },
+        {
+          "recordId": "PACK-F085C51905",
+          "source": {
+            "row": 36
+          },
+          "view": {
+            "row": 5
+          },
+          "locator": "row 5"
+        },
+        {
+          "recordId": "PACK-A815550EF1",
+          "source": {
+            "row": 37
+          },
+          "view": {
+            "row": 6
+          },
+          "locator": "row 6"
+        },
+        {
+          "recordId": "PACK-46A318CB27",
+          "source": {
+            "row": 59
+          },
+          "view": {
+            "row": 7
+          },
+          "locator": "row 7"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/resources_expansion.json",
+      "sha256": "cb0ca138a0aed94557e4ab0de16b2e7e0bf979f62a1370ea31312722de53c14a",
+      "kind": "JSON_POINTER_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/resources_expansion.json",
+      "sourceFileId": "e76f833a-e12e-58e1-a8d9-c660ef96baa8",
+      "sourceSha256": "75901272411b926e616f0efc34cd7cded86037ea029c0a15577821b66ad71fca",
+      "locations": [
+        {
+          "recordId": "LOC-F40E2DE739",
+          "source": {
+            "jsonPointer": "/slots/10"
+          },
+          "view": {
+            "jsonPointer": "/slots/0"
+          },
+          "locator": "/slots/0"
+        },
+        {
+          "recordId": "LOC-6888EDF58A",
+          "source": {
+            "jsonPointer": "/slots/13"
+          },
+          "view": {
+            "jsonPointer": "/slots/1"
+          },
+          "locator": "/slots/1"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/stock_ledger_WH2.csv",
+      "sha256": "a61ebf4876748fb44454047d308f6b12e6fd0dc92454c220cf91f74661b23520",
+      "kind": "ROW_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/stock_ledger_WH2.csv",
+      "sourceFileId": "006ce3d1-e7f0-5d90-8c40-3fa012778e9f",
+      "sourceSha256": "e7b9a2f1499953e7601a237a00e9f22fba033310a8496df8f6fad4a705271e1d",
+      "locations": [
+        {
+          "recordId": "MOVE-0955B7F824",
+          "source": {
+            "row": 2
+          },
+          "view": {
+            "row": 2
+          },
+          "locator": "row 2"
+        },
+        {
+          "recordId": "MOVE-C6DEEB48E5",
+          "source": {
+            "row": 3
+          },
+          "view": {
+            "row": 3
+          },
+          "locator": "row 3"
+        },
+        {
+          "recordId": "MOVE-760C02918C",
+          "source": {
+            "row": 4
+          },
+          "view": {
+            "row": 4
+          },
+          "locator": "row 4"
+        },
+        {
+          "recordId": "MOVE-FA8992E5BB",
+          "source": {
+            "row": 5
+          },
+          "view": {
+            "row": 5
+          },
+          "locator": "row 5"
+        },
+        {
+          "recordId": "MOVE-57F2C17B32",
+          "source": {
+            "row": 6
+          },
+          "view": {
+            "row": 6
+          },
+          "locator": "row 6"
+        },
+        {
+          "recordId": "MOVE-C3CF481479",
+          "source": {
+            "row": 7
+          },
+          "view": {
+            "row": 7
+          },
+          "locator": "row 7"
+        },
+        {
+          "recordId": "MOVE-284D2ED6F3",
+          "source": {
+            "row": 8
+          },
+          "view": {
+            "row": 8
+          },
+          "locator": "row 8"
+        },
+        {
+          "recordId": "MOVE-C691A9E08D",
+          "source": {
+            "row": 9
+          },
+          "view": {
+            "row": 9
+          },
+          "locator": "row 9"
+        },
+        {
+          "recordId": "MOVE-28C47AD1D0",
+          "source": {
+            "row": 10
+          },
+          "view": {
+            "row": 10
+          },
+          "locator": "row 10"
+        },
+        {
+          "recordId": "MOVE-C7A473F26E",
+          "source": {
+            "row": 11
+          },
+          "view": {
+            "row": 11
+          },
+          "locator": "row 11"
+        },
+        {
+          "recordId": "MOVE-6DDAF55581",
+          "source": {
+            "row": 12
+          },
+          "view": {
+            "row": 12
+          },
+          "locator": "row 12"
+        },
+        {
+          "recordId": "MOVE-854CA0201F",
+          "source": {
+            "row": 13
+          },
+          "view": {
+            "row": 13
+          },
+          "locator": "row 13"
+        },
+        {
+          "recordId": "MOVE-50EAADCDD9",
+          "source": {
+            "row": 14
+          },
+          "view": {
+            "row": 14
+          },
+          "locator": "row 14"
+        },
+        {
+          "recordId": "MOVE-9F6CEF8C78",
+          "source": {
+            "row": 15
+          },
+          "view": {
+            "row": 15
+          },
+          "locator": "row 15"
+        },
+        {
+          "recordId": "MOVE-661B282D1C",
+          "source": {
+            "row": 16
+          },
+          "view": {
+            "row": 16
+          },
+          "locator": "row 16"
+        },
+        {
+          "recordId": "MOVE-77AAF514F4",
+          "source": {
+            "row": 17
+          },
+          "view": {
+            "row": 17
+          },
+          "locator": "row 17"
+        },
+        {
+          "recordId": "MOVE-DE78653107",
+          "source": {
+            "row": 18
+          },
+          "view": {
+            "row": 18
+          },
+          "locator": "row 18"
+        },
+        {
+          "recordId": "MOVE-F99443359C",
+          "source": {
+            "row": 19
+          },
+          "view": {
+            "row": 19
+          },
+          "locator": "row 19"
+        },
+        {
+          "recordId": "MOVE-39F03DD8B9",
+          "source": {
+            "row": 20
+          },
+          "view": {
+            "row": 20
+          },
+          "locator": "row 20"
+        },
+        {
+          "recordId": "MOVE-9E2E7F57B1",
+          "source": {
+            "row": 21
+          },
+          "view": {
+            "row": 21
+          },
+          "locator": "row 21"
+        },
+        {
+          "recordId": "MOVE-BF62B5EEE3",
+          "source": {
+            "row": 22
+          },
+          "view": {
+            "row": 22
+          },
+          "locator": "row 22"
+        },
+        {
+          "recordId": "MOVE-5125228887",
+          "source": {
+            "row": 23
+          },
+          "view": {
+            "row": 23
+          },
+          "locator": "row 23"
+        },
+        {
+          "recordId": "MOVE-1908A65E6C",
+          "source": {
+            "row": 24
+          },
+          "view": {
+            "row": 24
+          },
+          "locator": "row 24"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/warehouse_movements.csv",
+      "sha256": "5181dbb7da34e779e87c895bcf34fd0e4ce023d351a3b9e6c4ee3207b20dfe4d",
+      "kind": "ROW_PROJECTION",
+      "formulaProjectionRule": null,
+      "sourcePath": "corpus/structured/warehouse_movements.csv",
+      "sourceFileId": "700f52fb-09ea-5377-a869-c9c3bffecb60",
+      "sourceSha256": "50876cb917cf4a4bf3e7309c7f410d3476f2ab2521786c69afe3d29f2a2c456d",
+      "locations": [
+        {
+          "recordId": "MOVE-0955B7F824",
+          "source": {
+            "row": 191
+          },
+          "view": {
+            "row": 2
+          },
+          "locator": "row 2"
+        },
+        {
+          "recordId": "MOVE-C6DEEB48E5",
+          "source": {
+            "row": 192
+          },
+          "view": {
+            "row": 3
+          },
+          "locator": "row 3"
+        },
+        {
+          "recordId": "MOVE-760C02918C",
+          "source": {
+            "row": 194
+          },
+          "view": {
+            "row": 4
+          },
+          "locator": "row 4"
+        },
+        {
+          "recordId": "MOVE-FA8992E5BB",
+          "source": {
+            "row": 195
+          },
+          "view": {
+            "row": 5
+          },
+          "locator": "row 5"
+        },
+        {
+          "recordId": "MOVE-57F2C17B32",
+          "source": {
+            "row": 246
+          },
+          "view": {
+            "row": 6
+          },
+          "locator": "row 6"
+        },
+        {
+          "recordId": "MOVE-C3CF481479",
+          "source": {
+            "row": 247
+          },
+          "view": {
+            "row": 7
+          },
+          "locator": "row 7"
+        },
+        {
+          "recordId": "MOVE-284D2ED6F3",
+          "source": {
+            "row": 248
+          },
+          "view": {
+            "row": 8
+          },
+          "locator": "row 8"
+        },
+        {
+          "recordId": "MOVE-C691A9E08D",
+          "source": {
+            "row": 249
+          },
+          "view": {
+            "row": 9
+          },
+          "locator": "row 9"
+        },
+        {
+          "recordId": "MOVE-28C47AD1D0",
+          "source": {
+            "row": 250
+          },
+          "view": {
+            "row": 10
+          },
+          "locator": "row 10"
+        },
+        {
+          "recordId": "MOVE-C7A473F26E",
+          "source": {
+            "row": 251
+          },
+          "view": {
+            "row": 11
+          },
+          "locator": "row 11"
+        },
+        {
+          "recordId": "MOVE-6DDAF55581",
+          "source": {
+            "row": 252
+          },
+          "view": {
+            "row": 12
+          },
+          "locator": "row 12"
+        },
+        {
+          "recordId": "MOVE-854CA0201F",
+          "source": {
+            "row": 253
+          },
+          "view": {
+            "row": 13
+          },
+          "locator": "row 13"
+        },
+        {
+          "recordId": "MOVE-50EAADCDD9",
+          "source": {
+            "row": 257
+          },
+          "view": {
+            "row": 14
+          },
+          "locator": "row 14"
+        },
+        {
+          "recordId": "MOVE-9F6CEF8C78",
+          "source": {
+            "row": 258
+          },
+          "view": {
+            "row": 15
+          },
+          "locator": "row 15"
+        },
+        {
+          "recordId": "MOVE-661B282D1C",
+          "source": {
+            "row": 259
+          },
+          "view": {
+            "row": 16
+          },
+          "locator": "row 16"
+        },
+        {
+          "recordId": "MOVE-77AAF514F4",
+          "source": {
+            "row": 260
+          },
+          "view": {
+            "row": 17
+          },
+          "locator": "row 17"
+        },
+        {
+          "recordId": "MOVE-DE78653107",
+          "source": {
+            "row": 261
+          },
+          "view": {
+            "row": 18
+          },
+          "locator": "row 18"
+        },
+        {
+          "recordId": "MOVE-F99443359C",
+          "source": {
+            "row": 262
+          },
+          "view": {
+            "row": 19
+          },
+          "locator": "row 19"
+        },
+        {
+          "recordId": "MOVE-39F03DD8B9",
+          "source": {
+            "row": 267
+          },
+          "view": {
+            "row": 20
+          },
+          "locator": "row 20"
+        },
+        {
+          "recordId": "MOVE-9E2E7F57B1",
+          "source": {
+            "row": 330
+          },
+          "view": {
+            "row": 21
+          },
+          "locator": "row 21"
+        },
+        {
+          "recordId": "MOVE-BF62B5EEE3",
+          "source": {
+            "row": 337
+          },
+          "view": {
+            "row": 22
+          },
+          "locator": "row 22"
+        },
+        {
+          "recordId": "MOVE-5125228887",
+          "source": {
+            "row": 338
+          },
+          "view": {
+            "row": 23
+          },
+          "locator": "row 23"
+        },
+        {
+          "recordId": "MOVE-1908A65E6C",
+          "source": {
+            "row": 342
+          },
+          "view": {
+            "row": 24
+          },
+          "locator": "row 24"
+        }
+      ]
+    },
+    {
+      "path": "corpus/structured/warehouse_stock_WH2.xlsx",
+      "sha256": "98957a6d4f1bdca764de215a5670be0c110c9aa23dc5cb2a343fcfa5f9a3b996",
+      "kind": "XLSX_VISIBLE_TYPED_CELL_REBUILD",
+      "formulaProjectionRule": "AUTHORIZED_RANGE_AGGREGATES_V1",
+      "sourcePath": "corpus/structured/warehouse_stock_WH2.xlsx",
+      "sourceFileId": "6e49b251-e0dc-50a0-8356-cf313f17393b",
+      "sourceSha256": "777b544844b41912e3012956bf61ddda0c7ba08ced55bc0f7f00c5a72b0a6c0c",
+      "locations": [
+        {
+          "recordId": "MOVE-0955B7F824",
+          "source": {
+            "sheet": "库存流水",
+            "row": 8
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 2
+          },
+          "locator": "库存流水!A2"
+        },
+        {
+          "recordId": "MOVE-C6DEEB48E5",
+          "source": {
+            "sheet": "库存流水",
+            "row": 9
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 3
+          },
+          "locator": "库存流水!A3"
+        },
+        {
+          "recordId": "MOVE-760C02918C",
+          "source": {
+            "sheet": "库存流水",
+            "row": 10
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 4
+          },
+          "locator": "库存流水!A4"
+        },
+        {
+          "recordId": "MOVE-FA8992E5BB",
+          "source": {
+            "sheet": "库存流水",
+            "row": 11
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 5
+          },
+          "locator": "库存流水!A5"
+        },
+        {
+          "recordId": "MOVE-284D2ED6F3",
+          "source": {
+            "sheet": "库存流水",
+            "row": 12
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 6
+          },
+          "locator": "库存流水!A6"
+        },
+        {
+          "recordId": "MOVE-57F2C17B32",
+          "source": {
+            "sheet": "库存流水",
+            "row": 13
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 7
+          },
+          "locator": "库存流水!A7"
+        },
+        {
+          "recordId": "MOVE-C3CF481479",
+          "source": {
+            "sheet": "库存流水",
+            "row": 14
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 8
+          },
+          "locator": "库存流水!A8"
+        },
+        {
+          "recordId": "MOVE-C691A9E08D",
+          "source": {
+            "sheet": "库存流水",
+            "row": 15
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 9
+          },
+          "locator": "库存流水!A9"
+        },
+        {
+          "recordId": "MOVE-28C47AD1D0",
+          "source": {
+            "sheet": "库存流水",
+            "row": 16
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 10
+          },
+          "locator": "库存流水!A10"
+        },
+        {
+          "recordId": "MOVE-C7A473F26E",
+          "source": {
+            "sheet": "库存流水",
+            "row": 17
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 11
+          },
+          "locator": "库存流水!A11"
+        },
+        {
+          "recordId": "MOVE-6DDAF55581",
+          "source": {
+            "sheet": "库存流水",
+            "row": 18
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 12
+          },
+          "locator": "库存流水!A12"
+        },
+        {
+          "recordId": "MOVE-854CA0201F",
+          "source": {
+            "sheet": "库存流水",
+            "row": 19
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 13
+          },
+          "locator": "库存流水!A13"
+        },
+        {
+          "recordId": "MOVE-50EAADCDD9",
+          "source": {
+            "sheet": "库存流水",
+            "row": 20
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 14
+          },
+          "locator": "库存流水!A14"
+        },
+        {
+          "recordId": "MOVE-9F6CEF8C78",
+          "source": {
+            "sheet": "库存流水",
+            "row": 21
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 15
+          },
+          "locator": "库存流水!A15"
+        },
+        {
+          "recordId": "MOVE-661B282D1C",
+          "source": {
+            "sheet": "库存流水",
+            "row": 22
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 16
+          },
+          "locator": "库存流水!A16"
+        },
+        {
+          "recordId": "MOVE-77AAF514F4",
+          "source": {
+            "sheet": "库存流水",
+            "row": 23
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 17
+          },
+          "locator": "库存流水!A17"
+        },
+        {
+          "recordId": "MOVE-DE78653107",
+          "source": {
+            "sheet": "库存流水",
+            "row": 24
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 18
+          },
+          "locator": "库存流水!A18"
+        },
+        {
+          "recordId": "MOVE-F99443359C",
+          "source": {
+            "sheet": "库存流水",
+            "row": 25
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 19
+          },
+          "locator": "库存流水!A19"
+        },
+        {
+          "recordId": "MOVE-39F03DD8B9",
+          "source": {
+            "sheet": "库存流水",
+            "row": 26
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 20
+          },
+          "locator": "库存流水!A20"
+        },
+        {
+          "recordId": "MOVE-9E2E7F57B1",
+          "source": {
+            "sheet": "库存流水",
+            "row": 27
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 21
+          },
+          "locator": "库存流水!A21"
+        },
+        {
+          "recordId": "MOVE-5125228887",
+          "source": {
+            "sheet": "库存流水",
+            "row": 28
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 22
+          },
+          "locator": "库存流水!A22"
+        },
+        {
+          "recordId": "MOVE-BF62B5EEE3",
+          "source": {
+            "sheet": "库存流水",
+            "row": 29
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 23
+          },
+          "locator": "库存流水!A23"
+        },
+        {
+          "recordId": "MOVE-1908A65E6C",
+          "source": {
+            "sheet": "库存流水",
+            "row": 30
+          },
+          "view": {
+            "sheet": "库存流水",
+            "row": 24
+          },
+          "locator": "库存流水!A24"
+        }
+      ]
+    }
+  ]
+}
