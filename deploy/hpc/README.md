@@ -1,13 +1,24 @@
-# Singularity / Slurm migration
+# HPC 部署与运维
 
-On-demand Singularity deployment for the isolated Tongji HPC test copy.
-The local Docker deployment and its data are preserved. See `使用说明.md` for
-Windows start/status/connect/stop commands and the acceptance scope.
+全新安装使用 [通用 HPC 启动说明](../portable/通用HPC启动说明.md)；本地 Docker 安装使用 [本地启动说明](../portable/本地启动说明.md)。`portable` 是新安装入口，`hpc` 保留其共用运行器及现有实例的维护工具。
 
-For an existing Codex development conversation moving from local execution to
-HPC, read [CODEX_HANDOFF.md](./CODEX_HANDOFF.md) first. It documents the actual
-source/JAR/SIF loading paths, safe update and rollback workflow, data boundaries,
-and the evidence required for subsequent development.
+| 使用场景 | 入口 |
+| --- | --- |
+| 已有固定交付实例 | [交付版使用说明](./交付版使用说明.md)、`delivery.ps1` |
+| 原 HPC 实例启停与隧道 | [使用说明](./使用说明.md)、`session.ps1`、`session_control.py` |
+| 独立候选 | [目标06候选使用说明](./目标06候选使用说明.md)、[目标07候选使用说明](./目标07候选使用说明.md) |
+| 管理员初始化、恢复和企业权限 | [账号与权限操作说明](./账号与权限操作说明.md)、`accounts*`、`identity_maintenance_binding.py` |
+| 服务与后台任务运行 | `serve.py`、`run_platform.sh`、`runtime_cli.py`、`slurm_exec.py` |
+| 更新、回退和运行版本核验 | [运行绑定与发布核验](./运行绑定与发布核验.md)、`runtime_source_binding.py` |
+| 开发环境交接 | [CODEX_HANDOFF.md](./CODEX_HANDOFF.md) |
+
+交付版本清单、问答使用示例以及身份审阅、授权和任务输入输出协议仍供相应实例使用。候选文档不代表正式实例已经切换。
+
+## 目录维护范围
+
+2026-12-03 清理了首次迁移使用的旧镜像导出、快照采集与打包、传输清单、上传、固定路径镜像转换及 CPU/GPU 探测脚本；这些操作不参与当前正常启动。重复的账号操作说明已合并。
+
+旧工具如需追溯，可在清理前提交 `e52d4e908cedb94ed15de03aec7debbb07ef0f99` 中读取。不要用历史迁移工具覆盖正在演进的数据库、对象或候选环境。
 
 ## Platform constraints
 
@@ -44,39 +55,11 @@ Lifecycle operations currently retain working directories and state for audit.
 Historical task recovery across allocations has a local regression check and
 still requires integration validation. Retention cleanup is not automatic.
 
-Verified on 2026-10-29: real Redis image conversion; Slurm memory/cpuset placement;
-inherited hard process ceiling of 512; payload exit code 7; logs; cancellation.
-Job 3184182 completed successfully in 5 seconds, including its intentionally
-failing payload and canceled payload. These checks do not certify full platform
-deployment, model inference, database migration, or application semantics.
+## 镜像准备与历史备份恢复
 
-GPU job 3184295 completed in one second on gpu4002: NVIDIA L40, driver 580.65.06,
-46,068 MiB, Singularity GPU visibility and CUDA initialization passed. This was
-not a vLLM inference test. CPU job 3184435 converted PostgreSQL, MinIO, mc and QA
-images and installed Java 17 in 1m55s.
+新安装按 [通用 HPC 启动说明](../portable/通用HPC启动说明.md) 导出镜像并在有限 CPU 作业内转换 SIF，使用 `deploy/portable/export_images.py` 生成镜像身份清单。传输后核对实际大小与 SHA-256，保留旧运行版本；不能以同名文件存在或大小相同认定新版本已经生效。
 
-## Staging and integrity
-
-`snapshot_local.py` pauses the local writers, copies PostgreSQL, S3 objects,
-receipts and QA traces, and restarts the writers in a finally block. The original
-data remains local. `pack_snapshot.py` explicitly supports Windows long paths;
-the first short-path manifest was incomplete and is retained as audit evidence.
-Never upload the old incomplete snapshot archive. Require the completed archive
-and its `.verified.json` receipt. Use `--verify-existing` to independently read
-back every archived member and compare its hash to the snapshot manifest.
-
-`make_checksums.py REPORT_DIRECTORY` checks the image exports and packaging
-receipt, then creates `bundle-checksums.json`. Upload archives with `upload.ps1`
-(SFTP resume). An optional `-Server` can select an address observed in the user's
-active connection; SSH still strictly checks the saved domain/port host key.
-Do not disable host-key checks or assume a previously observed address is current.
-
-Upload the checksum manifest to `~/packages/mds-platform/`, and the Python/shell
-helpers to `~/apps/mds-platform/`. Run `convert_images.sh` and `prepare_bundle.py`
-only inside finite CPU Slurm jobs. Both reject hash mismatches. Bundle extraction
-validates individual snapshot files; an incomplete earlier extraction is retained
-and rejected rather than overwritten. Stage and verify everything before asking
-for GPU resources.
+`prepare_bundle.py`、`prepare_bundle.sh` 和 `verify_archive.py` 仅保留给历史迁移归档的校验与解包，不参与新安装。它们需要原有的归档及 `bundle-checksums.json`，固定使用当前 HPC 账号下的 `packages/mds-platform`、`apps/mds-platform/source` 和 `backup/mds-platform/snapshot-01`。已有目录标记不匹配会拒绝继续；不得删除标记强行覆盖。恢复须事先核对目标、保留当前数据，并在有限 CPU Slurm 作业内执行。
 
 ## Finite service sessions
 
@@ -102,20 +85,6 @@ tests have passed. Model and document QA integration have also run on an L40.
 The overall Slurm allocation bounds the service stack; per-service Compose
 limits have not all been reproduced. Dynamic index tasks use dedicated Slurm
 steps and the stricter UID-wide process limit described above.
-
-## Real environment preflight
-
-Export the existing local Redis image with `docker save`, transfer `redis.tar` to
-`~/packages/mds-platform/`, and copy `preflight.sh` into `~/apps/mds-platform/`.
-Submit a single CPU job with a short explicit time limit and collect its log.
-The script checks both real image conversion and the exact resource controls
-currently requested by the index runner. A failed resource check must not be
-silently ignored or reported as successful application compatibility.
-
-The full migration must preserve task IDs, logs, exit codes, cancellation,
-recovery, resource limits and evidence-worker locking. PostgreSQL, MinIO, audit
-traces and delivery receipts require consistent migration copies. Stop only
-project-owned processes and retain persistent data at job termination.
 
 ## Native-host configuration differences
 
@@ -169,7 +138,7 @@ The launcher binds its current job, instance, database, Java and JAR hash before
 backend startup. Its private database environment is removed on normal exit and
 startup failure. The stable non-secret instance identifier survives sessions.
 
-Historical migration results above do not certify the current candidate or a
+Historical migration results do not certify the current candidate or a
 completed cutover. Validate actual source/SIF bindings, the identity matrix,
 browser behavior and model-input evidence before formal deployment.
 
