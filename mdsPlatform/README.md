@@ -16,31 +16,17 @@
 
 ## 快速启动
 
-```powershell
-cd ..
-./start-all.ps1
-```
+当前版本的全新部署使用 [本地启动说明](../deploy/portable/本地启动说明.md) 或 [通用 HPC 启动说明](../deploy/portable/通用HPC启动说明.md)。本地入口为 `deploy/portable/local.py`，HPC 入口为 `deploy/portable/hpc.py`。先按对应说明准备模型、构建产物和独立实例，再初始化管理员。
 
 ## 数据存储
 
 专业索引 v1.12 支持入库时配置来源时区、时间字段、实体字段及单位，并按文件覆盖；配置冻结到任务，回填后发布新索引。前端专业查询可选择几何样本或输入查询曲线。明确且完整的查询走规则，歧义计划由 Qwen 分析或请求澄清。OBJ/STEP 特征空间隔离，精确统计在缺少必要时区或单位映射时拒绝给出确定数值。
 
-完整项目由仓库根目录 `compose.yml` 统一管理，Docker 项目名为 `multimodal-dataspace`。数据空间、检索、问答和 vLLM 通过服务名互通；已构建镜像可运行 `./start-all.ps1 -NoBuild`，停止使用 `./stop-all.ps1`。
+本地部署通过 `deploy/portable/local.py` 生成独立的私有 Compose 配置；HPC 使用有限 Slurm 作业。启停命令及数据保留规则见对应启动说明，源码更新不自动切换现有实例。
 
 前端新增“多模态问答”入口：登录数据空间账号后可在“上传与自动索引”区创建真实数据集/版本、上传文件或文件夹并发布，后台自动解析建索引；随后选择 READY 索引提问、核对并下载来源。页面自动传递数据集、版本和索引 UUID，后端按组织校验访问范围。驾驶舱演示上传与 `ds-…` ID 不作为真实检索索引。完整部署和 API 说明见 [仓库 README](../README.md)。
 
-运行数据与代码仓库分开保存。默认存储根目录为与 `MdsPlatform` 同级的：
-
-```text
-Multimodal Data Space Platform/
-├── data/
-│   ├── pgdata/       # PostgreSQL
-│   ├── minio_data/   # MinIO 对象
-│   └── log/sirius/   # 后端日志
-└── dataset/          # 可选的本地导入数据集
-```
-
-如需使用其他位置，在启动 Compose 前设置 `DATASPACE_STORAGE_ROOT`。该变量应指向包含 `data` 和 `dataset` 的目录。
+运行状态和持久数据不纳入 Git。本地入口将私有配置及存储放在仓库的 `data/portable-local/`，HPC 入口使用安装时指定工作区内的 `data/mds-platform/`。停止服务保留账号和数据；不要重复初始化或用新实例目录覆盖既有实例。
 
 ### 文件格式分类
 

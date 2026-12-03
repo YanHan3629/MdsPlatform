@@ -2,7 +2,7 @@
 
 本说明面向提供 **Slurm + Singularity／Apptainer + NVIDIA GPU** 的Linux x86_64算力平台，不使用任何学校的账号、IP、项目账户、模块名或分区名。PBS、LSF、Kubernetes平台需要另写调度适配，不能将本文的Slurm命令直接照搬。
 
-新入口为 `deploy/portable/hpc.py`。历史 `deploy/hpc/session.ps1`、`delivery.ps1` 和候选使用说明用于维护原实例，含原平台约定，不用于其他机构的首次安装。
+当前安装和启停入口为 `deploy/portable/hpc.py`。`deploy/hpc` 提供本入口依赖的服务、任务、账号维护及运行绑定工具。`session.ps1` 等兼容控制文件仍被 V2/V3 绑定清单要求保留，含原平台默认参数，不作为通用安装入口。旧固定交付、历史候选和首次迁移资料已从当前目录移除。
 
 ## 1. 向平台管理员确认参数
 

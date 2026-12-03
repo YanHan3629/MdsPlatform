@@ -1,146 +1,32 @@
-# HPC 部署与运维
+# 当前版本 HPC 运行组件
 
-全新安装使用 [通用 HPC 启动说明](../portable/通用HPC启动说明.md)；本地 Docker 安装使用 [本地启动说明](../portable/本地启动说明.md)。`portable` 是新安装入口，`hpc` 保留其共用运行器及现有实例的维护工具。
+当前源码的新安装、模型准备、管理员初始化、启动、查询和停止使用 [通用 HPC 启动说明](../portable/通用HPC启动说明.md) 和 `deploy/portable/hpc.py`。本地 Docker 安装使用 [本地启动说明](../portable/本地启动说明.md)。
 
-| 使用场景 | 入口 |
+本目录保留当前安装与运行依赖。文件位于 `hpc` 不表示它属于旧版本；`portable/hpc.py` 安装时会复制本目录的运行脚本，并生成当前源码、JAR、镜像和模型的绑定清单。
+
+| 文件 | 当前用途 |
 | --- | --- |
-| 已有固定交付实例 | [交付版使用说明](./交付版使用说明.md)、`delivery.ps1` |
-| 原 HPC 实例启停与隧道 | [使用说明](./使用说明.md)、`session.ps1`、`session_control.py` |
-| 独立候选 | [目标06候选使用说明](./目标06候选使用说明.md)、[目标07候选使用说明](./目标07候选使用说明.md) |
-| 管理员初始化、恢复和企业权限 | [账号与权限操作说明](./账号与权限操作说明.md)、`accounts*`、`identity_maintenance_binding.py` |
-| 服务与后台任务运行 | `serve.py`、`run_platform.sh`、`runtime_cli.py`、`slurm_exec.py` |
-| 更新、回退和运行版本核验 | [运行绑定与发布核验](./运行绑定与发布核验.md)、`runtime_source_binding.py` |
-| 开发环境交接 | [CODEX_HANDOFF.md](./CODEX_HANDOFF.md) |
+| `serve.py` | 在有限 Slurm 作业内启动并清理后端、存储、检索、问答和工作服务，保留持久数据。 |
+| `runtime_cli.py`、`slurm_exec.py` | 将后台任务操作转换为已分配作业内的容器执行与资源控制。 |
+| `runtime_source_binding.py` | 生成和验证源码、JAR、SIF、模型及运行脚本的实际内容摘要。 |
+| `identity_maintenance_binding.py` | 绑定当前作业、实例、数据库及维护程序，供管理员维护核对。 |
+| `accounts.py`、`accounts.ps1`、`accounts_control.py`、`accounts_compute.py` | 经 SSH 和计算节点内的受控入口完成管理员初始化、恢复及维护。 |
+| `run_platform.sh`、`session.ps1`、`session_control.py` | 兼容会话控制组件，仍是当前 V2/V3 运行绑定要求的文件；不能单独删除。新安装的启动入口为 `portable/hpc.py`。安装器会生成适配所选容器运行器的 `run_platform.sh`。 |
 
-交付版本清单、问答使用示例以及身份审阅、授权和任务输入输出协议仍供相应实例使用。候选文档不代表正式实例已经切换。
+`session.ps1` 与 `session_control.py` 保留原平台及历史快照约定，不用于创建通用新实例。它们在当前清单中的内容同样参与校验；调整其内容须重新生成并验证整套运行绑定。Start 只启动已安装版本，不会自动将 GitHub 代码部署到现有实例。
 
-## 目录维护范围
+## 操作与权限说明
 
-2026-12-03 清理了首次迁移使用的旧镜像导出、快照采集与打包、传输清单、上传、固定路径镜像转换及 CPU/GPU 探测脚本；这些操作不参与当前正常启动。重复的账号操作说明已合并。
+- [账号与权限操作说明](./账号与权限操作说明.md)：管理员、成员、企业业务类型、资源授权和受控视图。
+- [运行绑定与发布核验](./运行绑定与发布核验.md)：生成运行清单、核对实际加载内容、受控更新和回退。
+- [开发环境交接](./CODEX_HANDOFF.md)：环境边界、有限作业及数据保护要求。
+- [身份变更审阅协议](./身份变更审阅协议.md)、[身份变更转授来源影响](./身份变更转授来源影响.md)、[原始授权转授约束](./原始授权转授约束.md)：当前身份与授权变更的审阅规则。
+- [通用任务输入输出协议](./通用任务输入输出协议.md)、[通用任务文件来源约束](./通用任务文件来源约束.md)：冻结任务输入输出及派生文件的来源校验。
 
-旧工具如需追溯，可在清理前提交 `e52d4e908cedb94ed15de03aec7debbb07ef0f99` 中读取。不要用历史迁移工具覆盖正在演进的数据库、对象或候选环境。
+## 环境与数据边界
 
-## Platform constraints
+登录节点仅用于连接、传输、轻量管理和作业调度。应用服务、模型推理、索引、镜像转换、解包及大量文件哈希核验须在有限 Slurm 作业内执行。不运行 Docker daemon 或使用 `sudo` 绕过平台调度。镜像、模型和绑定材料先准备，再申请 GPU。
 
-The platform administrator confirmed that Docker is unsupported and Singularity
-is the supported alternative. Never start Docker, use sudo, or run application
-workloads on a login node. Prepare archives locally; perform SIF conversion and
-execution in finite Slurm jobs. Do not reserve an idle GPU while transferring data.
+安装器只接受不存在的新工作区。已有数据库、对象、账号、授权、快照和回执不会因更新 GitHub 文件而迁移、重置或升级。测试结束后只停止本轮明确的作业，并复查资源释放；关闭浏览器或 SSH 隧道不会停止后台作业。
 
-## Execution adapter
-
-`slurm_exec.py` starts a Singularity payload as a step inside the current Slurm
-allocation. `runtime_cli.py` implements the backend's run/inspect/events/logs/
-stop/rm command contract. Unknown options fail; registry image pulls are not
-permitted during execution. Register local SIF paths in `MDS_IMAGE_MANIFEST`.
-Set `MDS_RUNTIME_STATE` to a private persistent audit directory and
-`MDS_EVIDENCE_LOCK_DIR` to the shared evidence lock directory.
-
-The intended backend configuration is `APP_DOCKER_BINARY` pointing to the
-executable `runtime_cli.py`, with Java 17 running on the host inside the Slurm
-allocation. The Docker configuration remains the default locally. The platform's
-default Java 11 is insufficient; private Temurin 17.0.21 has now been installed
-and tested in the project directory. `serve.py` supplies the adapter configuration
-to the backend. A real application index build completed in job 3193736;
-job 3193742 completed quality-gated product publication, consumer authorization,
-actual receiver delivery, signed receipt retrieval and byte-for-byte package checks.
-
-CPU and memory ceilings are enforced by Slurm steps. Process limits use a hard
-RLIMIT_NPROC ceiling inherited by the payload; this counts the real Linux UID's
-processes across jobs and is stricter than a per-container PID limit. Jobs asking
-for no swap are rejected on a node with active swap. GPU execution requires
-Slurm-assigned visible devices. No resource option is silently discarded.
-
-Lifecycle operations currently retain working directories and state for audit.
-Historical task recovery across allocations has a local regression check and
-still requires integration validation. Retention cleanup is not automatic.
-
-## 镜像准备与历史备份恢复
-
-新安装按 [通用 HPC 启动说明](../portable/通用HPC启动说明.md) 导出镜像并在有限 CPU 作业内转换 SIF，使用 `deploy/portable/export_images.py` 生成镜像身份清单。传输后核对实际大小与 SHA-256，保留旧运行版本；不能以同名文件存在或大小相同认定新版本已经生效。
-
-`prepare_bundle.py`、`prepare_bundle.sh` 和 `verify_archive.py` 仅保留给历史迁移归档的校验与解包，不参与新安装。它们需要原有的归档及 `bundle-checksums.json`，固定使用当前 HPC 账号下的 `packages/mds-platform`、`apps/mds-platform/source` 和 `backup/mds-platform/snapshot-01`。已有目录标记不匹配会拒绝继续；不得删除标记强行覆盖。恢复须事先核对目标、保留当前数据，并在有限 CPU Slurm 作业内执行。
-
-## Finite service sessions
-
-`run_platform.sh --snapshot /share/home/u08162/backup/mds-platform/snapshot-01`
-must run inside a single-node Slurm allocation. `--storage-only` restores and
-checks storage, then exits; `--cpu-only` skips model/QA startup. Normal mode
-requires an allocated GPU. `--duration` limits the ready session to 1–7200 seconds
-(default 1800); always also set a Slurm wall-time limit, covering startup and
-shutdown. Keep queue deadlines separate from allocated runtime limits.
-
-Persistent data is under `~/data/mds-platform/`; a deployment lock prevents two
-sessions opening the same database. Service logs live under `runs/JOB_ID`.
-Exit stops project child processes, requests dynamic task cancellation and
-retains data. Startup failure also runs cleanup. SSH disconnection does not
-cancel an sbatch job: cancel an unwanted test explicitly with `scancel JOB_ID`.
-
-Backend and storage listen on loopback. Access requires a tunnel terminating on
-the allocated compute node; forwarding to the login node's localhost will not
-reach these services. A user-facing tunnel/start/stop workflow is provided by
-`session.ps1` and `session_control.py`. The real login,
-upload, snapshot publication, index build, product publication and delivery smoke
-tests have passed. Model and document QA integration have also run on an L40.
-The overall Slurm allocation bounds the service stack; per-service Compose
-limits have not all been reproduced. Dynamic index tasks use dedicated Slurm
-steps and the stricter UID-wide process limit described above.
-
-## Native-host configuration differences
-
-The backend exposes `app.job-script-path` (environment `APP_JOB_SCRIPT_PATH`),
-defaulting to the original Docker path. Copy the original LF `command.sh` to
-`~/apps/mds-platform/command.sh`. The HPC launcher selects this path.
-`DS_RECEIVER_BIND` and `EVIDENCE_BIND_HOST` allow loopback-only listeners on
-shared nodes; Docker defaults remain unchanged. Stage the updated evidence
-worker as `~/apps/mds-platform/evidence-worker.py` and rebuild the backend JAR.
-
-MinIO uses `127.0.0.1:19000` both internally and in generated public URLs so
-the same signed URL works through the local port 19000 tunnel. Backend 8888 is
-forwarded to local 18888, preserving local Docker's existing ports.
-
-Singularity environment files use shell-safe quoting even with `--no-eval`;
-see the [SingularityCE 4.2 environment documentation](https://docs.sylabs.io/guides/4.2/user-guide/environment_and_metadata.html).
-Dynamic tasks bind private persistent `/root` and `/tmp` directories instead of
-relying on the small Singularity session filesystem. Index inputs still go
-through the original scoped-token, pagination and SHA-256 verification.
-
-## Task filesystem and process isolation
-
-The candidate execution adapter requires --containall, private IPC, and
---no-mount cwd,home,hostfs,bind-paths. The initial working directory is /tmp.
-Each task receives its own /root and /tmp bind directories. Only explicitly
-registered read-only input or lock mounts may be added by trusted runtime code.
-Host PID visibility, host IPC, privileged execution, arbitrary host mounts, and
-implicit host working-directory mounts are not supported. Requests for host IPC
-fail before a task is created, including GPU tasks.
-
-Both runtime_cli.py and slurm_exec.py must come from the same verified
-candidate source. Switching only the JAR does not update these helpers. Stage
-and verify both helper hashes before the controlled deployment switch, retain
-the previous helper pair for rollback, and run no task across that switch.
-
-Network access uses the allocated host network so workers can reach the
-authenticated backend on loopback. This isolation does not replace per-request
-business authorization or grant validation. Do not put unrestricted service
-credentials in an untrusted task environment. The adapter runs under the HPC
-account and does not certify a production multi-tenant OS security boundary.
-
-## Enterprise identity and administrator maintenance
-
-The feature-04 candidate separates operation capabilities, protected management
-qualifications and complete current resource grants. See
-[账号与权限操作说明](./账号与权限操作说明.md) for CPU administrator initialization,
-target discovery, legacy upgrade, credential recovery, reviewed views and rollback.
-
-Deploy identity_maintenance_binding.py with serve.py and the accounts helpers.
-The launcher binds its current job, instance, database, Java and JAR hash before
-backend startup. Its private database environment is removed on normal exit and
-startup failure. The stable non-secret instance identifier survives sessions.
-
-Historical migration results do not certify the current candidate or a
-completed cutover. Validate actual source/SIF bindings, the identity matrix,
-browser behavior and model-input evidence before formal deployment.
-
-
-当前账号与受控视图候选采用经审核的运行绑定清单。首次部署、更新和回退前请按[运行绑定与发布核验](./运行绑定与发布核验.md)准备并验证 `runtime-bindings.json`；Start 不会自动安装新代码。
+2026-12-03 已移除绑定固定旧交付版本、旧候选实例及首次迁移归档的专用入口和说明。历史工具可从清理前提交 `af4afa8b845be580d23ad2d8e41527b17cd8fbf4` 追溯；移除仓库文件不删除远端实例或备份。历史验收状态不能代替当前运行与业务验证。

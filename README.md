@@ -15,7 +15,7 @@ GitHub仓库附带[按企业划分的模拟示例数据集](sample-datasets/appl
 
 仅CPU模式可以提供数据管理、预览、索引和检索；完整问答需要兼容GPU及能力清单指定的模型。当前配置为27B FP8、标准上下文32768 token、用户8192 token、输出默认4096／上限8192 token、最多8个数据集与8张图片。字符上限与token上限分别检查，不能用旧4GB显存配置代表当前完整版本。
 
-**历史根目录 `start-all.ps1`、`compose.yml` 仍是旧模型配置，不用于新安装。** 新入口使用独立私有配置与存储，不自动切换或覆盖已有实例。新增通用启动支持应在目标环境完成首次部署验证；原实例的验收记录不等于其他硬件和集群已验证。
+旧版根目录启动脚本与 Compose 配置已移除。请使用上表中的当前入口；它们使用独立私有配置与存储，不自动切换或覆盖已有实例。新增通用启动支持应在目标环境完成首次部署验证；原实例的验收记录不等于其他硬件和集群已验证。
 
 ## 日常使用
 
@@ -35,15 +35,13 @@ GitHub仓库附带[按企业划分的模拟示例数据集](sample-datasets/appl
 
 服务细节见 [backend](mdsPlatform/services/backend/README.md)、[index-builder](mdsPlatform/services/index-builder/README.md)、[search-service](mdsPlatform/services/search-service/README.md)、[qa-service](mdsPlatform/services/qa-service/README.md)。
 
-## 已有实例与历史维护资料
+## 部署维护
 
-下面是已有实例的专用说明，路径和账号约定不适用于新用户的通用安装：
-
-- [目标07候选使用说明](deploy/hpc/目标07候选使用说明.md)
-- [目标06候选使用说明](deploy/hpc/目标06候选使用说明.md)
-- [固定交付版使用说明](deploy/hpc/交付版使用说明.md)
+- [HPC 运行工具与依赖说明](deploy/hpc/README.md)
 - [运行绑定与发布核验](deploy/hpc/运行绑定与发布核验.md)
 - [账号与权限操作说明](deploy/hpc/账号与权限操作说明.md)
-- [原平台开发交接](deploy/hpc/CODEX_HANDOFF.md)
+- [当前开发部署交接](deploy/hpc/CODEX_HANDOFF.md)
+
+旧固定交付、历史候选和首次迁移入口已从当前目录移除，历史实现可在 Git 提交 `af4afa8b845be580d23ad2d8e41527b17cd8fbf4` 中追溯。仓库清理不删除已经部署的实例、数据或账号。
 
 升级前保留数据库、对象、账号授权和旧工件。拉取源码不会自动部署；程序回滚不等于数据库回滚。不要通过删库、改历史迁移、清理模型目录或伪造READY／校验标记解决部署问题。

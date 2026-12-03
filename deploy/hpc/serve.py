@@ -60,7 +60,7 @@ class Deployment:
         self.fresh_install = bool(args.fresh_config)
         self.snapshot = Path(args.fresh_config or args.snapshot).resolve(strict=True)
         if not (self.snapshot / '.verified').is_file() or not (self.app / 'source/.verified').is_file():
-            raise RuntimeError('Run prepare_bundle.py successfully before starting services')
+            raise RuntimeError('Verified deployment configuration and source markers are required; complete deploy/portable/hpc.py install for a new instance')
         self.secrets = json.loads((self.snapshot / 'secrets.json').read_text())
         if self.fresh_install:
             info = (self.snapshot / 'secrets.json').stat()

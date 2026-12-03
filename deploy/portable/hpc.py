@@ -12,6 +12,10 @@ import shutil
 import subprocess
 
 ROOT=Path(__file__).resolve().parents[2]
+# Install only current runtime and maintenance dependencies, never local probes/tests.
+HPC_SCRIPTS=('serve.py','runtime_cli.py','slurm_exec.py','runtime_source_binding.py',
+             'identity_maintenance_binding.py','accounts.py','accounts_control.py',
+             'accounts_compute.py','accounts.ps1','run_platform.sh','session_control.py','session.ps1')
 
 
 def run(args,**kw):
@@ -37,8 +41,9 @@ def install(a):
     jar=ROOT/'mdsPlatform/services/backend/target/sirius-backend-1.0-SNAPSHOT.jar'
     required=[jar,a.java/'bin/java',a.model/'config.json',a.model.with_name(a.model.name+'.json'),a.packages/'image-identities.json']
     required += [a.packages/(name+'.sif') for name in ('postgres','minio','mc','redis','index','search','qa','vllm')]
+    required += [ROOT/'deploy/hpc'/name for name in HPC_SCRIPTS]
     if any(not path.is_file() or path.stat().st_size==0 for path in required):
-        raise RuntimeError('安装材料缺失或为空：请先准备 JAR、Java、八个 SIF、镜像身份及模型清单。')
+        raise RuntimeError('安装材料缺失或为空：请核对运行脚本、JAR、Java、八个 SIF、镜像身份及模型清单。')
     if not list(a.model.glob('*.safetensors')):raise RuntimeError('缺少完整模型权重。')
     from verify_jar import verify
     verify(jar,ROOT/'mdsPlatform/services/qa-service/qa-capabilities.json')
@@ -48,8 +53,8 @@ def install(a):
     packages=root/'packages/mds-platform';shutil.copytree(a.packages,packages)
     source=app/'source'
     shutil.copytree(ROOT/'mdsPlatform/services',source,ignore=shutil.ignore_patterns('target','__pycache__','*.pyc','.venv','Qwen*','tests'))
-    for path in (ROOT/'deploy/hpc').iterdir():
-        if path.is_file() and path.suffix in {'.py','.sh','.ps1'}:shutil.copy2(path,app/path.name)
+    for name in HPC_SCRIPTS:
+        shutil.copy2(ROOT/'deploy/hpc'/name,app/name)
     shutil.copy2(jar,app/'sirius-backend.jar')
     shutil.copy2(source/'backend/src/main/resources/script/command.sh',app/'command.sh')
     shutil.copytree(a.java,app/'java17/runtime')
